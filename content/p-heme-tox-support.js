@@ -39,9 +39,8 @@ After stroke, enrol in chronic transfusion programme (regular transfusion to kee
 • Excess IV fluids precipitating pulmonary oedema
 • Missing stroke because headache / weakness is attributed to pain crisis or morphine
 • Delaying exchange transfusion while awaiting MRI in a child with clear focal neurology`,
-    sources: `ASH Guidelines for Sickle Cell Disease: Cardiopulmonary and Kidney Disease, 2019; Transfusion Support, 2020.
-NICE / UK national guidance on sickle cell acute chest syndrome and stroke management.
-Fuhrman & Zimmerman, Pediatric Critical Care — haematology chapter.`
+    sources: `Chou ST et al. American Society of Hematology 2020 guidelines for sickle cell disease: transfusion support. Blood Adv. 2020;4:327-355. DOI: 10.1182/bloodadvances.2019001143. PMID: 31985807.
+DeBaun MR, Jordan LC et al. American Society of Hematology 2020 guidelines for sickle cell disease: prevention, diagnosis, and treatment of cerebrovascular disease. Blood Adv. 2020.`
   },
   "tumor-lysis": {
     presentation: `Metabolic emergency from rapid tumour cell breakdown, usually 12–72 h after chemotherapy for high-burden leukaemia / lymphoma (also spontaneous).
@@ -77,9 +76,8 @@ Escalate chemotherapy / cytoreduction decisions only with oncology.`,
 • Using rasburicase without considering G6PD deficiency, or sending uric acid samples not on ice (falsely low)
 • Treating a haemolysed potassium result aggressively without a repeat / blood gas sample
 • Delaying dialysis while repeating ineffective medical therapy for refractory hyperkalaemia`,
-    sources: `Cairo & Bishop, Tumour Lysis Syndrome classification, British Journal of Haematology, 2004; Cairo et al. recommendations, 2010.
-KDIGO / oncology supportive care guidance on TLS prevention and management.
-Fuhrman & Zimmerman, Pediatric Critical Care — oncology emergencies.`
+    sources: `Cairo MS, Bishop M. Tumour lysis syndrome: new therapeutic strategies and classification. Br J Haematol. 2004;127:3-11. DOI: 10.1111/j.1365-2141.2004.05094.x.
+Cairo MS et al. Recommendations for the evaluation of risk and prophylaxis of tumour lysis syndrome in adults and children with malignant diseases. Br J Haematol. 2010.`
   },
   "leukostasis": {
     presentation: `Symptomatic hyperleukocytosis — usually WCC >100 × 10⁹/L in AML (lower in ALL) with end-organ dysfunction from leukocyte plugging.
@@ -114,9 +112,7 @@ Reassess neurology frequently — intracranial bleed may need neurosurgical inpu
 • Performing lumbar puncture or central line insertion with uncorrected DIC / severe thrombocytopenia
 • Trusting a low PaO₂ from a delayed gas sample without checking SpO₂ (leukocyte larceny)
 • Missing concurrent TLS and DIC while focusing only on the white cell count`,
-    sources: `British Society for Haematology / UK guidance on hyperleukocytosis and leukostasis management.
-ELSO / oncology supportive care references; Fuhrman & Zimmerman, Pediatric Critical Care — oncology emergencies.
-Leukapheresis recommendations, American Society for Apheresis guidelines.`
+    sources: `American Society for Apheresis. Guidelines on the Use of Therapeutic Apheresis in Clinical Practice — leukocytapheresis in hyperleukocytosis / leukostasis. J Clin Apher. (ASFA, updated editions).`
   },
   "dic": {
     presentation: `Disseminated intravascular coagulation in sepsis: simultaneous microvascular thrombosis and bleeding from consumption of platelets and clotting factors.
@@ -152,9 +148,8 @@ Protein C concentrate may be considered in meningococcal purpura fulminans only 
 • Missing purpura fulminans / limb ischaemia while focused on oozing
 • Forgetting ionised calcium, temperature and acidosis, which worsen coagulopathy
 • Assuming DIC when the picture is TTP/HUS or liver failure — management differs`,
-    sources: `ISTH Diagnostic Scoring System for Overt DIC (Taylor et al., 2001) and ISTH guidance on DIC management.
-Surviving Sepsis Campaign International Guidelines for Children, 2020.
-British Society for Haematology guideline on DIC diagnosis and management.`
+    sources: `Taylor FB Jr et al. Towards definition, clinical and laboratory criteria, and a scoring system for disseminated intravascular coagulation (ISTH). Thromb Haemost. 2001;86:1327-1330. PMID: 11816725.
+Weiss SL et al. Surviving Sepsis Campaign International Guidelines for Children. Pediatr Crit Care Med. 2020.`
   },
   "poisoned-child": {
     presentation: `Any child with unexplained reduced consciousness, seizures, arrhythmia, metabolic acidosis, or unusual behaviour — consider poisoning.
@@ -190,9 +185,8 @@ All deliberate self-harm: medical clearance, then CAMHS / psychiatry and safegua
 • Discharging before the peak toxicity window (e.g. modified-release preparations, paracetamol)
 • Missing co-ingested paracetamol / salicylate in deliberate overdose because the stated drug was different
 • Delaying antidotes or poison centre contact while awaiting drug levels that do not change immediate care`,
-    sources: `National / regional poison centre (TOXBASE / NPIS-style) guidance — consult for every case.
-American Academy of Clinical Toxicology / EAPCCT position statements on gut decontamination.
-AHA Guidelines on Poisoning-Related Cardiac Arrest and toxicology, 2023 update.`
+    sources: `Lavonas EJ et al. 2023 American Heart Association Focused Update on the Management of Patients With Cardiac Arrest or Life-Threatening Toxicity Due to Poisoning. Circulation. 2023;148:e149-e184. DOI: 10.1161/CIR.0000000000001161. PMID: 37721023.
+UK National Poisons Information Service / TOXBASE — consult the national poison centre for every case.`
   },
   "high-risk-poisonings": {
     presentation: `Paracetamol: initially asymptomatic — hepatotoxicity is delayed; take level ≥4 h post-ingestion and plot on nomogram.
@@ -227,9 +221,9 @@ Hyperbaric centre referral for selected CO cases as advised by poison centre.`,
 • Attempting urinary alkalinisation for salicylate while hypokalaemic — it will fail
 • Using flumazenil in mixed overdose with TCA / proconvulsant co-ingestants
 • Reassurance from a normal SpO₂ in CO poisoning — pulse oximetry cannot distinguish carboxyhaemoglobin`,
-    sources: `Poison centre / TOXBASE monographs for paracetamol, salicylate, TCA, iron and carbon monoxide.
-AHA Guidelines on Poisoning-Related Cardiac Arrest, 2023; ASRA checklist for local anaesthetic systemic toxicity.
-Rumack–Matthew nomogram and standard IV acetylcysteine protocol.`
+    sources: `Lavonas EJ et al. 2023 American Heart Association Focused Update on Poisoning-Related Cardiac Arrest and Life-Threatening Toxicity. Circulation. 2023. DOI: 10.1161/CIR.0000000000001161. PMID: 37721023.
+UK National Poisons Information Service / TOXBASE monographs: paracetamol, salicylate, tricyclic antidepressants, iron, carbon monoxide.
+Rumack BH, Matthew H. Acetaminophen poisoning and toxicity. Pediatrics. 1975 — Rumack-Matthew nomogram.`
   },
   "ecmo": {
     presentation: `Consider ECMO when potentially reversible respiratory or cardiac failure is refractory to maximal conventional therapy.
@@ -263,9 +257,9 @@ Family discussion with the ECMO centre about prognosis, complications and possib
 • Missing intracranial haemorrhage risk — anticoagulation on circuit worsens it
 • Transporting an ECMO candidate conventionally when mobile ECMO retrieval is safer
 • Presenting ECMO to families as a cure rather than a bridge to recovery, decision or transplant assessment`,
-    sources: `ELSO Red Book: The ELSO Guide to Extracorporeal Membrane Oxygenation, 6th edition; ELSO General Guidelines.
-PALICC-2 Recommendations on Pediatric Acute Respiratory Distress Syndrome, 2023 (ECMO considerations).
-Surviving Sepsis Campaign International Guidelines for Children, 2020.`
+    sources: `Extracorporeal Life Support Organization. ELSO Red Book: The ELSO Guide to Extracorporeal Life Support. 6th ed.; ELSO Guidelines for Cardiopulmonary Extracorporeal Life Support.
+Emeriaud G et al. PALICC-2. Pediatr Crit Care Med. 2023 — ECMO considerations.
+Weiss SL et al. Surviving Sepsis Campaign International Guidelines for Children. Pediatr Crit Care Med. 2020.`
   },
   "transfusion": {
     presentation: `Transfuse for physiology and bleeding, not numbers alone — assess perfusion, lactate, ongoing losses and cause of anaemia.
@@ -303,9 +297,8 @@ Escalate to ECMO centre discussion if transfusion need reflects refractory cardi
 • Missing TACO in cardiac / renal patients — give slowly, consider furosemide cover per consultant
 • Not rechecking calcium, potassium and temperature during massive transfusion
 • Rapid transfusion of the chronically severely anaemic child in high-output failure — small slow aliquots, reassess between units`,
-    sources: `TRIPICU Study (Lacroix et al., NEJM 2007) — restrictive threshold 70 g/L in stable PICU patients.
-Association of Anaesthetists / British Society for Haematology transfusion guidelines for children.
-NICE Guideline NG24, Blood Transfusion; local major haemorrhage protocols.`
+    sources: `Lacroix J et al. Transfusion strategies for patients in pediatric intensive care units (TRIPICU). N Engl J Med. 2007;356:1609-1619. DOI: 10.1056/NEJMoa066240. PMID: 17442904.
+National Institute for Health and Care Excellence. Blood transfusion. NICE Guideline NG24. 2015.`
   },
   "transport": {
     presentation: `Transport is a high-risk intervention — the child must be stabilised before transfer; an unstable departure rarely improves in transit.
@@ -339,8 +332,7 @@ Receiving centre escalation on arrival: direct to PICU / theatre / imaging as pr
 • Underestimating oxygen / battery needs for the journey
 • Single IV access and no spare infusion syringes for a vasoactive-dependent child
 • Parents not told where the child is going, or notes / imaging not travelling with the child`,
-    sources: `Paediatric Intensive Care Society UK Standards for Transport of the Critically Ill Child.
-STABLE Program (Post-Resuscitation / Pre-Transport Stabilization Care of Sick Infants) framework.
-Regional retrieval service (e.g. CATS / NTS-style) referral and stabilisation guidance.`
+    sources: `Paediatric Intensive Care Society (UK). Standards for the Care of Critically Ill Children / transport standards.
+Warren J et al. S.T.A.B.L.E. Program: Post-Resuscitation / Pre-Transport Stabilization Care of Sick Infants. 6th ed.`
   }
 });

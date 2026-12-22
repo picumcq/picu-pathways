@@ -36,8 +36,8 @@ Object.assign(PATHWAY_CONTENT, {
 • High-flow O₂ masking a rising CO₂ — saturation can look fine while pH falls; get a gas.
 • Fluid overload from repeated boluses worsening pulmonary oedema and oxygenation.
 • Missing pneumothorax after starting positive pressure — sudden deterioration needs immediate exclusion.`,
-    sources: `AHA Pediatric Advanced Life Support (PALS) Guidelines, 2020.
-PALICC-2: Pediatric Acute Lung Injury Consensus Conference-2, Critical Care Medicine / PCCM, 2023 — escalation and ventilation principles.`
+    sources: `Topjian AA et al. Part 4: Pediatric Basic and Advanced Life Support — 2020 American Heart Association Guidelines for CPR and ECC. Circulation. 2020. (AHA PALS 2020).
+Emeriaud G et al. Executive Summary of the Second International Guidelines for the Diagnosis and Management of Pediatric Acute Respiratory Distress Syndrome (PALICC-2). Pediatr Crit Care Med. 2023.`
   },
   "bronchiolitis": {
     presentation: `Viral lower respiratory infection (usually RSV) of infants < 12 months, peak age 2–6 months, in winter epidemics.
@@ -73,8 +73,8 @@ PALICC-2: Pediatric Acute Lung Injury Consensus Conference-2, Critical Care Medi
 • Full maintenance IV fluids → hyponatraemia from SIADH; restrict and check electrolytes.
 • Missing apnoea risk in infants < 6 weeks — they need monitored admission even if saturations are normal.
 • Attributing fever and toxicity in a young infant to bronchiolitis and missing sepsis / UTI.`,
-    sources: `AAP Clinical Practice Guideline: Diagnosis, Management, and Prevention of Bronchiolitis, Pediatrics, 2014 (reaffirmed since).
-NICE Guideline NG9: Bronchiolitis in Children, 2015 (updated 2021).`
+    sources: `Ralston SL et al. Clinical Practice Guideline: The Diagnosis, Management, and Prevention of Bronchiolitis. Pediatrics. 2014;134(5):e1474-e1502.
+National Institute for Health and Care Excellence. Bronchiolitis in children: diagnosis and management. NICE Guideline NG9. 2015 (updated 2021).`
   },
   "status-asthmaticus": {
     presentation: `Severe acute asthma unresponsive to initial bronchodilators — a life-threatening emergency at any age > 12 months.
@@ -110,8 +110,8 @@ NICE Guideline NG9: Bronchiolitis in Children, 2015 (updated 2021).`
 • Ventilating too fast after intubation: breath-stacking → hypotension and pneumothorax. Allow full exhalation.
 • Forgetting potassium: salbutamol and aminophylline drive K⁺ down — check and replace.
 • Aminophylline loading in a child already on theophylline → toxicity (arrhythmia, seizures); omit the load and check a level.`,
-    sources: `Global Initiative for Asthma (GINA) Report, 2024 — severe exacerbation management.
-BTS/SIGN British Guideline on the Management of Asthma, 2019 (updated) and APLS status asthmaticus algorithms.`
+    sources: `Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention. GINA Report, 2024.
+British Thoracic Society / Scottish Intercollegiate Guidelines Network. British guideline on the management of asthma. 2019.`
   },
   "pards": {
     presentation: `pARDS (PALICC-2, 2023): acute hypoxaemic respiratory failure within 7 days of a clinical insult, with new infiltrate(s) on imaging, not fully explained by cardiac failure or fluid overload.
@@ -149,8 +149,8 @@ BTS/SIGN British Guideline on the Management of Asthma, 2019 (updated) and APLS 
 • Fluid creep from maintenance, drug infusions and boluses worsening lung water.
 • Delayed ECMO referral — by the time OI is extreme and multi-organ failure set in, benefit is lost.
 • Forgetting the abdomen and nutrition: distension splints the diaphragm; ileus needs NG decompression.`,
-    sources: `PALICC-2: Executive Summary and Clinical Practice Recommendations, Critical Care Medicine / PCCM, 2023.
-ELSO Red Book, 6th ed — ECMO thresholds and referral in paediatric respiratory failure.`
+    sources: `Emeriaud G et al. Executive Summary of the Second International Guidelines for the Diagnosis and Management of Pediatric Acute Respiratory Distress Syndrome (PALICC-2). Pediatr Crit Care Med. 2023.
+Extracorporeal Life Support Organization. ELSO Red Book: The ELSO Guide to Extracorporeal Life Support. 6th ed.`
   },
   "upper-airway": {
     presentation: `Two distinct emergencies share this pathway — separate them clinically, do not instrument the airway to find out.
@@ -186,8 +186,8 @@ ELSO Red Book, 6th ed — ECMO thresholds and referral in paediatric respiratory
 • Discharging a croup child immediately after adrenaline — obstruction recurs as it wears off; observe.
 • Assuming all post-Hib-era epiglottitis is gone; also consider it in older / vaccinated children with the classic picture.
 • Undersized-team intubation attempts on the ward instead of a controlled theatre intubation.`,
-    sources: `AAP / standard references on croup and epiglottitis; Westley croup score, 1978 (still standard).
-AHA PALS, 2020 — upper airway obstruction management.`
+    sources: `Westley CR et al. Nebulized racemic epinephrine by IPPB for the treatment of croup: a double-blind study. Am J Dis Child. 1978;132:484-487. PMID: 347921.
+Topjian AA et al. Part 4: Pediatric Basic and Advanced Life Support — 2020 AHA Guidelines for CPR and ECC. Circulation. 2020.`
   },
   "foreign-body": {
     presentation: `Inhaled foreign body, typically 1–3 years old, often a nut, food bolus, coin-sized toy part or grape fragment.
@@ -223,8 +223,8 @@ AHA PALS, 2020 — upper airway obstruction management.`
 • Blind finger sweeps and premature intubation attempts that convert partial to complete obstruction.
 • Peanuts are the worst offenders: oils cause intense chemical inflammation; expect a difficult, oedematous airway.
 • Forgetting the oesophageal body: drooling with respiratory signs may need endoscopy, not bronchoscopy — imaging/localisation first if stable.`,
-    sources: `Resuscitation Council UK / AHA PALS, 2020 — foreign body airway obstruction (choking) algorithm.
-Standard ENT / paediatric surgery references on rigid bronchoscopy for inhaled foreign body.`
+    sources: `Topjian AA et al. Part 4: Pediatric Basic and Advanced Life Support — 2020 AHA Guidelines for CPR and ECC. Circulation. 2020 — foreign-body airway obstruction algorithm.
+European Resuscitation Council Guidelines 2021: Paediatric Life Support. Resuscitation. 2021.`
   },
   "pneumonia-empyema": {
     presentation: `Community-acquired pneumonia complicated by parapneumonic effusion or empyema — usually S. pneumoniae, S. aureus or S. pyogenes.
@@ -260,8 +260,8 @@ Standard ENT / paediatric surgery references on rigid bronchoscopy for inhaled f
 • Large-bore drains and excessive suction: small-bore pigtails with fibrinolysis are as effective and better tolerated.
 • Stopping antibiotics at drain removal — parenchymal infection needs the full course.
 • Missing S. aureus: rapid deterioration, pneumatoceles and air leak should prompt anti-staphylococcal cover early.`,
-    sources: `BTS Guideline for the Management of Community-Acquired Pneumonia in Children, Thorax, 2011 (updated) — and BTS pleural / empyema guidance for children.
-IDSA/PIDS Clinical Practice Guidelines for CAP in Infants and Children, 2011 (management principles still widely applied).`
+    sources: `Harris M et al. British Thoracic Society guidelines for the management of community acquired pneumonia in children: update 2011. Thorax. 2011.
+Bradley JS et al. The management of community-acquired pneumonia in infants and children older than 3 months of age: clinical practice guidelines by PIDS and IDSA. Clin Infect Dis. 2011.`
   },
   "rsi-airway": {
     presentation: `Rapid sequence intubation in PICU: a planned, rehearsed procedure for a child who needs a definitive airway for respiratory failure, airway protection or raised ICP.
@@ -299,8 +299,7 @@ IDSA/PIDS Clinical Practice Guidelines for CAP in Infants and Children, 2011 (ma
 • No capnography or disbelieving it: "no trace = wrong place" until proven otherwise.
 • Rocuronium without a reversal / ongoing sedation plan; paralysed but awake is a real harm — sedate first, always.
 • Ventilating a severe metabolic acidosis at "normal" rates after intubation — match their pre-intubation minute ventilation.`,
-    sources: `AHA Pediatric Advanced Life Support (PALS), 2020 — airway management and RSI drug dosing.
-Standard PICU airway references and local difficult-airway society paediatric guidance.`
+    sources: `Topjian AA et al. Part 4: Pediatric Basic and Advanced Life Support — 2020 AHA Guidelines for CPR and ECC. Circulation. 2020.`
   },
   "pertussis": {
     presentation: `Bordetella pertussis infection in young infants — most dangerous < 3 months, especially if unimmunised or born to unimmunised mothers.
@@ -336,7 +335,7 @@ Standard PICU airway references and local difficult-airway society paediatric gu
 • Missing the rising WBC trend: a single value underestimates risk — plot it, and act on trajectory plus physiology, not one number.
 • Erythromycin in the first month of life → infantile hypertrophic pyloric stenosis; use azithromycin.
 • Late ECMO referral after established severe pulmonary hypertension, when benefit is least likely.`,
-    sources: `CDC Clinical Guidance: Pertussis Treatment and Prophylaxis (azithromycin dosing, contact prophylaxis).
-UK Health Security Agency / Green Book pertussis guidance; PICU literature on hyperleukocytosis, leukoreduction and exchange transfusion in severe infant pertussis.`
+    sources: `Centers for Disease Control and Prevention. Pertussis (Whooping Cough): Clinical Guidance — Treatment and Prophylaxis. CDC.
+UK Health Security Agency. Immunisation against infectious disease (Green Book), Chapter 24: Pertussis.`
   }
 });

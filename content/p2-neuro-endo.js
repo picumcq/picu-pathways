@@ -35,8 +35,7 @@ Object.assign(PATHWAY_CONTENT, {
 • Attributing all vomiting to gastroenteritis in a shunted child without imaging and neurosurgical discussion.
 • Delaying antibiotics in shunt infection, or using meningitis cover that misses staphylococcal shunt organisms.
 • Missing abdominal causes: pseudocyst and peritonitis present as malfunction.`,
-    sources: `IDSA Clinical Practice Guidelines for Healthcare-Associated Ventriculitis and Meningitis, 2017.
-Standard paediatric neurosurgery references: shunt malfunction and infection principles in Rogers' Textbook of Pediatric Intensive Care.`
+    sources: `Tunkel AR, Hasbun R, Bhimraj A, et al. 2017 Infectious Diseases Society of America (IDSA) Clinical Practice Guidelines for Healthcare-Associated Ventriculitis and Meningitis. Clin Infect Dis. 2017.`
   },
   "pres": {
     presentation: `Posterior Reversible Encephalopathy Syndrome: acute encephalopathy with seizures, headache, visual disturbance and hypertension, with vasogenic oedema on imaging.
@@ -72,8 +71,8 @@ Standard paediatric neurosurgery references: shunt malfunction and infection pri
 • Continuing the culprit calcineurin inhibitor or chemotherapy unchanged.
 • Assuming reversibility: delayed treatment leaves permanent visual loss and epilepsy.
 • Forgetting magnesium: hypomagnesaemia is common with calcineurin inhibitors and lowers seizure threshold.`,
-    sources: `Fugate JE, Rabinstein AA. Posterior reversible encephalopathy syndrome: clinical and radiological manifestations. Lancet Neurol, 2015.
-Paediatric hypertensive emergency principles: AAP Clinical Practice Guideline for Screening and Management of High Blood Pressure in Children, 2017.`
+    sources: `Fugate JE, Rabinstein AA. Posterior reversible encephalopathy syndrome: clinical and radiological manifestations, pathophysiology, and outstanding questions. Lancet Neurol. 2015.
+Flynn JT, Kaelber DC, Baker-Smith CM, et al. Clinical Practice Guideline for Screening and Management of High Blood Pressure in Children and Adolescents. Pediatrics. 2017.`
   },
   "status-dystonicus": {
     presentation: `Status dystonicus (dystonia storm): severe, generalised, frequent or continuous dystonic spasms causing distress, bulbar and respiratory compromise and metabolic injury — a PICU emergency.
@@ -110,8 +109,8 @@ Paediatric hypertensive emergency principles: AAP Clinical Practice Guideline fo
 • Under-hydrating evolving rhabdomyolysis until AKI is established; follow CK and potassium serially.
 • Repeated bolus sedation without a maintenance ladder, so spasms rebound each time it wears off.
 • Confusing dystonic spasms with seizures and escalating antiepileptics while the dystonia goes untreated — use EEG and neurology input.`,
-    sources: `Fasano A et al. Status dystonicus: predictors of outcome and progression. Mov Disord / management reviews; Allen NM et al. Status dystonicus in children, practical management literature.
-Standard tertiary neurology practice for dystonia storm: trigger treatment, clonidine-based sedation ladder and PICU supportive care.`
+    sources: `Fasano A, Ricciardi L, Bentivoglio AR, et al. Status dystonicus: predictors of outcome and progression patterns of underlying disease. Mov Disord. 2012. DOI: 10.1002/mds.24981.
+Lumsden DE, King MD, Allen NM. Status dystonicus in childhood. Curr Opin Pediatr. 2017. DOI: 10.1097/MOP.0000000000000556.`
   },
   "botulism": {
     presentation: `Botulism: descending, symmetric flaccid paralysis from botulinum neurotoxin blocking acetylcholine release — infant botulism is the commonest paediatric form.
@@ -147,8 +146,8 @@ Standard tertiary neurology practice for dystonia storm: trigger treatment, clon
 • Attributing the presentation to sepsis or constipation alone and missing progressive bulbar weakness.
 • Extubating on limb strength rather than bulbar and airway recovery.
 • Assuming honey must be in the history — most infant cases have no identified honey exposure.`,
-    sources: `CDC Clinical Guidelines for Diagnosis and Treatment of Botulism, 2021 (MMWR Recommendations and Reports).
-Arnon SS et al. Human botulism immune globulin for infant botulism. N Engl J Med, 2006 (BabyBIG).`
+    sources: `Rao AK, Sobel J, Chatham-Stephens K, Luquez C. Clinical Guidelines for Diagnosis and Management of Botulism, 2021. MMWR Recomm Rep. 2021.
+Arnon SS, Schechter R, Maslanka SE, Jewell NP, Hatheway CL. Human botulism immune globulin for the treatment of infant botulism. N Engl J Med. 2006.`
   },
   "dka-cerebral-edema": {
     presentation: `Cerebral oedema is the most feared complication of paediatric diabetic ketoacidosis, usually arising 4–12 h into treatment, sometimes before it.
@@ -183,8 +182,8 @@ Arnon SS et al. Human botulism immune globulin for infant botulism. N Engl J Med
 • Aggressive hyperventilation after intubation worsening cerebral ischaemia.
 • A falling or flat measured sodium during treatment (failure of sodium to rise as glucose falls) is a warning sign, not a reassurance.
 • Giving bicarbonate for acidosis in DKA, which increases cerebral oedema risk.`,
-    sources: `ISPAD Clinical Practice Consensus Guidelines 2022: Diabetic ketoacidosis and hyperglycemic hyperosmolar state (Glaser N et al. Pediatr Diabetes, 2022).
-Muir AB et al. Cerebral edema in childhood diabetic ketoacidosis: natural history, radiographic findings, and early identification. Diabetes Care, 2004.`
+    sources: `Glaser N, Fritsch M, Priyambada L, et al. ISPAD Clinical Practice Consensus Guidelines 2022: Diabetic ketoacidosis and hyperglycemic hyperosmolar state. Pediatr Diabetes. 2022.
+Muir AB, Quisling RG, Rosenbloom AL. Cerebral edema in childhood diabetic ketoacidosis: natural history, radiographic findings, and early identification. Diabetes Care. 2004.`
   },
   "euglycemic-dka-hhs": {
     presentation: `Two hyperglycaemic emergencies that are missed because the glucose misleads.
@@ -220,8 +219,8 @@ Muir AB et al. Cerebral edema in childhood diabetic ketoacidosis: natural histor
 • Giving HHS insulin early and fast, before fluids — precipitous osmolality falls risk cerebral oedema.
 • Underestimating HHS dehydration and potassium losses because blood pressure is initially maintained.
 • Missing mixed DKA / HHS physiology and applying only one protocol.`,
-    sources: `ISPAD Clinical Practice Consensus Guidelines 2022: Diabetic ketoacidosis and hyperglycemic hyperosmolar state (Glaser N et al. Pediatr Diabetes, 2022).
-FDA / MHRA safety communications on SGLT2 inhibitor-associated euglycemic ketoacidosis.`
+    sources: `Glaser N, Fritsch M, Priyambada L, et al. ISPAD Clinical Practice Consensus Guidelines 2022: Diabetic ketoacidosis and hyperglycemic hyperosmolar state. Pediatr Diabetes. 2022.
+U.S. Food and Drug Administration. FDA Drug Safety Communication: FDA warns that SGLT2 inhibitors for diabetes may result in a serious condition of too much acid in the blood. 2015.`
   },
   "thyroid-storm": {
     presentation: `Thyroid storm: life-threatening decompensated thyrotoxicosis with multi-organ dysfunction, usually in known or undiagnosed Graves disease, triggered by infection, surgery, trauma or missed antithyroid drugs.
@@ -256,8 +255,8 @@ FDA / MHRA safety communications on SGLT2 inhibitor-associated euglycemic ketoac
 • Reflex beta-blockade in decompensated heart failure without echo and specialist advice.
 • Waiting for thyroid function results before treating a clinically obvious storm.
 • Missing the precipitant — untreated sepsis will keep driving the storm despite thyroid-directed therapy.`,
-    sources: `Ross DS et al. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis (thyroid storm section).
-Burch HB, Wartofsky L. Life-threatening thyrotoxicosis: thyroid storm. Endocrinol Metab Clin North Am, 1993 (scoring system).`
+    sources: `Ross DS, Burch HB, Cooper DS, et al. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid. 2016.
+Burch HB, Wartofsky L. Life-threatening thyrotoxicosis: thyroid storm. Endocrinol Metab Clin North Am. 1993.`
   },
   "refeeding-syndrome": {
     presentation: `Refeeding syndrome: potentially fatal electrolyte and fluid shifts when feeding is restarted after a period of starvation, as insulin drives phosphate, potassium and magnesium intracellularly.
@@ -291,7 +290,7 @@ Burch HB, Wartofsky L. Life-threatening thyrotoxicosis: thyroid storm. Endocrino
 • Checking electrolytes only at baseline — the dangerous falls occur on days 2–5.
 • Treating a single low phosphate value once and advancing feeds anyway while levels keep falling.
 • Missing the risk in normal-weight children: prolonged critical illness, fasting and oncology treatment also cause refeeding syndrome.`,
-    sources: `da Silva JSV et al. ASPEN Consensus Recommendations for Refeeding Syndrome. Nutr Clin Pract, 2020.
-NICE NG69 / nutrition support principles and standard paediatric dietetic practice for refeeding in children.`
+    sources: `da Silva JSV, Seres DS, Sabino K, et al. ASPEN Consensus Recommendations for Refeeding Syndrome. Nutr Clin Pract. 2020.
+National Institute for Health and Care Excellence. Nutrition support for adults: oral nutrition support, enteral tube feeding and parenteral nutrition. Clinical guideline CG32. 2006 (updated 2017).`
   }
 });

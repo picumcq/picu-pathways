@@ -36,8 +36,8 @@ Object.assign(PATHWAY_CONTENT, {
 • Missing HSV — no vesicles does not exclude disseminated or CNS disease.
 • Missing UTI because a bag urine was used — bag specimens cannot rule in UTI; obtain catheter / suprapubic sample.
 • Discharging a febrile infant without documented follow-up within 24 h.`,
-    sources: `American Academy of Pediatrics Clinical Practice Guideline: Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old, Pediatrics 2021.
-Surviving Sepsis Campaign International Guidelines for Children, 2020 — for the ill-appearing / septic infant.`
+    sources: `Pantell RH et al. Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old. Pediatrics. 2021;148(2):e2021052228. DOI: 10.1542/peds.2021-052228. PMID: 34281996.
+Weiss SL et al. Surviving Sepsis Campaign International Guidelines for Children. Pediatr Crit Care Med. 2020.`
   },
   "toxic-shock": {
     presentation: `Acute fever, diffuse macular erythroderma (sunburn-like), hypotension and multisystem involvement — staphylococcal (menstrual / wound / post-surgical focus) or streptococcal (often with soft-tissue infection or necrotising fasciitis).
@@ -73,8 +73,9 @@ Surviving Sepsis Campaign International Guidelines for Children, 2020 — for th
 • Missing the retained foreign body or deep soft-tissue focus — source control is treatment, not an afterthought.
 • Attributing shock to TSS alone and missing necrotising fasciitis, which needs theatre, not observation.
 • Stopping the search for an alternative diagnosis when cultures identify another pathogen.`,
-    sources: `CDC Toxic Shock Syndrome case definitions and clinical guidance; Stevens et al., IDSA Practice Guidelines for Skin and Soft Tissue Infections, 2014 (TSS and necrotising infection sections).
-Surviving Sepsis Campaign International Guidelines for Children, 2020 — for shock management.`
+    sources: `Stevens DL et al. Practice guidelines for the diagnosis and management of skin and soft tissue infections: 2014 update by IDSA. Clin Infect Dis. 2014;59:e10-e52. DOI: 10.1093/cid/ciu444. PMID: 24973422.
+Centers for Disease Control and Prevention. Toxic Shock Syndrome: case definition and clinical guidance. CDC.
+Weiss SL et al. Surviving Sepsis Campaign International Guidelines for Children. Pediatr Crit Care Med. 2020.`
   },
   "misc-pathway": {
     presentation: `Multisystem Inflammatory Syndrome in Children: fever, inflammation and ≥ 2 organ systems involved, typically 2–6 weeks after SARS-CoV-2 infection.
@@ -110,8 +111,8 @@ Surviving Sepsis Campaign International Guidelines for Children, 2020 — for sh
 • Omitting the baseline echocardiogram — coronary and function findings change antiplatelet and anticoagulation decisions.
 • Stopping aspirin / follow-up early because the child looks well — coronary changes can evolve after discharge.
 • Rapid IVIG infusion in a child with poor ventricular function causing fluid overload.`,
-    sources: `CDC MIS-C case definition (updated 2023) and clinical guidance.
-American College of Rheumatology Clinical Guidance for MIS-C, 2022 update; American Academy of Pediatrics MIS-C interim guidance.`
+    sources: `Henderson LA et al. American College of Rheumatology Clinical Guidance for Multisystem Inflammatory Syndrome in Children (MIS-C): Version 3. Arthritis Rheumatol. 2022;74:e1-e20. DOI: 10.1002/art.42062. PMID: 35118829.
+Centers for Disease Control and Prevention. Multisystem Inflammatory Syndrome in Children (MIS-C): case definition (CSTE/CDC, 2023) and clinical guidance. CDC.`
   },
   "dengue-malaria": {
     presentation: `Febrile returned traveller or child from an endemic area — consider dengue and malaria in every such presentation.
@@ -147,8 +148,8 @@ American College of Rheumatology Clinical Guidance for MIS-C, 2022 update; Ameri
 • Over-transfusing fluids in dengue reabsorption or in malaria — both tip into pulmonary oedema.
 • Transfusing platelets for a number in dengue without bleeding — not indicated and can harm.
 • Forgetting hypoglycaemia in malaria — it recurs, including with quinine-era therapies and ongoing disease.`,
-    sources: `WHO Dengue: Guidelines for Diagnosis, Treatment, Prevention and Control, and WHO dengue fact / handbook updates on fluid management in severe dengue.
-WHO Guidelines for Malaria (updated 2022–2023) — IV artesunate dosing and severe malaria supportive care.`
+    sources: `World Health Organization. Dengue: Guidelines for Diagnosis, Treatment, Prevention and Control. WHO, 2009.
+World Health Organization. WHO Guidelines for Malaria. WHO, updated 2023 — severe malaria and IV artesunate.`
   },
   "trauma-survey": {
     presentation: `Injured child assessed by simultaneous primary survey and resuscitation: <C>ABCDE — catastrophic haemorrhage, Airway with cervical spine protection, Breathing, Circulation, Disability, Exposure.
@@ -183,8 +184,9 @@ WHO Guidelines for Malaria (updated 2022–2023) — IV artesunate dosing and se
 • Forgetting calcium and warming during massive transfusion.
 • Applying permissive hypotension to traumatic brain injury — a single hypotensive episode worsens outcome.
 • Missing non-accidental trauma because the resuscitation was the focus — document mechanism and inconsistencies factually.`,
-    sources: `Advanced Trauma Life Support (ATLS), 10th edition — primary survey and paediatric considerations.
-CRASH-2 (tranexamic acid within 3 h) and paediatric major haemorrhage / balanced transfusion practice; Brain Trauma Foundation Guidelines for Severe TBI in Infants, Children and Adolescents, 2019 — for TBI blood pressure targets.`
+    sources: `American College of Surgeons. Advanced Trauma Life Support (ATLS) Student Course Manual. 10th ed. 2018.
+CRASH-2 Collaborators. Effects of tranexamic acid on death, vascular occlusive events, and transfusion requirement in bleeding trauma patients (CRASH-2). Lancet. 2010;376:23-32. DOI: 10.1016/S0140-6736(10)60835-5.
+Kochanek PM et al. Guidelines for the Management of Pediatric Severe Traumatic Brain Injury, Third Edition. Pediatr Crit Care Med. 2019.`
   },
   "burns": {
     presentation: `Burn injury assessed by ABCDE with airway first: flame burns in enclosed spaces, singed nasal hairs, soot in the oropharynx, hoarseness or stridor predict inhalation injury and airway swelling.
@@ -220,8 +222,8 @@ CRASH-2 (tranexamic acid within 3 h) and paediatric major haemorrhage / balanced
 • Treating the Parkland number as fixed — over-resuscitation (fluid creep) causes compartment syndromes and pulmonary oedema.
 • Cooling the child into hypothermia with wet dressings over large areas.
 • Missing carbon monoxide poisoning — standard pulse oximetry reads falsely normal; check carboxyhaemoglobin.`,
-    sources: `Advanced Burn Life Support (ABLS) Provider Manual — Parkland resuscitation, paediatric maintenance fluids and referral criteria.
-International Society for Burn Injuries (ISBI) Practice Guidelines for Burn Care — fluid titration to urine output and escharotomy indications.`
+    sources: `American Burn Association. Advanced Burn Life Support (ABLS) Provider Manual. 2018 update.
+ISBI Practice Guidelines Committee. ISBI Practice Guidelines for Burn Care. Burns. 2016 (Part 1) and 2018 (Part 2).`
   },
   "drowning": {
     presentation: `Respiratory impairment from submersion / immersion in liquid — presentation ranges from asymptomatic to cough, hypoxaemia, pulmonary oedema / ARDS, coma and cardiac arrest.
@@ -256,8 +258,8 @@ International Society for Burn Injuries (ISBI) Practice Guidelines for Burn Care
 • Stopping resuscitation early in hypothermia without considering ECLS and specialist advice.
 • Discharging a child who was hypoxaemic or symptomatic without an observation period — delayed pulmonary oedema occurs.
 • Forgetting to look for the precipitant (seizure, arrhythmia, intoxication, trauma) once breathing improves.`,
-    sources: `European Resuscitation Council / AHA guidance on drowning and resuscitation in special circumstances (PALS 2020).
-WHO Global Report on Drowning and Utstein-style drowning reporting recommendations; ELSO guidance for hypothermic / refractory cases considered for ECLS.`
+    sources: `Topjian AA et al. Part 4: Pediatric Basic and Advanced Life Support — 2020 AHA Guidelines for CPR and ECC. Circulation. 2020; European Resuscitation Council Guidelines 2021 — drowning / special circumstances.
+World Health Organization. Global Report on Drowning: Preventing a Leading Killer. WHO, 2014.`
   },
   "non-accidental-trauma": {
     presentation: `Injury that is unexplained, inconsistently explained, or incompatible with the child's development — presentation may be the injury itself, collapse / apnoea, seizures, or an incidental finding.
@@ -293,8 +295,9 @@ WHO Global Report on Drowning and Utstein-style drowning reporting recommendatio
 • Incomplete skeletal survey or no follow-up films — occult fractures are missed.
 • Leading questions or confrontational interviews that contaminate the history — document, do not interrogate.
 • Forgetting siblings, and forgetting that medical mimics must be tested for, not assumed.`,
-    sources: `Pierce et al. — TEN-4-FACESp clinical decision rule for bruising (JAMA Network Open 2021 validation).
-AAP Clinical Reports: Evaluation of Suspected Child Abuse, and Abusive Head Trauma in Infants and Children; local statutory safeguarding guidance.`
+    sources: `Pierce MC et al. Validation of a Clinical Decision Rule to Predict Abuse in Young Children Based on Bruising Characteristics (TEN-4-FACESp). JAMA Network Open. 2021;4:e215832. DOI: 10.1001/jamanetworkopen.2021.5832. PMID: 33852003.
+Christian CW et al. The Evaluation of Suspected Child Abuse. Pediatrics (AAP Clinical Report). 2015 (reaffirmed).
+Narang SK et al. Abusive Head Trauma in Infants and Children. Pediatrics. 2020 (AAP Clinical Report).`
   },
   "acute-liver-failure": {
     presentation: `Paediatric acute liver failure (PALF): acute liver injury with coagulopathy not corrected by vitamin K — INR ≥ 1.5 with encephalopathy, or INR ≥ 2.0 even without encephalopathy, in a child without known chronic liver disease.
@@ -331,8 +334,8 @@ AAP Clinical Reports: Evaluation of Suspected Child Abuse, and Abusive Head Trau
 • Missing paracetamol because the history was not asked directly, or missing HSV / metabolic disease in infants.
 • Sedation that hides encephalopathy grade and delays transplant assessment.
 • Late referral — the commonest avoidable error; call the centre at diagnosis, not at deterioration.`,
-    sources: `Pediatric Acute Liver Failure Study Group (PALFSG) definitions and outcomes literature.
-King's College Criteria for transplant listing in acute liver failure; ESPGHAN / NASPGHAN guidance on paediatric acute liver failure evaluation and centre referral.`
+    sources: `Squires RH Jr et al. Acute liver failure in children: the first 348 patients in the Pediatric Acute Liver Failure Study Group. J Pediatr. 2006;148(5):652-658. DOI: 10.1016/j.jpeds.2005.12.051. PMID: 16737880.
+O'Grady JG, Alexander GJ, Hayllar KM, Williams R. Early indicators of prognosis in fulminant hepatic failure. Gastroenterology. 1989;97(2):439-445. PMID: 2490426. (King's College criteria — derived in adults; apply in children with caution.)`
   },
   "upper-gi-bleed": {
     presentation: `Haematemesis, coffee-ground vomiting, melaena, or acute anaemia with haemodynamic compromise from a source proximal to the ligament of Treitz.
@@ -367,8 +370,8 @@ King's College Criteria for transplant listing in acute liver failure; ESPGHAN /
 • Using balloon tamponade without a protected airway or experienced operator.
 • Missing portal hypertension as the underlying cause — first bleed may be its presentation.
 • Attributing all vomiting of blood to a Mallory–Weiss tear without excluding ulcer and varices.`,
-    sources: `ESPGHAN / NASPGHAN guidance on paediatric GI bleeding and portal hypertension (Baveno consensus principles adapted for children).
-Restrictive transfusion threshold evidence (Villanueva et al., NEJM 2013, adult UGIB) applied in paediatric practice; local major haemorrhage protocols.`
+    sources: `Villanueva C et al. Transfusion strategies for acute upper gastrointestinal bleeding. N Engl J Med. 2013;368:11-21.
+Baveno VII consensus on portal hypertension (de Franchis et al., J Hepatol. 2022) — principles adapted for children.`
   },
   "severe-pancreatitis": {
     presentation: `Acute pancreatitis — epigastric pain (may radiate to the back), vomiting and raised amylase / lipase (≥ 3 × upper limit of normal), with imaging where the picture is atypical.
@@ -404,7 +407,6 @@ Restrictive transfusion threshold evidence (Villanueva et al., NEJM 2013, adult 
 • Prophylactic antibiotics for sterile necrosis — they do not prevent infection and select resistance.
 • Early routine CT — it rarely changes first-day management and underestimates necrosis before 72 h.
 • Missing the drug cause (asparaginase, valproate) and re-exposing the child.`,
-    sources: `NASPGHAN Clinical Report: Management of Acute Pancreatitis in the Pediatric Population, 2018.
-INSPPIRE consortium recommendations and adult IAP / APA evidence-based guidelines adapted for paediatric fluid, nutrition and antibiotic principles.`
+    sources: `Abu-El-Haija M et al. Management of Acute Pancreatitis in the Pediatric Population: A Clinical Report From the NASPGHAN Pancreas Committee. J Pediatr Gastroenterol Nutr. 2018.`
   }
 });

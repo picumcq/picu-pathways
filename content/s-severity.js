@@ -3,7 +3,7 @@
 Object.assign(SCORE_DEFS, {
   "phoenix": {
     formula: `Phoenix Sepsis Score = Respiratory (0-3) + Cardiovascular (0-6) + Coagulation (0-2) + Neurologic (0-2). Sepsis = suspected infection + total ≥2. Septic shock = sepsis + ≥1 cardiovascular point.`,
-    note: `Sanchez-Pinto et al., JAMA 2024 (International Consensus Criteria for Pediatric Sepsis and Septic Shock). Use the worst values in the first 24 h. Applies to children <18 years with suspected or confirmed infection (not term newborns / preterm neonates <37 weeks postconceptional age). S/F ratio only valid when SpO2 ≤97%. MAP cut-offs below are the published JAMA 2024 table values. DRAFT — pending clinical review.`,
+    note: `Schlapbach et al., JAMA 2024;331(8):665-674 (doi:10.1001/jama.2024.0179; PMID 38245889) (International Consensus Criteria for Pediatric Sepsis and Septic Shock); Sanchez-Pinto et al., JAMA 2024;331(8):675-686 (doi:10.1001/jama.2024.0196; PMID 38245897) (development and validation of the Phoenix Criteria). Use the worst values in the first 24 h. Applies to children <18 years with suspected or confirmed infection (not term newborns / preterm neonates <37 weeks postconceptional age). S/F ratio only valid when SpO2 ≤97%. MAP cut-offs below are the published JAMA 2024 table values. DRAFT — pending clinical review.`,
     max: 13,
     resultLabel: "Phoenix Sepsis Score",
     items: [
@@ -64,7 +64,7 @@ Object.assign(SCORE_DEFS, {
   },
   "psofa": {
     formula: `pSOFA = sum of 6 organ subscores (each 0-4): respiratory + cardiovascular + coagulation + hepatic + renal + neurologic. Total 0-24.`,
-    note: `Matics & Sanchez-Pinto, Crit Care Med 2017 (pediatric adaptation of SOFA). Use the worst value for each variable in the 24 h period. MAP and creatinine are scored against the selected age band. A rising pSOFA over time indicates worsening organ dysfunction and is associated with higher mortality. DRAFT — pending clinical review.`,
+    note: `Matics & Sanchez-Pinto, JAMA Pediatr 2017;171(10):e172352 (doi:10.1001/jamapediatrics.2017.2352; PMID 28783810) (pediatric adaptation and validation of SOFA). Use the worst value for each variable in the 24 h period. MAP and creatinine are scored against the selected age band. A rising pSOFA over time indicates worsening organ dysfunction and is associated with higher mortality. DRAFT — pending clinical review.`,
     max: 24,
     resultLabel: "pSOFA score",
     items: [
@@ -130,7 +130,7 @@ Object.assign(SCORE_DEFS, {
   },
   "pelod2": {
     formula: `PELOD-2 = Neurologic (GCS + pupils, 0-9) + Cardiovascular (lactate + age-banded MAP, 0-10) + Renal (creatinine, 0-2) + Respiratory (P/F + PaCO2 + invasive ventilation, 0-8) + Hematologic (WBC + platelets, 0-4). Total 0-33.`,
-    note: `Leteurtre et al., Crit Care Med 2013. Use the most deranged value of each variable in the assessment period. MAP and creatinine points use the published age-band tables (creatinine thresholds: ≥70 / ≥23 / ≥35 / ≥51 / ≥59 / ≥93 micromol/L by ascending age band; entered here in mg/dL and converted). P/F threshold 458 mmHg corresponds to the published 61 kPa. Predicted mortality uses the published logistic relation logit = 0.47 x PELOD-2 − 6.61. DRAFT — pending clinical review.`,
+    note: `Leteurtre et al., Crit Care Med 2013;41(7):1761-1773 (doi:10.1097/CCM.0b013e31828a2bbd; PMID 23685639). Use the most deranged value of each variable in the assessment period. MAP and creatinine points use the published age-band tables (creatinine thresholds: ≥70 / ≥23 / ≥35 / ≥51 / ≥59 / ≥93 micromol/L by ascending age band; entered here in mg/dL and converted). P/F threshold 458 mmHg corresponds to the published 61 kPa. Predicted mortality uses the published logistic relation logit = 0.47 x PELOD-2 − 6.61. DRAFT — pending clinical review.`,
     max: 33,
     resultLabel: "PELOD-2 score",
     items: [
@@ -217,7 +217,7 @@ Object.assign(SCORE_DEFS, {
   },
   "pim3": {
     formula: `PIM3 logit = −1.7928 + 3.8233 x pupils fixed − 0.5378 x elective + 0.9763 x ventilated + 0.0671 x |base excess| − 0.0431 x SBP + 0.1716 x SBP²/1000 + 0.4214 x [(100 x FiO2) / PaO2] + recovery and diagnosis terms. Probability = e^logit / (1 + e^logit).`,
-    note: `Straney et al., Pediatr Crit Care Med 2013. Variables are collected at first contact / within the first hour of PICU admission. Pupils score only if BOTH are fixed and dilated (>3 mm). PIM3 is a population benchmarking model (risk-adjusted mortality / SMR), not an individual prognostic tool. Missing values are default-imputed to normal in the published model — enter all values for a valid estimate. DRAFT — pending clinical review.`,
+    note: `Straney et al., Pediatr Crit Care Med 2013;14(7):673-681 (doi:10.1097/PCC.0b013e31829760cf; PMID 23863821). Variables are collected at first contact / within the first hour of PICU admission. Pupils score only if BOTH are fixed and dilated (>3 mm). PIM3 is a population benchmarking model (risk-adjusted mortality / SMR), not an individual prognostic tool. Missing values are default-imputed to normal in the published model — enter all values for a valid estimate. DRAFT — pending clinical review.`,
     resultLabel: "Predicted mortality (%)",
     items: [
       { id: "sbp", label: "Systolic blood pressure at first contact (mmHg)", type: "number",

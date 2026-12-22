@@ -312,6 +312,7 @@ function viewDrug(id) {
     "<dt>Renal adjustment</dt><dd>" + pendingLine(d.renal) + "</dd>" +
     "<dt>Contraindications</dt><dd>" + pendingLine(d.contraindications) + "</dd>" +
     "<dt>Side effects</dt><dd>" + pendingLine(d.sideEffects) + "</dd>" +
+    (d.source ? "<dt>Source</dt><dd>" + esc(d.source) + "</dd>" : "") +
     "</dl></section>" +
     '<p class="source-line"><b>Note:</b> Always verify against your local formulary before prescribing.</p>';
 }
@@ -319,17 +320,17 @@ function viewDrug(id) {
 /* ---------------- Calculators ---------------- */
 const CALC_META = {
   pgcs:    { formula: "Total = Eye (1–4) + Verbal (1–5) + Motor (1–6). Range 3–15.",
-             source: "Teasdale & Jennett, Lancet 1974; pediatric verbal scale (James & Trauner modification)." },
+             source: "Teasdale G, Jennett B. Assessment of coma and impaired consciousness: a practical scale. Lancet. 1974;2(7872):81-84; paediatric verbal scale as modified for children (James & Trauner)." },
   fluids:  { formula: "Per 24 h: 100 mL/kg for the first 10 kg + 50 mL/kg for the next 10 kg + 20 mL/kg for each kg above 20 kg. Hourly ≈ the 4-2-1 rule.",
-             source: "Holliday & Segar, Pediatrics 1957." },
+             source: "Holliday MA, Segar WE. The maintenance need for water in parenteral fluid therapy. Pediatrics. 1957;19(4):823-832." },
   abg:     { formula: "AG = Na⁺ − (Cl⁻ + HCO₃⁻); albumin-corrected AG = AG + 0.25 × (40 − albumin in g/L). Winter's formula: expected PaCO₂ = 1.5 × HCO₃⁻ + 8 ± 2 mmHg.",
-             source: "Standard acid–base analysis (Henderson–Hasselbalch; Winter's formula)." },
+             source: "Method note: anion gap and Winter's formula are definitional acid-base arithmetic; Winter's formula source: Albert MS, Dell RB, Winters RW. Ann Intern Med. 1967;66(2):312-322." },
   energy:  { formula: "Defibrillation: 2 J/kg → 4 J/kg → subsequent up to 10 J/kg (not exceeding the adult dose). Synchronised cardioversion: 0.5–1 J/kg → 2 J/kg.",
-             source: "AHA Pediatric Advanced Life Support (PALS) Guidelines, Circulation 2020." },
+             source: "Topjian AA et al. Pediatric Basic and Advanced Life Support: 2020 American Heart Association Guidelines. Circulation. 2020;142(16 Suppl 2):S469-S523." },
   ett:     { formula: "Uncuffed ID (mm) = 4 + age/4 · Cuffed ID (mm) = 3.5 + age/4 · Oral depth (cm) ≈ 12 + age/2 (≈ 3 × ID). Neonates sized by weight.",
-             source: "Cole (1957); Khine et al., Anesthesiology 1997; AHA PALS." },
+             source: "Cole F. Pediatric formulas for the anesthesiologist. AMA J Dis Child. 1957;94(6):672-673; Khine HH et al. Comparison of cuffed and uncuffed endotracheal tubes in young children during general anesthesia. Anesthesiology. 1997;86(3):627-631. Note: this app's cuffed formula (age/4 + 3.5) is the later Duracher variant, not Khine's original age/4 + 3." },
   calcium: { formula: "Corrected Ca (mmol/L) = measured + 0.02 × (40 − albumin g/L). In mg/dL: corrected = measured + 0.8 × (4.0 − albumin g/dL).",
-             source: "Payne et al., BMJ 1973." }
+             source: "Payne RB, Little AJ, Williams RB, Milner JR. Interpretation of serum calcium in patients with abnormal serum proteins. Br Med J. 1973;4(5893):643-646. PMID: 4758544." }
 };
 
 function calcGroupName(gid) {

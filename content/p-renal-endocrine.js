@@ -37,9 +37,8 @@ Transfer to a centre with paediatric nephrology/CRRT if not available on site.`,
 • Missing a blocked catheter or urinary obstruction — the reversible cause
 • Creatinine lagging behind real GFR loss; a "normal" creatinine in a low-muscle-mass child can still be AKI
 • Contrast or imaging delayed unnecessarily — treat the child, protect the kidney in parallel`,
-    sources: `KDIGO Clinical Practice Guideline for Acute Kidney Injury, 2012 (staging and RRT indications), with KDIGO AKI guideline update work.
-Surviving Sepsis Campaign International Guidelines for Children, 2020 — fluid and organ support.
-Standard PICU references on CRRT and fluid overload thresholds.`
+    sources: `Kidney Disease: Improving Global Outcomes (KDIGO) Acute Kidney Injury Work Group. KDIGO Clinical Practice Guideline for Acute Kidney Injury. Kidney Int Suppl. 2012.
+Weiss SL et al. Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children. Pediatr Crit Care Med. 2020.`
   },
   "severe-dehydration": {
     presentation: `Severe dehydration, usually from gastroenteritis: ≥10% fluid loss with lethargy, sunken eyes and fontanelle, absent tears, dry mucous membranes, prolonged capillary refill, weak pulse, hypotension and oliguria.
@@ -73,9 +72,8 @@ Refeeding-style caution and slower correction if severe malnutrition coexists �
 • Using hypotonic fluids for deficit replacement
 • Missing DKA, sepsis or a surgical abdomen behind "gastroenteritis"
 • Estimating weight instead of weighing — every dose and volume depends on it`,
-    sources: `WHO Pocket Book of Hospital Care for Children — dehydration assessment, Plan C rapid IV rehydration and oral rehydration therapy.
-NICE NG51 / standard paediatric fluid guidance — deficit replacement and maintenance fluids.
-Advanced Paediatric Life Support (APLS) — hypovolaemic shock resuscitation.`
+    sources: `World Health Organization. Pocket Book of Hospital Care for Children. 2nd ed. WHO, 2013 — dehydration, Plan C and oral rehydration.
+National Institute for Health and Care Excellence. Intravenous fluid therapy in children and young people in hospital. NICE Guideline NG29. 2015.`
   },
   "hyperkalemia": {
     presentation: `Hyperkalemia is a membrane emergency: potassium **>5.5 mmol/L** is abnormal, **>6.5 mmol/L** or any ECG change demands immediate treatment.
@@ -111,9 +109,8 @@ Cardiac arrest with suspected hyperkalemia: prolonged CPR, repeated calcium, and
 • Rapid IV calcium push, or calcium and bicarbonate through the same line (precipitation)
 • Forgetting hidden potassium in fluids, feeds and drugs
 • Rebound hyperkalemia once shifting agents wear off — schedule the recheck`,
-    sources: `European Resuscitation Council / AHA PALS guidance on hyperkalemia management.
-Standard paediatric nephrology and Lexicomp-style dosing references for calcium, insulin–dextrose and salbutamol.
-KDIGO AKI guideline — electrolyte complications of AKI.`
+    sources: `Topjian AA et al. Part 4: Pediatric Basic and Advanced Life Support — 2020 AHA Guidelines for CPR and ECC. Circulation. 2020.
+Kidney Disease: Improving Global Outcomes (KDIGO). KDIGO Clinical Practice Guideline for Acute Kidney Injury. Kidney Int Suppl. 2012.`
   },
   "hyponatremia-siadh": {
     presentation: `Hyponatremia (<135 mmol/L) is usually dilutional or depletional; symptoms track speed of fall more than the number — headache, vomiting, irritability, then seizures and coma, typically <125 mmol/L or with a rapid drop.
@@ -151,9 +148,8 @@ Neurosurgical/endocrine work-up for a pituitary or hypothalamic cause of DI.`,
 • In DI, replacing urine losses with isotonic fluid — sodium climbs further; losses are free water
 • Stopping desmopressin/vasopressin without a plan — rebound polyuria and hypernatraemia
 • Fluid-restricting cerebral salt wasting as if it were SIADH — CSW needs salt and volume replacement; restriction deepens hypovolaemia and cerebral risk`,
-    sources: `European Society of Endocrinology / ESUR clinical practice guideline on hyponatraemia — correction limits and hypertonic saline for symptoms.
-Standard paediatric endocrine references for SIADH and central diabetes insipidus management.
-NICE guidance on intravenous fluids in children — isotonic maintenance and sodium monitoring.`
+    sources: `Spasovski G et al. Clinical practice guideline on diagnosis and treatment of hyponatraemia (European Society of Endocrinology / ERA-EDTA / ESICM). Nephrol Dial Transplant. 2014;29 Suppl 2:i1-i39. DOI: 10.1093/ndt/gfu040. PMID: 24569496.
+National Institute for Health and Care Excellence. Intravenous fluid therapy in children and young people in hospital. NICE Guideline NG29. 2015.`
   },
   "rhabdomyolysis": {
     presentation: `Muscle breakdown releasing myoglobin, potassium, phosphate and urate: muscle pain and weakness, dark tea- or cola-coloured urine, and a creatine kinase typically >5× upper limit, often >5,000 units/L.
@@ -189,9 +185,7 @@ Surgical review for compartment syndrome; metabolic team for recurrent episodes.
 • Treating early hypocalcaemia reflexively — it rebounds as hypercalcaemia in recovery
 • Missing compartment syndrome in a sedated or non-communicative child
 • Missing the trigger: ongoing seizures, a causative drug, or an undiagnosed metabolic myopathy`,
-    sources: `Standard PICU and paediatric nephrology references on rhabdomyolysis — early volume expansion and urine output targets.
-KDIGO AKI guideline — prevention and management of pigment-associated AKI.
-Reviews on exertional and paediatric rhabdomyolysis management (fluids first; no routine bicarbonate or mannitol).`
+    sources: `Kidney Disease: Improving Global Outcomes (KDIGO). KDIGO Clinical Practice Guideline for Acute Kidney Injury. Kidney Int Suppl. 2012 — pigment-associated AKI principles.`
   },
   "dka": {
     presentation: `Diabetic ketoacidosis: hyperglycaemia >11 mmol/L, pH <7.3 or bicarbonate <18 mmol/L, with ketonaemia/ketonuria — in known or new type 1 diabetes.
@@ -226,8 +220,8 @@ Endocrinology involved from diagnosis in every case; follow the local ISPAD-base
 • Missing cerebral oedema because headache and drowsiness are attributed to "just DKA"
 • Potassium omitted once urine flows — total body potassium is depleted however normal the level looks
 • Treating abdominal pain surgically before correcting DKA — and missing true appendicitis once DKA resolves`,
-    sources: `ISPAD Clinical Practice Consensus Guidelines 2022 — Diabetic ketoacidosis and hyperglycemic hyperosmolar state (Glaser et al., Pediatric Diabetes 2022).
-BSPED / NICE NG18 DKA guidance as local protocol cross-reference.`
+    sources: `Glaser N et al. ISPAD Clinical Practice Consensus Guidelines 2022: Diabetic ketoacidosis and hyperglycemic hyperosmolar state. Pediatr Diabetes. 2022;23:835-856. DOI: 10.1111/pedi.13406.
+National Institute for Health and Care Excellence. Diabetes (type 1 and type 2) in children and young people. NICE Guideline NG18. 2015 (updated).`
   },
   "hypoglycemia": {
     presentation: `Hypoglycaemia: glucose <3.0 mmol/L, or any low value with symptoms — in PICU think sepsis, liver failure, adrenal crisis, hyperinsulinism and inborn errors, not just missed feeds.
@@ -262,9 +256,7 @@ Any hypoglycaemic seizure: neuroprotective care, EEG/neuroimaging per course, an
 • A single bolus with no follow-on infusion — recurrence within the hour
 • Missing adrenal crisis or sepsis behind recurrent hypoglycaemia
 • Attributing every low glucose in a diabetic child to insulin and missing a second cause`,
-    sources: `ISPAD Clinical Practice Consensus Guidelines 2022 — hypoglycaemia assessment and management in diabetes.
-Standard paediatric endocrine and metabolic references — critical sample, D10% dosing and glucagon dosing.
-APLS guidance on hypoglycaemia in the seriously ill child.`
+    sources: `Abraham MB et al. ISPAD Clinical Practice Consensus Guidelines 2022: Assessment and management of hypoglycemia in children and adolescents with diabetes. Pediatr Diabetes. 2022.`
   },
   "adrenal-crisis": {
     presentation: `Adrenal crisis: acute cortisol deficiency causing refractory hypotensive shock, hypoglycaemia, hyponatraemia, hyperkalemia and acidosis — the shock does not respond to fluids and catecholamines until steroid is given.
@@ -299,9 +291,8 @@ If meningococcaemia is possible, follow the sepsis pathway in full, including pu
 • Hypoglycaemia missed or under-treated — check glucose in every shocked child
 • Steroids stopped abruptly after the crisis — taper and give the family a sick-day/emergency plan
 • Missing the infant with salt-wasting CAH labelled as gastroenteritis or sepsis`,
-    sources: `Society for Endocrinology / Endocrine Society guidance on adrenal crisis and adrenal insufficiency management.
-Standard paediatric endocrine references — hydrocortisone stress dosing in children.
-Surviving Sepsis Campaign International Guidelines for Children, 2020 — hydrocortisone in fluid- and catecholamine-refractory shock.`
+    sources: `Bornstein SR et al. Diagnosis and Treatment of Primary Adrenal Insufficiency: An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab. 2016;101:364-389. DOI: 10.1210/jc.2015-1710. PMID: 26760044.
+Weiss SL et al. Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children. Pediatr Crit Care Med. 2020 — hydrocortisone in catecholamine-refractory shock.`
   },
   "hyperammonemia": {
     presentation: `Hyperammonaemia is a neurotoxic emergency: ammonia >100 micromol/L in a sick neonate or >150 micromol/L in an older child needs same-hour action; level plus encephalopathy grade the urgency.
@@ -338,8 +329,6 @@ Neuroprotective PICU care for coma: avoid hyperthermia, treat seizures, monitor 
 • A delayed or mishandled ammonia sample causing false reassurance or false alarm
 • Waiting for confirmatory metabolic results before starting scavengers and dextrose
 • Late dialysis referral — ammonia exposure time, not the peak alone, drives brain injury`,
-    sources: `Guidelines for the diagnosis and management of urea cycle defects (Häberle et al., Journal of Inherited Metabolic Disease, 2019 revision).
-Standard inherited metabolic disease emergency protocols (BIMDG-style) — scavenger dosing, dialysis thresholds, carglumic acid.
-Standard PICU references on hyperammonaemia and continuous renal replacement for ammonia clearance.`
+    sources: `Häberle J et al. Suggested guidelines for the diagnosis and management of urea cycle disorders: first revision. J Inherit Metab Dis. 2019;42:1192-1230. DOI: 10.1002/jimd.12100. PMID: 30982989.`
   }
 });

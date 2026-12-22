@@ -17,7 +17,8 @@ Object.assign(DRUG_CONTENT, {
 • Use caution with a history of behavioural or psychiatric reactions to levetiracetam.`,
     sideEffects: `• Somnolence, dizziness, irritability and behavioural change (aggression, agitation) — most common in children.
 • Asthenia, headache, decreased appetite.
-• Rare: Stevens–Johnson syndrome, cytopenias, hepatic failure.`
+• Rare: Stevens–Johnson syndrome, cytopenias, hepatic failure.`,
+    source: `American Epilepsy Society (AES) guideline, Treatment of Convulsive Status Epilepticus (Glauser et al., Epilepsia 2016): levetiracetam 60 mg/kg IV (max 4500 mg) as a second-line agent — the dosing used in the ESETT trial (NEJM 2019). Status epilepticus loading is not a labelled KEPPRA indication; the 15-minute infusion follows the KEPPRA (levetiracetam) injection product label (DailyMed, UCB, Inc.).`
   },
   "fosphenytoin": {
     dosePerKg: 20,
@@ -37,7 +38,8 @@ Object.assign(DRUG_CONTENT, {
 • Caution: hypotension, severe cardiac disease, porphyria.`,
     sideEffects: `• Hypotension and arrhythmias (bradycardia, AV block) with rapid infusion — the main acute risk.
 • Pruritus and paraesthesia (transient, rate-related), nystagmus, ataxia, dizziness.
-• With ongoing phenytoin therapy: gingival hyperplasia, coarsened facies, Stevens–Johnson syndrome (risk higher with HLA-B*1502).`
+• With ongoing phenytoin therapy: gingival hyperplasia, coarsened facies, Stevens–Johnson syndrome (risk higher with HLA-B*1502).`,
+    source: `DailyMed: CEREBYX (fosphenytoin sodium) injection — US FDA product label, Pfizer Inc., label updated 2025 (paediatric status epilepticus loading dose 15-20 mg PE/kg at up to 2 mg PE/kg/min, max 150 mg PE/min).`
   },
   "mannitol": {
     dosePerKg: 1,
@@ -54,7 +56,8 @@ Object.assign(DRUG_CONTENT, {
 • Caution with a disrupted blood–brain barrier — rebound cerebral oedema can occur with repeated doses.`,
     sideEffects: `• Osmotic diuresis → hypovolaemia, hypotension and electrolyte loss (hypokalaemia, hyponatraemia or hypernatraemia).
 • Acute kidney injury with high cumulative doses / high osmolar gap (keep osmolar gap < 20 mOsm/kg).
-• Rebound rise in ICP, pulmonary oedema during the initial volume expansion phase.`
+• Rebound rise in ICP, pulmonary oedema during the initial volume expansion phase.`,
+    source: `DailyMed: MANNITOL injection — US FDA product label, Hospira, Inc., label updated 2026.`
   },
   "hypertonic-saline": {
     dosePerKg: 3,
@@ -70,7 +73,8 @@ Object.assign(DRUG_CONTENT, {
 • Caution: pre-existing hypernatraemia (Na > 160 mmol/L), severe hyperchloraemia / acidosis, pulmonary oedema or cardiac failure.`,
     sideEffects: `• Hypernatraemia and hyperchloraemic metabolic acidosis.
 • Volume overload / pulmonary oedema, phlebitis and tissue necrosis with peripheral extravasation.
-• Rapid sodium shifts: avoid abrupt falls in sodium after prolonged therapy (rebound cerebral oedema).`
+• Rapid sodium shifts: avoid abrupt falls in sodium after prolonged therapy (rebound cerebral oedema).`,
+    source: `DailyMed: SODIUM CHLORIDE 3% injection — US FDA product label, Fresenius Kabi USA, LLC, revised 2020.`
   },
   "calcium-gluconate": {
     dosePerKg: 60,
@@ -87,7 +91,8 @@ Object.assign(DRUG_CONTENT, {
 • Avoid rapid IV push in neonates (bradycardia / arrest risk).`,
     sideEffects: `• Bradycardia, hypotension and arrhythmias with rapid administration; cardiac arrest if pushed fast.
 • Extravasation → tissue necrosis and calcinosis cutis.
-• Hypercalcaemia with over-correction; chalky taste, flushing and a feeling of warmth during infusion.`
+• Hypercalcaemia with over-correction; chalky taste, flushing and a feeling of warmth during infusion.`,
+    source: `DailyMed: CALCIUM GLUCONATE injection — US FDA product label, Fresenius Kabi USA, LLC, label updated 2026.`
   },
   "sodium-bicarbonate": {
     dosePerKg: 1,
@@ -103,7 +108,8 @@ Object.assign(DRUG_CONTENT, {
 • Not a routine arrest drug — reserve for specific indications.`,
     sideEffects: `• Hypernatraemia and hyperosmolality (especially undiluted 8.4% in neonates — intraventricular haemorrhage risk).
 • Hypokalaemia, decreased ionised calcium, volume overload.
-• Paradoxical intracellular / CSF acidosis from generated CO₂; extravasation causes tissue necrosis.`
+• Paradoxical intracellular / CSF acidosis from generated CO₂; extravasation causes tissue necrosis.`,
+    source: `DailyMed: SODIUM BICARBONATE injection — US FDA product label, Hospira, Inc., revised 2025.`
   },
   "dextrose": {
     dosePerKg: 5,
@@ -120,7 +126,8 @@ Object.assign(DRUG_CONTENT, {
 • Do not delay the bolus for a confirmatory laboratory glucose if the bedside value is low and the child is symptomatic.`,
     sideEffects: `• Rebound hypoglycaemia if no maintenance glucose follows the bolus.
 • Hyperglycaemia and osmotic diuresis with repeated or concentrated doses.
-• Extravasation of concentrated solutions → tissue necrosis; hyponatraemia if large volumes of hypotonic dextrose are given.`
+• Extravasation of concentrated solutions → tissue necrosis; hyponatraemia if large volumes of hypotonic dextrose are given.`,
+    source: `DailyMed: DEXTROSE injection (5% and 10%) — US FDA product label, Baxter Healthcare Corporation, label updated 2026.`
   },
   "insulin": {
     dosePerKg: 0.05,
@@ -138,7 +145,8 @@ Object.assign(DRUG_CONTENT, {
 • Known insulin allergy (rare).`,
     sideEffects: `• Hypoglycaemia — the most common harm; hourly glucose monitoring is mandatory.
 • Hypokalaemia (insulin drives potassium intracellularly) — monitor and replace.
-• In DKA, overly rapid falls in glucose / osmolality are associated with cerebral oedema — follow ISPAD fluid and monitoring guidance.`
+• In DKA, overly rapid falls in glucose / osmolality are associated with cerebral oedema — follow ISPAD fluid and monitoring guidance.`,
+    source: `ISPAD Clinical Practice Consensus Guidelines 2022: Diabetic ketoacidosis and hyperglycemic hyperosmolar state (Pediatr Diabetes 2022;23:835-856; DOI 10.1111/pedi.13406): soluble insulin infusion 0.05-0.1 units/kg/h started after initial fluid resuscitation, with no insulin bolus.`
   },
   "hydrocortisone": {
     dosePerKg: 2,
@@ -155,7 +163,8 @@ Object.assign(DRUG_CONTENT, {
 • Relative cautions: hyperglycaemia, hypertension, active GI bleeding.`,
     sideEffects: `• Hyperglycaemia, hypertension, sodium and fluid retention, hypokalaemia.
 • Increased infection risk and masking of fever; GI irritation / bleeding.
-• With prolonged use: growth suppression, adrenal suppression on withdrawal (wean, do not stop abruptly after prolonged courses).`
+• With prolonged use: growth suppression, adrenal suppression on withdrawal (wean, do not stop abruptly after prolonged courses).`,
+    source: `DailyMed: SOLU-CORTEF (hydrocortisone sodium succinate) injection — US FDA product label, Pharmacia & Upjohn Company LLC, revised 2024.`
   },
   "magnesium": {
     dosePerKg: 50,
@@ -172,7 +181,8 @@ Object.assign(DRUG_CONTENT, {
 • Caution in myasthenia gravis (potentiates neuromuscular weakness) and with neuromuscular blockers.`,
     sideEffects: `• Hypotension and flushing — especially with rapid push; slow the infusion.
 • Respiratory depression, CNS depression, loss of deep tendon reflexes with high levels.
-• Bradycardia and heart block in toxicity — treat with IV calcium gluconate and stop the infusion.`
+• Bradycardia and heart block in toxicity — treat with IV calcium gluconate and stop the infusion.`,
+    source: `DailyMed: MAGNESIUM SULFATE injection — US FDA product label, Fresenius Kabi USA, LLC, revised 2017.`
   },
   "salbutamol": {
     dosePerKg: 15,
@@ -190,7 +200,8 @@ Object.assign(DRUG_CONTENT, {
 • Hypersensitivity to salbutamol (rare).`,
     sideEffects: `• Tachycardia and arrhythmias, tremor, agitation.
 • Hypokalaemia, hyperglycaemia.
-• Lactic acidosis (type B, drug-related) — a common cause of a rising lactate on infusion; myocardial strain / troponin rise with prolonged high-dose therapy.`
+• Lactic acidosis (type B, drug-related) — a common cause of a rising lactate on infusion; myocardial strain / troponin rise with prolonged high-dose therapy.`,
+    source: `British National Formulary for Children (BNFc), current online edition (via NICE): salbutamol for acute severe asthma — IV loading dose 15 micrograms/kg (child 2-17 years, max 250 micrograms) and continuous IV infusion 1-5 micrograms/kg/minute; nebulised dosing as stated.`
   },
   "ceftriaxone": {
     dosePerKg: 50,
@@ -208,7 +219,8 @@ Object.assign(DRUG_CONTENT, {
 • Severe immediate hypersensitivity to cephalosporins or prior serious beta-lactam allergy.`,
     sideEffects: `• Biliary sludge / pseudolithiasis (often reversible), diarrhoea, raised liver enzymes.
 • Rash, eosinophilia; rarely C. difficile colitis, haemolysis, Stevens–Johnson syndrome.
-• Pain at IM site; phlebitis with IV use.`
+• Pain at IM site; phlebitis with IV use.`,
+    source: `DailyMed: CEFTRIAXONE for injection — US FDA product label, Hikma Pharmaceuticals USA Inc.`
   },
   "vancomycin": {
     dosePerKg: 15,
@@ -225,7 +237,8 @@ Object.assign(DRUG_CONTENT, {
 • Red man syndrome is rate-related, not a true allergy — slow the infusion and give an antihistamine rather than abandoning therapy.`,
     sideEffects: `• Red man syndrome (flushing of face/neck/torso) with rapid infusion.
 • Nephrotoxicity (risk rises with high AUC, prolonged course and other nephrotoxins) and ototoxicity.
-• Neutropenia and eosinophilia with prolonged courses; rare DRESS / linear IgA disease.`
+• Neutropenia and eosinophilia with prolonged courses; rare DRESS / linear IgA disease.`,
+    source: `Therapeutic monitoring of vancomycin for serious MRSA infections: revised consensus guideline of ASHP, IDSA, PIDS and SIDP (Rybak et al., 2020): AUC24/MIC target 400-600; children 60-80 mg/kg/day divided every 6-8 hours for serious MRSA infection.`
   },
   "meropenem": {
     dosePerKg: 20,
@@ -243,6 +256,7 @@ Object.assign(DRUG_CONTENT, {
 • Interaction: meropenem markedly lowers valproate levels — avoid the combination where possible (loss of seizure control).`,
     sideEffects: `• Diarrhoea, nausea, rash, raised liver enzymes.
 • Seizures (uncommon; risk with CNS disease, high dose and renal failure).
-• C. difficile colitis; superinfection with resistant organisms or fungi on prolonged courses.`
+• C. difficile colitis; superinfection with resistant organisms or fungi on prolonged courses.`,
+    source: `DailyMed: MEROPENEM for injection — US FDA product label, Sagent Pharmaceuticals, revised 2025.`
   }
 });

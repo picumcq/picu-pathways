@@ -36,8 +36,7 @@ Consider macrophage activation syndrome if ferritin climbs with falling counts a
 • Giving IVIG but no echo, or an echo with no Z-scores recorded
 • Stopping aspirin early, or continuing high-dose aspirin beyond the afebrile switch point
 • Missing Kawasaki shock syndrome — it is IVIG-resistant more often and needs PICU, not just ward fluids`,
-    sources: `American Heart Association Scientific Statement: Diagnosis, Treatment, and Long-Term Management of Kawasaki Disease (McCrindle et al.), Circulation, 2017.
-Coronary Z-score classification and aspirin / IVIG dosing per AHA 2017.`
+    sources: `McCrindle BW, Rowley AH, Newburger JW, et al. Diagnosis, Treatment, and Long-Term Management of Kawasaki Disease: A Scientific Statement for Health Professionals From the American Heart Association. Circulation. 2017;135(17):e927-e999. DOI: 10.1161/CIR.0000000000000484. PMID: 28356445.`
   },
   "cardiac-tamponade": {
     presentation: `Pericardial fluid under pressure compressing the heart: filling fails, output falls, and deterioration can be abrupt.
@@ -73,8 +72,8 @@ Refractory shock before drainage can be achieved → discuss ECMO as a bridge on
 • Repeated fluid boluses instead of draining — a temporary bridge, not treatment
 • Missing late tamponade after chest drains are removed post-operatively
 • Assuming a small effusion cannot tamponade — acute, rapidly accumulating fluid tamponades at small volumes`,
-    sources: `European Society of Cardiology Guidelines on the Diagnosis and Management of Pericardial Diseases, 2015 (tamponade physiology and pericardiocentesis).
-AHA Pediatric Advanced Life Support Guidelines, 2020 — obstructive shock; standard post-operative cardiac surgical practice for resternotomy.`
+    sources: `Adler Y, Charron P, Imazio M, et al. 2015 ESC Guidelines for the diagnosis and management of pericardial diseases. Eur Heart J. 2015.
+Topjian AA, Raymond TT, Atkins D, et al. Part 4: Pediatric Basic and Advanced Life Support: 2020 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2020.`
   },
   "pulmonary-embolism": {
     presentation: `Venous thromboembolism obstructing the pulmonary circulation — uncommon in children but under-recognised, and usually provoked.
@@ -111,8 +110,8 @@ Any major bleeding on anticoagulation or thrombolysis → stop the infusion, urg
 • Using adult D-dimer thresholds to rule out PE in a hospitalised child with a CVC
 • Forgetting the contraceptive pill, nephrotic syndrome or a family thrombophilia history in the adolescent history
 • Thrombolysing without haematology involvement and a bleeding plan, or using a remembered adult dose in a child`,
-    sources: `American Society of Hematology 2018 Guidelines for Management of Venous Thromboembolism in Children (paediatric LMWH / UFH dosing and anti-Xa targets).
-CHEST Antithrombotic Therapy in Neonates and Children, 2012 (heparin loading and maintenance doses); thrombolysis dosing deliberately left to local protocol — published paediatric regimens vary widely.`
+    sources: `Monagle P, Cuello CA, Augustine C, et al. American Society of Hematology 2018 Guidelines for management of venous thromboembolism: treatment of pediatric venous thromboembolism. Blood Adv. 2018;2(22):3292-3316. DOI: 10.1182/bloodadvances.2018024786. PMID: 30482766.
+Monagle P, Chan AKC, Goldenberg NA, et al. Antithrombotic therapy in neonates and children: Antithrombotic Therapy and Prevention of Thrombosis, 9th ed: American College of Chest Physicians Evidence-Based Clinical Practice Guidelines. Chest. 2012.`
   },
   "hypertensive-emergency": {
     presentation: `Severe hypertension with acute end-organ damage — this, not the number alone, defines the emergency.
@@ -150,8 +149,8 @@ Failure of two IV agents to control BP → re-image for a secondary cause (renal
 • Sublingual / immediate-release nifedipine — unpredictable, precipitous falls; not recommended in children
 • Labetalol in asthma or acute heart failure, or beta-blockade before alpha-blockade in phaeochromocytoma
 • Missing raised intracranial pressure — lowering systemic BP there can worsen cerebral perfusion`,
-    sources: `American Academy of Pediatrics Clinical Practice Guideline for Screening and Management of High Blood Pressure in Children and Adolescents, 2017 (emergency definitions and the 25% in 8 hours rule).
-European Society of Hypertension Guidelines for the Management of High Blood Pressure in Children and Adolescents, 2016; IV drug doses per BNF for Children / standard paediatric formularies.`
+    sources: `Flynn JT, Kaelber DC, Baker-Smith CM, et al. Clinical Practice Guideline for Screening and Management of High Blood Pressure in Children and Adolescents. Pediatrics. 2017.
+Lurbe E, Agabiti-Rosei E, Cruickshank JK, et al. 2016 European Society of Hypertension guidelines for the management of high blood pressure in children and adolescents. J Hypertens. 2016.`
   },
   "tension-pneumothorax": {
     presentation: `Air under pressure in the pleural space collapsing the lung and obstructing venous return — a clinical diagnosis; do not wait for imaging.
@@ -187,8 +186,8 @@ A deteriorating child with a drain in situ is re-assessed as a fresh emergency e
 • Assuming an in-situ drain excludes tension pneumothorax — blocked and displaced drains are a classic PICU trap
 • Clamping a bubbling drain — never clamp a drain with an air leak; it recreates tension
 • Inserting the drain too low or medially — use the triangle of safety and image guidance for non-emergency drains`,
-    sources: `Advanced Trauma Life Support (ATLS), 10th edition — tension pneumothorax recognition, needle / finger decompression and drain sizing.
-British Thoracic Society Pleural Disease Guideline, 2023, and standard PICU practice for drain troubleshooting; drain size by the 4 × ETT rule of thumb.`
+    sources: `American College of Surgeons Committee on Trauma. Advanced Trauma Life Support: Student Course Manual. 10th edition. American College of Surgeons; 2018.
+Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax. 2023.`
   },
   "bacterial-tracheitis": {
     presentation: `Bacterial superinfection of a virus-damaged trachea — classically follows croup and turns a barky child toxic.
@@ -224,8 +223,8 @@ Prolonged ventilation, subglottic stenosis or repeated obstruction → tertiary 
 • Choosing the predicted tube size and forcing it through an oedematous subglottis
 • Forgetting MRSA cover — S. aureus is the lead organism and beta-lactam-only regimens miss it
 • Underestimating tube blockage after intubation: thick secretions obstruct small tubes fast`,
-    sources: `Standard paediatric airway and PICU references on bacterial tracheitis (airway in theatre, S. aureus predominance, vancomycin plus third-generation cephalosporin cover).
-Antibiotic doses per BNF for Children; local microbiology policy governs final choice.`
+    sources: `Tebruegge M, Pantazidou A, Thorburn K, et al. Bacterial tracheitis: a multi-centre perspective. Scand J Infect Dis. 2009;41(8):548-557. DOI: 10.1080/00365540902913478. PMID: 19401934.
+Tebruegge M, Pantazidou A, Yau C, Chisti MJ, Curtis N. Bacterial tracheitis - tremendously rare, but truly important: a systematic review. J Pediatr Infect Dis. 2009;4(3):199-209. DOI: 10.3233/JPI-2009-0179.`
   },
   "aspiration-pneumonitis": {
     presentation: `Two different diseases share a name — separating them decides whether antibiotics are needed.
@@ -261,7 +260,7 @@ Aspiration during anaesthesia or a rapid-sequence event → inform the anaesthet
 • Missing the second phase: initial chemical improvement followed by bacterial superinfection at 48–72 hours
 • Restarting feeds at the same rate, position and route that caused the event
 • Attributing every post-aspiration infiltrate to infection and missing pulmonary oedema or simple atelectasis`,
-    sources: `Aspiration pneumonitis and pneumonia: distinction, supportive care and selective antibiotic use per standard critical care references (Marik, NEJM 2001, and subsequent reviews).
-IDSA / ATS community- and hospital-acquired pneumonia principles for bacterial superinfection; antibiotic choice deliberately left to local antimicrobial policy.`
+    sources: `Marik PE. Aspiration pneumonitis and aspiration pneumonia. N Engl J Med. 2001.
+Mandell LA, Wunderink RG, Anzueto A, et al. Infectious Diseases Society of America/American Thoracic Society consensus guidelines on the management of community-acquired pneumonia in adults. Clin Infect Dis. 2007.`
   }
 });

@@ -34,8 +34,9 @@ Object.assign(PATHWAY_CONTENT, {
 • Missing early disease because the first rash is blanching or sparse — re-examine the whole skin, including nappy area and conjunctivae.
 • Forgetting contact chemoprophylaxis and public health notification.
 • Tight dressings, cold exposure or arterial lines worsening an ischaemic limb.`,
-    sources: `NICE Guideline NG51: Sepsis — recognition, diagnosis and early management; NICE meningitis (bacterial) and meningococcal disease guidance.
-Surviving Sepsis Campaign International Guidelines for Children, 2020 — shock, vasoactive and stress-dose steroid principles.`
+    sources: `National Institute for Health and Care Excellence. Sepsis: recognition, diagnosis and early management. NICE guideline NG51. 2016.
+National Institute for Health and Care Excellence. Meningitis (bacterial) and meningococcal disease: recognition, diagnosis and management. NICE guideline NG240. 2024.
+Weiss SL, Peters MJ, Alhazzani W, et al. Surviving Sepsis Campaign International Guidelines for the Management of Septic Shock and Sepsis-Associated Organ Dysfunction in Children. Pediatr Crit Care Med. 2020;21(2):e52-e106. DOI: 10.1097/PCC.0000000000002198. PMID: 32032273.`
   },
   "invasive-fungal": {
     presentation: `Invasive fungal infection in the immunocompromised child: prolonged neutropenia, haematopoietic stem cell transplant, high-dose steroids, central venous catheter, TPN, broad-spectrum antibiotics, mucositis or prior ICU stay.
@@ -71,8 +72,9 @@ Surviving Sepsis Campaign International Guidelines for Children, 2020 — shock,
 • Using voriconazole when Mucorales is possible — it has no activity against it.
 • Missing voriconazole interactions and hepatotoxicity — levels and LFTs are mandatory, not optional.
 • Stopping the bacterial work-up once a fungus is found — mixed infection is common in this host.`,
-    sources: `IDSA Clinical Practice Guideline for the Management of Candidiasis, 2016; IDSA Practice Guidelines for the Diagnosis and Management of Aspergillosis, 2016.
-ECIL (European Conference on Infections in Leukaemia) paediatric recommendations for invasive fungal disease in immunocompromised children.`
+    sources: `Pappas PG, Kauffman CA, Andes DR, et al. Clinical Practice Guideline for the Management of Candidiasis: 2016 Update by the Infectious Diseases Society of America. Clin Infect Dis. 2016.
+Patterson TF, Thompson GR 3rd, Denning DW, et al. Practice Guidelines for the Diagnosis and Management of Aspergillosis: 2016 Update by the Infectious Diseases Society of America. Clin Infect Dis. 2016.
+Groll AH, Castagnola E, Cesaro S, et al. Fourth European Conference on Infections in Leukaemia (ECIL-4): guidelines for diagnosis, prevention, and treatment of invasive fungal diseases in paediatric patients with cancer or allogeneic haemopoietic stem-cell transplantation. Lancet Oncol. 2014.`
   },
   "tetanus": {
     presentation: `Generalised tetanus (Clostridium tetani toxin): trismus (lockjaw), risus sardonicus, neck and back rigidity, painful generalised spasms triggered by light, noise or touch, progressing over days from a wound that may be trivial or unnoticed.
@@ -107,8 +109,8 @@ ECIL (European Conference on Infections in Leukaemia) paediatric recommendations
 • Giving penicillin as first-line antibiotic when metronidazole is available.
 • Treating autonomic surges with long-acting agents without excluding pain, hypoxia or a full bladder.
 • Forgetting that recovery takes weeks — nutrition, physiotherapy and family expectations need planning from day one.`,
-    sources: `WHO Tetanus vaccines position paper and WHO clinical management guidance for tetanus (dark quiet nursing, HTIG, metronidazole, magnesium).
-CDC Tetanus clinical guidance — immunoglobulin dosing and wound management.`
+    sources: `World Health Organization. Tetanus vaccines: WHO position paper - February 2017. Wkly Epidemiol Rec. 2017;92(6):53-76.
+Centers for Disease Control and Prevention. Tetanus. In: Epidemiology and Prevention of Vaccine-Preventable Diseases (Pink Book). CDC.`
   },
   "febrile-neutropenia": {
     presentation: `Fever in a neutropenic child: single temperature ≥ 38.3°C, or ≥ 38.0°C sustained over 1 hour, with ANC < 0.5 × 10⁹/L (or < 1.0 and falling) — usually chemotherapy-induced.
@@ -143,8 +145,8 @@ CDC Tetanus clinical guidance — immunoglobulin dosing and wound management.`
 • Routine vancomycin for every episode — it adds nephrotoxicity without benefit outside its indications.
 • Rectal examination, suppositories or IM injections in the neutropenic, thrombocytopenic child.
 • Missing day-4 persistent fever as the fungal trigger point.`,
-    sources: `IDSA Clinical Practice Guideline for the Use of Antimicrobial Agents in Neutropenic Patients with Cancer (Freifeld et al., updated) — adapted for paediatrics.
-Lehrnbecher et al., Guideline for the Management of Fever and Neutropenia in Children with Cancer and/or Undergoing HSCT, Journal of Clinical Oncology 2017 (paediatric-specific update 2023).`
+    sources: `Freifeld AG, Bow EJ, Sepkowitz KA, et al. Clinical practice guideline for the use of antimicrobial agents in neutropenic patients with cancer: 2010 update by the Infectious Diseases Society of America. Clin Infect Dis. 2011.
+Lehrnbecher T, Robinson PD, Ammann RA, et al. Guideline for the Management of Fever and Neutropenia in Pediatric Patients With Cancer and Hematopoietic Cell Transplantation Recipients: 2023 Update. J Clin Oncol. 2023;41(9):1774-1785. DOI: 10.1200/JCO.22.02224.`
   },
   "hlh-mas": {
     presentation: `Haemophagocytic lymphohistiocytosis: unremitting fever, splenomegaly, cytopenias and hyperinflammation from uncontrolled T-cell / macrophage activation — primary (genetic, often infants) or secondary to infection (classically EBV), malignancy or rheumatic disease.
@@ -179,8 +181,8 @@ Lehrnbecher et al., Guideline for the Management of Fever and Neutropenia in Chi
 • Giving etoposide or protocol steroids without haematology direction and a trigger search (malignancy must not be masked).
 • Missing CNS disease — check for it; it changes protocol intensity.
 • In MAS, escalating steroids alone for days while withholding anakinra / rheumatology input.`,
-    sources: `Henter et al., HLH-2004: Diagnostic and Therapeutic Guidelines for Hemophagocytic Lymphohistiocytosis, Pediatric Blood & Cancer 2007.
-Ravelli et al., 2016 Classification Criteria for Macrophage Activation Syndrome Complicating Systemic Juvenile Idiopathic Arthritis (EULAR / ACR / PRINTO); EULAR / PReS recommendations for MAS management.`
+    sources: `Henter JI, Horne A, Arico M, et al. HLH-2004: Diagnostic and therapeutic guidelines for hemophagocytic lymphohistiocytosis. Pediatr Blood Cancer. 2007.
+Ravelli A, Minoia F, Davi S, et al. 2016 Classification Criteria for Macrophage Activation Syndrome Complicating Systemic Juvenile Idiopathic Arthritis: A European League Against Rheumatism/American College of Rheumatology/Paediatric Rheumatology International Trials Organisation Collaborative Initiative. Arthritis Rheumatol. 2016.`
   },
   "cart-crs-icans": {
     presentation: `Cytokine release syndrome after CAR-T cell therapy: fever is the first sign, typically within the first 1–2 weeks, progressing to hypotension and hypoxia from capillary leak and vasodilation; graded by ASTCT criteria.
@@ -215,8 +217,8 @@ Ravelli et al., 2016 Classification Criteria for Macrophage Activation Syndrome 
 • Large fluid boluses into capillary leak — reassess and start vasoactives early.
 • Missing non-convulsive seizures in the quiet, aphasic child — EEG early.
 • Improvising immunosuppression outside the product protocol without the CAR-T team.`,
-    sources: `Lee et al., ASTCT Consensus Grading for Cytokine Release Syndrome and Neurologic Toxicity Associated with Immune Effector Cells, Biology of Blood and Marrow Transplantation 2019.
-EBMT / JACIE and ASTCT practice recommendations for CRS and ICANS management; product-specific (tisagenlecleucel) prescribing information for tocilizumab dosing.`
+    sources: `Lee DW, Santomasso BD, Locke FL, et al. ASTCT Consensus Grading for Cytokine Release Syndrome and Neurologic Toxicity Associated with Immune Effector Cells. Biol Blood Marrow Transplant. 2019.
+Yakoub-Agha I, Chabannon C, Bader P, et al. Management of adults and children undergoing chimeric antigen receptor T-cell therapy: best practice recommendations of the European Society for Blood and Marrow Transplantation (EBMT) and the Joint Accreditation Committee of ISCT and EBMT (JACIE). Haematologica. 2020.`
   },
   "oncologic-emergencies": {
     presentation: `Superior vena cava syndrome / mediastinal mass: orthopnoea, cough, stridor, facial and upper-limb swelling, venous distension and headache — the airway and tracheobronchial tree may be compressed as well as the SVC.
@@ -250,8 +252,8 @@ EBMT / JACIE and ASTCT practice recommendations for CRS and ICANS management; pr
 • Delaying dexamethasone in cord compression until imaging and referrals are complete.
 • Attributing back pain in a child with cancer to constipation or strain without examining neurology.
 • Upper-limb central access and infusions in established SVC obstruction.`,
-    sources: `ASTCT / paediatric oncology emergency guidance and standard references on mediastinal mass anaesthetic risk (anterior mediastinal mass: avoid GA without a rescue plan).
-NICE and paediatric oncology (CCLG) guidance on metastatic spinal cord compression — urgent MRI and immediate corticosteroids; Children's Cancer and Leukaemia Group emergency guidance.`
+    sources: `McLeod M. Anterior mediastinal masses in children. BJA Educ. 2019;19(1):21-26. DOI: 10.1016/j.bjae.2018.10.001.
+Symptomatic malignant spinal cord compression in children: a single-center experience. Ital J Pediatr. 2019;45:80. DOI: 10.1186/s13052-019-0671-5. PMID: 31300063. (Cord-compression section: presentation, urgent MRI and corticosteroid/neurosurgical practice.)`
   },
   "splenic-sequestration": {
     presentation: `Acute splenic sequestration in sickle cell disease: sudden splenic enlargement with an acute haemoglobin drop of ≥ 2 g/dL from the child's baseline, reticulocytosis, and thrombocytopenia — blood is pooled in the spleen, not lost or haemolysed alone.
@@ -285,8 +287,8 @@ NICE and paediatric oncology (CCLG) guidance on metastatic spinal cord compressi
 • Confusing sequestration with aplastic crisis — the reticulocyte count separates them and changes management.
 • Missing recurrence after apparent stabilisation.
 • Discharging without a recurrence plan, vaccination check and family spleen-palpation education.`,
-    sources: `National Heart, Lung, and Blood Institute: Evidence-Based Management of Sickle Cell Disease, Expert Panel Report 2014 — acute splenic sequestration and cautious transfusion.
-British Society for Haematology guidance on the management of acute and chronic complications of sickle cell disease in children.`
+    sources: `National Heart, Lung, and Blood Institute. Evidence-Based Management of Sickle Cell Disease: Expert Panel Report, 2014. National Institutes of Health; 2014.
+Davis BA, Allard S, Qureshi A, et al. Guidelines on red cell transfusion in sickle cell disease. Br J Haematol. 2017.`
   },
   "surgical-abdomen": {
     presentation: `Bowel obstruction / surgical abdomen in the PICU child: vomiting (bilious vomiting is always pathological), abdominal distension, absent or reduced stool, pain, and a tender, silent or high-pitched abdomen.
@@ -321,8 +323,8 @@ British Society for Haematology guidance on the management of acute and chronic 
 • Attributing distension and vomiting in a sedated PICU patient to ileus alone for days.
 • Under-resuscitating third-space and NG losses, then blaming the kidneys.
 • Missing an incarcerated hernia — examine the groins and hernia orifices in every obstructed child.`,
-    sources: `Standard paediatric surgical emergency references: malrotation / volvulus and intussusception management (Ladd procedure; enema reduction with surgical cover).
-Surviving Sepsis Campaign International Guidelines for Children, 2020 — for the septic / peritonitic presentation; local intra-abdominal infection antimicrobial policy.`
+    sources: `Svetanoff WJ, Srivatsa S, Diefenbach K, Nwomeh BC. Diagnosis and management of intestinal rotational abnormalities with or without volvulus in the pediatric population. Semin Pediatr Surg. 2022;31(1):151141. DOI: 10.1016/j.sempedsurg.2022.151141. PMID: 35305800.
+Weiss SL, Peters MJ, Alhazzani W, et al. Surviving Sepsis Campaign International Guidelines for the Management of Septic Shock and Sepsis-Associated Organ Dysfunction in Children. Pediatr Crit Care Med. 2020;21(2):e52-e106. DOI: 10.1097/PCC.0000000000002198. PMID: 32032273.`
   },
   "necrotizing-enterocolitis": {
     presentation: `Necrotizing enterocolitis: predominantly the preterm neonate — feeding intolerance, bilious / blood-stained aspirates, abdominal distension and tenderness, bloody stools, apnoea and temperature instability progressing to sepsis, shock and perforation.
@@ -357,7 +359,8 @@ Surviving Sepsis Campaign International Guidelines for Children, 2020 — for th
 • Delaying the surgical call until free air appears — deterioration on medical therapy is itself an operative trigger.
 • Post-operative: unrecognised line sepsis and cholestasis during prolonged TPN — line care and nutrition review are daily business.
 • Missing strictures in the recovering infant who fails to progress on feeds.`,
-    sources: `Bell staging of necrotizing enterocolitis (Bell et al., modified by Walsh & Kliegman) — standard staging used in neonatal practice.
-Cochrane and neonatal network guidance on NEC management: bowel rest, broad-spectrum antibiotics, surgical indications (pneumoperitoneum, deterioration) and peritoneal drainage evidence (NEST trial).`
+    sources: `Bell MJ, Ternberg JL, Feigin RD, et al. Neonatal necrotizing enterocolitis: therapeutic decisions based upon clinical staging. Ann Surg. 1978.
+Walsh MC, Kliegman RM. Necrotizing enterocolitis: treatment based on staging criteria. Pediatr Clin North Am. 1986.
+Moss RL, Dimmitt RA, Barnhart DC, et al. Laparotomy versus peritoneal drainage for necrotizing enterocolitis and perforation. N Engl J Med. 2006;354(21):2225-2234. DOI: 10.1056/NEJMoa054605. PMID: 16723614.`
   }
 });

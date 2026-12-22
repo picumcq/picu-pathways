@@ -34,8 +34,8 @@ Refractory cardiogenic or septic shock → discuss early with an ECMO centre bef
 • Delaying vasoactives until central access is obtained
 • Missing obstructive causes — always check for tamponade and tension pneumothorax in the deteriorating ventilated child
 • Missing the duct-dependent neonate: check pre- and post-ductal saturations and femoral pulses`,
-    sources: `Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children, 2020.
-AHA Pediatric Advanced Life Support Guidelines, 2020 — shock recognition and management.`
+    sources: `Weiss SL et al. Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children. Pediatr Crit Care Med. 2020.
+Topjian AA et al. Part 4: Pediatric Basic and Advanced Life Support — 2020 AHA Guidelines for CPR and ECC. Circulation. 2020.`
   },
   "septic-shock": {
     presentation: `Sepsis with cardiovascular dysfunction: perfusion failure despite fluid, or a vasoactive requirement.
@@ -71,8 +71,8 @@ Refractory shock with worsening lactate / multi-organ failure → early ECMO cen
 • Treating warm shock as "well" because peripheries feel warm
 • Missing meningococcal disease or a surgical source (necrotising soft tissue infection, perforated viscus)
 • No stress-dose steroid considered in catecholamine-resistant shock or known adrenal suppression`,
-    sources: `Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children (Weiss et al.), 2020.
-NICE NG51 Sepsis: recognition, diagnosis and early management (paediatric thresholds).`
+    sources: `Weiss SL et al. Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children. Pediatr Crit Care Med. 2020.
+National Institute for Health and Care Excellence. Sepsis: recognition, diagnosis and early management. NICE Guideline NG51. 2016 (updated).`
   },
   "cardiogenic-shock": {
     presentation: `Pump failure: poor perfusion with signs of congestion — the child who gets worse with fluid.
@@ -107,8 +107,9 @@ Do not transport an unstable child for imaging before an echo and a support plan
 • Missing ALCAPA in an infant with "cardiomyopathy" and an ischaemic ECG
 • Missing incessant tachyarrhythmia as the cause rather than the consequence
 • Beta-blockers or calcium-channel blockers given for rate control in decompensated failure`,
-    sources: `AHA Scientific Statement: Treatment of Myocarditis in Children, 2021; AHA PALS 2020 (cardiogenic shock).
-Standard PICU post-operative and heart failure practice; ELSO Red Book (myocarditis as an ECLS indication).`
+    sources: `Law YM et al. Diagnosis and Management of Myocarditis in Children: A Scientific Statement From the American Heart Association. Circulation. 2021;144:e123-e135. DOI: 10.1161/CIR.0000000000001001. PMID: 34229446.
+Topjian AA et al. Part 4: Pediatric Basic and Advanced Life Support — 2020 AHA Guidelines for CPR and ECC. Circulation. 2020.
+Extracorporeal Life Support Organization. ELSO Red Book. 6th ed.`
   },
   "postop-lcos": {
     presentation: `Low cardiac output syndrome: predictable nadir **6–18 hours** after cardiopulmonary bypass in neonates and infants.
@@ -143,8 +144,8 @@ Any sudden deterioration: call for help, open the chest if tamponade is suspecte
 • Ignoring the 6–18 hour nadir — staffing and vigilance should peak then, not on arrival
 • Uncorrected hypocalcaemia or hypomagnesaemia blunting inotrope response
 • Hyperoxia and aggressive hyperventilation in single-ventricle physiology causing systemic steal`,
-    sources: `Standard congenital cardiac intensive care practice (post-bypass LCOS, milrinone prophylaxis — PRIMACORP trial, Hoffman et al., Circulation 2003).
-ELSO Red Book — post-cardiotomy ECLS. Local cardiac surgical unit protocols take precedence.`
+    sources: `Hoffman TM et al. Efficacy and safety of milrinone in preventing low cardiac output syndrome in infants and children after corrective surgery for congenital heart disease (PRIMACORP). Circulation. 2003;107:996-1002. DOI: 10.1161/01.CIR.0000051365.81920.28. PMID: 12600913.
+Extracorporeal Life Support Organization. ELSO Red Book. 6th ed. — post-cardiotomy ECLS.`
   },
   "postop-jet": {
     presentation: `Junctional ectopic tachycardia: narrow-complex tachycardia, typically **170–260 bpm**, with AV dissociation or retrograde P waves, usually within the first **24–72 h** after congenital heart surgery.
@@ -179,8 +180,7 @@ New arrhythmia with sudden deterioration → exclude tamponade and residual lesi
 • Ignoring fever — even 38 °C can sustain the rhythm
 • Amiodarone bolus given too fast, causing hypotension in a post-bypass ventricle
 • Forgetting the pacing wires: check thresholds and the atrial electrogram before labelling a rhythm`,
-    sources: `Standard congenital cardiac intensive care practice for post-operative JET (cooling, magnesium, amiodarone, overdrive pacing).
-AHA PALS 2020 — tachyarrhythmia recognition and cardioversion energies.`
+    sources: `Topjian AA et al. Part 4: Pediatric Basic and Advanced Life Support — 2020 AHA Guidelines for CPR and ECC. Circulation. 2020 — tachyarrhythmia management.`
   },
   "chylothorax": {
     presentation: `Milky pleural effluent after cardiac surgery or central line insertion, typically appearing once enteral feeds (containing fat) are established.
@@ -215,8 +215,8 @@ Any signs of sepsis in an immunoglobulin- and lymphocyte-depleted child → trea
 • Forgetting the hidden losses: lymphocytes, immunoglobulin, albumin, fat-soluble vitamins
 • Missing central venous thrombosis as the treatable driver
 • Prolonged conservative management in a Fontan patient whose venous pressures are the real problem`,
-    sources: `Standard congenital cardiac surgical practice for post-operative chylothorax (MCT diet, gut rest/TPN, octreotide, duct ligation thresholds).
-Octreotide dosing deliberately stated qualitatively — published paediatric regimens vary and local protocol governs.`
+    sources: `Mery CM et al. Incidence and treatment of chylothorax after cardiac surgery in children: analysis of a large multi-institution database. J Thorac Cardiovasc Surg. 2014;147(2):678-686.e1. PMID: 24246545.
+Note: no randomised guideline exists for post-operative chylothorax management; dietary, octreotide and surgical steps reflect the practice patterns documented in the above cohort and standard paediatric cardiac surgical practice — verify against local protocol.`
   },
   "svt": {
     presentation: `Supraventricular tachycardia: abrupt-onset regular narrow-complex tachycardia, usually **> 220 bpm** in infants and **> 180 bpm** in older children, with absent / abnormal P waves.
@@ -251,7 +251,7 @@ Wide-complex or irregular pre-excited rhythms → specialist management; avoid A
 • Verapamil in infants — can cause cardiovascular collapse; not a paediatric SVT drug
 • Treating sinus tachycardia from sepsis / hypovolaemia as SVT
 • Sedating for cardioversion while the unstable child waits — shock first if sedation would delay`,
-    sources: `AHA Pediatric Advanced Life Support Guidelines, 2020 — tachycardia with a pulse algorithm (adenosine and synchronised cardioversion doses as above).`
+    sources: `Topjian AA et al. Part 4: Pediatric Basic and Advanced Life Support — 2020 AHA Guidelines for CPR and ECC. Circulation. 2020 — tachycardia with a pulse algorithm.`
   },
   "bradycardia-block": {
     presentation: `Bradycardia with poor perfusion is a pre-arrest state in children — the commonest cause is hypoxia, not primary cardiac disease.
@@ -285,8 +285,7 @@ Refractory bradycardia with poor perfusion despite drugs and pacing → consider
 • Waiting for a pacer while perfusion fails — epinephrine infusion is the bridge
 • Removing temporary pacing wires without checking the underlying rhythm and thresholds
 • Missing hyperkalaemia or digoxin toxicity as a reversible cause`,
-    sources: `AHA Pediatric Advanced Life Support Guidelines, 2020 — bradycardia with a pulse algorithm.
-Standard post-operative congenital cardiac practice for temporary and permanent pacing indications.`
+    sources: `Topjian AA et al. Part 4: Pediatric Basic and Advanced Life Support — 2020 AHA Guidelines for CPR and ECC. Circulation. 2020 — bradycardia with a pulse algorithm.`
   },
   "cardiac-arrest": {
     presentation: `Recognise arrest fast: unresponsive, absent or agonal breathing, no palpable central pulse (or pulse **< 60 bpm** with poor perfusion in an infant/child).
@@ -321,8 +320,8 @@ Decisions to stop: team-led, usually after at least 20–30 min of high-quality 
 • Wrong energy or unsynchronised / synchronised confusion: arrest rhythms get unsynchronised shocks
 • Forgetting glucose and potassium — both are common, treatable paediatric causes
 • Delayed resternotomy in the post-surgical child while waiting for imaging`,
-    sources: `AHA Pediatric Advanced Life Support Guidelines, 2020 — cardiac arrest algorithms and drug / energy doses as above.
-European Resuscitation Council Paediatric Life Support Guidelines, 2021 (concordant dosing).`
+    sources: `Topjian AA et al. Part 4: Pediatric Basic and Advanced Life Support — 2020 AHA Guidelines for CPR and ECC. Circulation. 2020.
+European Resuscitation Council Guidelines 2021: Paediatric Life Support. Resuscitation. 2021.`
   },
   "post-rosc": {
     presentation: `Return of spontaneous circulation starts a second, vulnerable phase — post-cardiac arrest syndrome: brain injury, myocardial dysfunction, systemic ischaemia–reperfusion and the original precipitating cause.
@@ -356,8 +355,9 @@ Prognostication is deferred: no neuroprognostic conclusions before **72 h** and 
 • Missing non-convulsive seizures in a paralysed or sedated child
 • Early, overconfident prognostication in the first 24 h
 • Forgetting the original cause — the sepsis, arrhythmia or surgical problem still needs treating`,
-    sources: `AHA Guidelines for CPR and ECC, 2020 — post-cardiac arrest care (paediatric); AHA Scientific Statement on Pediatric Post-Cardiac Arrest Care, 2019.
-TTM / targeted normothermia practice per THAPCA trials and local unit protocol.`
+    sources: `Topjian AA et al. Pediatric Post-Cardiac Arrest Care: A Scientific Statement From the American Heart Association. Circulation. 2019.
+Topjian AA et al. Part 4: Pediatric Basic and Advanced Life Support — 2020 AHA Guidelines for CPR and ECC. Circulation. 2020 — post-cardiac arrest care.
+Moler FW et al. Therapeutic Hypothermia after Out-of-Hospital Cardiac Arrest in Children (THAPCA). N Engl J Med. 2015.`
   },
   "ph-crisis": {
     presentation: `Pulmonary hypertensive crisis: acute rise in pulmonary vascular resistance → right ventricular failure, falling cardiac output and profound hypoxaemia, often within minutes.
@@ -392,8 +392,7 @@ Repeated crises → catheter laboratory review for residual lesions or a treatab
 • Large fluid boluses distending a failing RV and worsening septal shift
 • Dropping systemic pressure with sedative or vasodilator boluses — the RV perfuses against systemic pressure
 • Missing a simple DOPE cause while escalating exotic therapy`,
-    sources: `Standard paediatric pulmonary hypertension intensive care practice; AHA / ATS Guidelines for Pediatric Pulmonary Hypertension, 2015.
-Inhaled nitric oxide dosing (ppm, not weight-based) per product licence and local protocol.`
+    sources: `Abman SH et al. Pediatric Pulmonary Hypertension: Guidelines From the American Heart Association and American Thoracic Society. Circulation. 2015;132:2037-2099. DOI: 10.1161/CIR.0000000000000329. PMID: 26534956.`
   },
   "duct-dependent": {
     presentation: `The neonate whose systemic or pulmonary circulation depends on a patent ductus arteriosus — well at birth, collapsing as the duct closes, usually in the first days of life.
@@ -428,7 +427,7 @@ Never delay prostaglandin for a lumbar puncture, imaging queue or transfer paper
 • Flooding a systemic duct-dependent lesion with 100% oxygen and large fluid volumes once the duct opens
 • Attributing prostaglandin fever to sepsis alone, or sepsis to prostaglandin alone — cover both
 • Stopping the infusion during transfer or line change — the duct can close within minutes`,
-    sources: `Standard neonatal cardiology practice for duct-dependent congenital heart disease; prostaglandin E1 dosing per BNF for Children / product licence.
-AHA PALS 2020 — neonatal shock and cyanosis recognition.`
+    sources: `Topjian AA et al. Part 4: Pediatric Basic and Advanced Life Support — 2020 AHA Guidelines for CPR and ECC. Circulation. 2020.
+British National Formulary for Children (BNFc) — alprostadil (prostaglandin E1) monograph / product licence.`
   }
 });

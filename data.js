@@ -212,30 +212,30 @@ const CALCULATORS = [
 /* Interactive definitions are merged in from SCORE_DEFS (content/s-*.js). */
 const SCORES = [
   /* Severity / organ dysfunction scores */
-  { id: "phoenix",   kind: "score", name: "Phoenix Sepsis Criteria",        source: "Sanchez-Pinto et al.; SCCM Phoenix Sepsis Task Force, JAMA 2024", formula: null },
-  { id: "psofa",     kind: "score", name: "pSOFA",                          source: "Matics & Sanchez-Pinto, Pediatr Crit Care Med 2017", formula: null },
-  { id: "pelod2",    kind: "score", name: "PELOD-2",                        source: "Leteurtre et al., Crit Care Med 2013", formula: null },
-  { id: "pim3",      kind: "score", name: "PIM3",                           source: "Straney et al., Pediatr Crit Care Med 2013", formula: null },
-  { id: "pews",      kind: "score", name: "Brighton PEWS",                  source: "Monaghan, J Child Health Care 2005", formula: null },
-  { id: "pards-sev", kind: "score", name: "PARDS Severity (OI / OSI / P–F / S–F)", source: "PALICC-2, Pediatr Crit Care Med 2023",
+  { id: "phoenix",   kind: "score", name: "Phoenix Sepsis Criteria",        source: "Schlapbach et al., JAMA 2024;331(8):665-674 (doi:10.1001/jama.2024.0179; PMID 38245889); Sanchez-Pinto et al., JAMA 2024;331(8):675-686 (doi:10.1001/jama.2024.0196; PMID 38245897)", formula: null },
+  { id: "psofa",     kind: "score", name: "pSOFA",                          source: "Matics & Sanchez-Pinto, JAMA Pediatr 2017;171(10):e172352 (doi:10.1001/jamapediatrics.2017.2352; PMID 28783810)", formula: null },
+  { id: "pelod2",    kind: "score", name: "PELOD-2",                        source: "Leteurtre et al., Crit Care Med 2013;41(7):1761-1773 (doi:10.1097/CCM.0b013e31828a2bbd; PMID 23685639)", formula: null },
+  { id: "pim3",      kind: "score", name: "PIM3",                           source: "Straney et al., Pediatr Crit Care Med 2013;14(7):673-681 (doi:10.1097/PCC.0b013e31829760cf; PMID 23863821)", formula: null },
+  { id: "pews",      kind: "score", name: "Brighton PEWS",                  source: "Monaghan, Paediatr Nurs 2005;17(1):32-35 (doi:10.7748/paed2005.02.17.1.32.c964; PMID 15751446)", formula: null },
+  { id: "pards-sev", kind: "score", name: "PARDS Severity (OI / OSI / P–F / S–F)", source: "Emeriaud et al. (PALICC-2), Pediatr Crit Care Med 2023;24(2):143-168 (doi:10.1097/PCC.0000000000003147; PMID 36661420)",
     formula: "OI = (mean airway pressure × FiO₂ × 100) ÷ PaO₂ · OSI = (mean airway pressure × FiO₂ × 100) ÷ SpO₂ · P/F = PaO₂ ÷ FiO₂ · S/F = SpO₂ ÷ FiO₂" },
-  { id: "westley",   kind: "score", name: "Westley Croup Score",            source: "Westley et al., Am J Dis Child 1978", formula: null },
-  { id: "pram",      kind: "score", name: "PRAM (Pediatric Respiratory Assessment Measure)", source: "Chalut et al., J Pediatr 2000", formula: null },
-  { id: "pass",      kind: "score", name: "PASS (Pediatric Asthma Severity Score)", source: "Gorelick et al., Ann Emerg Med 2004", formula: null },
-  { id: "four",      kind: "score", name: "FOUR Score",                     source: "Wijdicks et al., Ann Neurol 2005", formula: null },
-  { id: "comfortb",  kind: "score", name: "COMFORT-B",                      source: "Ista et al., Intensive Care Med 2005", formula: null },
-  { id: "flacc",     kind: "score", name: "FLACC Pain Scale",               source: "Merkel et al., Am J Nurs 1997", formula: null },
-  { id: "capd",      kind: "score", name: "CAPD (Cornell Assessment of Pediatric Delirium)", source: "Traube et al., Crit Care Med 2014", formula: null },
-  { id: "wat1",      kind: "score", name: "WAT-1 (Withdrawal Assessment Tool)", source: "Franck et al., Pediatr Crit Care Med 2008", formula: null },
+  { id: "westley",   kind: "score", name: "Westley Croup Score",            source: "Westley et al., Am J Dis Child 1978;132(5):484-487 (doi:10.1001/archpedi.1978.02120300044008; PMID 347921)", formula: null },
+  { id: "pram",      kind: "score", name: "PRAM (Pediatric Respiratory Assessment Measure)", source: "Chalut et al., J Pediatr 2000;137(6):762-768 (doi:10.1067/mpd.2000.110121; PMID 11113831)", formula: null },
+  { id: "pass",      kind: "score", name: "PASS (Pediatric Asthma Severity Score)", source: "Gorelick et al., Acad Emerg Med 2004;11(1):10-18 (doi:10.1197/j.aem.2003.07.015; PMID 14709423)", formula: null },
+  { id: "four",      kind: "score", name: "FOUR Score",                     source: "Wijdicks et al., Ann Neurol 2005;58(4):585-593 (doi:10.1002/ana.20611; PMID 16178024)", formula: null },
+  { id: "comfortb",  kind: "score", name: "COMFORT-B",                      source: "Ista et al., Pediatr Crit Care Med 2005;6(1):58-63 (doi:10.1097/01.PCC.0000149318.40279.1A; PMID 15636661)", formula: null },
+  { id: "flacc",     kind: "score", name: "FLACC Pain Scale",               source: "Merkel et al., Pediatr Nurs 1997;23(3):293-297 (PMID 9220806)", formula: null },
+  { id: "capd",      kind: "score", name: "CAPD (Cornell Assessment of Pediatric Delirium)", source: "Traube et al., Crit Care Med 2014;42(3):656-663 (doi:10.1097/CCM.0b013e3182a66b76; PMID 24145848)", formula: null },
+  { id: "wat1",      kind: "score", name: "WAT-1 (Withdrawal Assessment Tool)", source: "Franck et al., Pediatr Crit Care Med 2008;9(6):573-580 (doi:10.1097/PCC.0b013e31818c8328; PMID 18838937)", formula: null },
   /* Diagnostic criteria checklists */
-  { id: "kawasaki",     kind: "criteria", name: "Kawasaki Disease Criteria (AHA)",   source: "McCrindle et al., Circulation 2017 (AHA Scientific Statement)", formula: null },
-  { id: "misc-crit",    kind: "criteria", name: "MIS-C Case Definition (CDC)",       source: "CDC Health Advisory / Case Definition, 2020 (updated 2023)", formula: null },
-  { id: "hlh2004",      kind: "criteria", name: "HLH-2004 Criteria",                 source: "Henter et al., Pediatr Blood Cancer 2007", formula: null },
-  { id: "jones",        kind: "criteria", name: "Jones Criteria (Revised)",          source: "Gewitz et al., Circulation 2015 (AHA)", formula: null },
-  { id: "kdigo",        kind: "criteria", name: "AKI Staging — KDIGO / pRIFLE",      source: "KDIGO AKI Guideline 2012; Akcan-Arikan et al. 2007 (pRIFLE)", formula: null },
-  { id: "isth-dic",     kind: "criteria", name: "ISTH DIC Score",                    source: "Taylor et al., Thromb Haemost 2001 (ISTH SSC)", formula: null },
-  { id: "cairo-bishop", kind: "criteria", name: "Cairo–Bishop Tumor Lysis Criteria", source: "Cairo & Bishop, Br J Haematol 2004", formula: null },
-  { id: "brain-death-crit", kind: "criteria", name: "Brain Death Criteria (Pediatric)", source: "Nakagawa et al., Pediatrics / Crit Care Med 2011", formula: null }
+  { id: "kawasaki",     kind: "criteria", name: "Kawasaki Disease Criteria (AHA)",   source: "Jone et al., Circulation 2024;150(23):e481-e500 (doi:10.1161/CIR.0000000000001295; PMID 39534969), updating McCrindle et al., Circulation 2017;135(17):e927-e999 (doi:10.1161/CIR.0000000000000484; PMID 28356445) (AHA Scientific Statements)", formula: null },
+  { id: "misc-crit",    kind: "criteria", name: "MIS-C Case Definition (CDC)",       source: "CSTE/CDC MIS-C surveillance case definition, effective 1 Jan 2023 (CDC: cdc.gov/mis/hcp/case-definition-reporting)", formula: null },
+  { id: "hlh2004",      kind: "criteria", name: "HLH-2004 Criteria",                 source: "Henter et al., Pediatr Blood Cancer 2007;48(2):124-131 (doi:10.1002/pbc.21039; PMID 16937360)", formula: null },
+  { id: "jones",        kind: "criteria", name: "Jones Criteria (Revised)",          source: "Gewitz et al., Circulation 2015;131(20):1806-1818 (doi:10.1161/CIR.0000000000000205; PMID 25908771) (AHA)", formula: null },
+  { id: "kdigo",        kind: "criteria", name: "AKI Staging — KDIGO / pRIFLE",      source: "KDIGO AKI Work Group, Kidney Int Suppl 2012;2(1):1-138 (doi:10.1038/kisup.2012.1); Akcan-Arikan et al. (pRIFLE), Kidney Int 2007;71(10):1028-1035 (doi:10.1038/sj.ki.5002231; PMID 17396113)", formula: null },
+  { id: "isth-dic",     kind: "criteria", name: "ISTH DIC Score",                    source: "Taylor et al., Thromb Haemost 2001;86(5):1327-1330 (PMID 11816725) (ISTH SSC)", formula: null },
+  { id: "cairo-bishop", kind: "criteria", name: "Cairo–Bishop Tumor Lysis Criteria", source: "Cairo & Bishop, Br J Haematol 2004;127(1):3-11 (doi:10.1111/j.1365-2141.2004.05094.x; PMID 15384972)", formula: null },
+  { id: "brain-death-crit", kind: "criteria", name: "Brain Death Criteria (Pediatric)", source: "Nakagawa et al., Pediatrics 2011;128(3):e720-e740 (doi:10.1542/peds.2011-1511; PMID 21873704); updated by Greer et al., Neurology 2023;101(24):1112-1132 (doi:10.1212/WNL.0000000000207740; PMID 37821233)", formula: null }
 ];
 
 /* ---------- Shared UI strings ---------- */

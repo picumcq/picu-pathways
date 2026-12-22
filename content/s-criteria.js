@@ -3,7 +3,7 @@
 Object.assign(SCORE_DEFS, {
   "kawasaki": {
     formula: `Fever ≥ 5 days + principal clinical features (complete ≥ 4 of 5; incomplete 2–3 of 5 + supplemental criteria) — AHA criteria.`,
-    note: `American Heart Association Kawasaki disease criteria. Fever is typically high-spiking and unremitting. If ≥ 4 principal features are present, the diagnosis can be made on day 4 of fever (occasionally earlier by experienced clinicians). Children with 2–3 features, and infants with prolonged unexplained fever, should be worked through the AHA incomplete Kawasaki algorithm, including echocardiography. DRAFT — pending clinical review.`,
+    note: `American Heart Association Kawasaki disease criteria: Jone et al., Circulation 2024;150(23):e481-e500 (doi:10.1161/CIR.0000000000001295; PMID 39534969), updating McCrindle et al., Circulation 2017;135(17):e927-e999 (doi:10.1161/CIR.0000000000000484; PMID 28356445). Fever is typically high-spiking and unremitting. If ≥ 4 principal features are present, the diagnosis can be made on day 4 of fever (occasionally earlier by experienced clinicians). Children with 2–3 features, and infants with prolonged unexplained fever, should be worked through the AHA incomplete Kawasaki algorithm, including echocardiography. DRAFT — pending clinical review.`,
     items: [
       { id: "fever5", label: "Fever ≥ 5 days", type: "check" },
       { id: "conjunctivitis", label: "Bilateral non-exudative conjunctival injection", type: "check" },
@@ -45,7 +45,7 @@ Object.assign(SCORE_DEFS, {
   },
   "misc-crit": {
     formula: `Age < 21 y + fever + severe illness requiring hospitalisation + ≥ 2 organ systems + laboratory inflammation + SARS-CoV-2 link + no alternative diagnosis — CDC MIS-C case definition (2023).`,
-    note: `CDC MIS-C case definition, 2023 revision. All core elements must be present together with involvement of at least 2 organ systems. CRP ≥ 3.0 mg/dL (30 mg/L) is the laboratory inflammation threshold in the 2023 definition. SARS-CoV-2 link: positive PCR, antigen or serology, or exposure within 60 days before hospitalisation. DRAFT — pending clinical review.`,
+    note: `CSTE/CDC MIS-C surveillance case definition, effective 1 Jan 2023 (CDC, cdc.gov/mis/hcp/case-definition-reporting). All core elements must be present together with involvement of at least 2 organ systems. CRP ≥ 3.0 mg/dL (30 mg/L) is the laboratory inflammation threshold in the 2023 definition. SARS-CoV-2 link: positive PCR, antigen or serology, or exposure within 60 days before hospitalisation. DRAFT — pending clinical review.`,
     items: [
       { id: "age_lt21", label: "Age < 21 years", type: "check" },
       { id: "fever", label: "Fever ≥ 38.0 °C (documented or subjective)", type: "check" },
@@ -87,7 +87,7 @@ Object.assign(SCORE_DEFS, {
   },
   "hlh2004": {
     formula: `HLH-2004: ≥ 5 of 8 criteria — or a molecular diagnosis consistent with HLH.`,
-    note: `HLH-2004 diagnostic criteria (Histiocyte Society). A molecular diagnosis consistent with HLH (e.g. PRF1, UNC13D, STX11, STXBP2 defects) establishes the diagnosis on its own, without needing 5 of 8. Do not delay treatment in a deteriorating child while awaiting NK-cell activity or sCD25 results. DRAFT — pending clinical review.`,
+    note: `HLH-2004 diagnostic criteria (Histiocyte Society): Henter et al., Pediatr Blood Cancer 2007;48(2):124-131 (doi:10.1002/pbc.21039; PMID 16937360). A molecular diagnosis consistent with HLH (e.g. PRF1, UNC13D, STX11, STXBP2 defects) establishes the diagnosis on its own, without needing 5 of 8. Do not delay treatment in a deteriorating child while awaiting NK-cell activity or sCD25 results. DRAFT — pending clinical review.`,
     items: [
       { id: "fever", label: "Fever", type: "check" },
       { id: "splenomegaly", label: "Splenomegaly", type: "check" },
@@ -116,7 +116,7 @@ Object.assign(SCORE_DEFS, {
   },
   "jones": {
     formula: `Evidence of preceding GAS infection + 2 major, or 1 major + 2 minor criteria — Revised Jones criteria (AHA 2015).`,
-    note: `Revised Jones criteria, AHA 2015, for acute rheumatic fever (ARF). Population risk matters: in moderate / high-risk populations, monoarthritis counts as a major criterion and monoarthralgia as a minor criterion, and the fever and inflammatory-marker thresholds are lower (fever ≥ 38.0 °C, ESR ≥ 30 mm/h). In low-risk populations polyarthralgia is a minor criterion only and ESR ≥ 60 mm/h / CRP ≥ 3.0 mg/dL apply. Echocardiographic subclinical carditis counts as a major criterion in all populations. DRAFT — pending clinical review.`,
+    note: `Revised Jones criteria, AHA 2015: Gewitz et al., Circulation 2015;131(20):1806-1818 (doi:10.1161/CIR.0000000000000205; PMID 25908771), for acute rheumatic fever (ARF). Population risk matters: in moderate / high-risk populations, monoarthritis counts as a major criterion and monoarthralgia as a minor criterion, and the fever and inflammatory-marker thresholds are lower (fever ≥ 38.0 °C, ESR ≥ 30 mm/h). In low-risk populations polyarthralgia is a minor criterion only and ESR ≥ 60 mm/h / CRP ≥ 3.0 mg/dL apply. Echocardiographic subclinical carditis counts as a major criterion in all populations. DRAFT — pending clinical review.`,
     items: [
       { id: "gas", label: "Evidence of preceding group A streptococcal infection (raised / rising ASO or anti-DNase B, positive throat culture or rapid antigen test, or recent scarlet fever)", type: "check" },
       { id: "recurrent", label: "Recurrent episode (previous ARF or established rheumatic heart disease)", type: "check" },
@@ -151,7 +151,7 @@ Object.assign(SCORE_DEFS, {
   },
   "kdigo": {
     formula: `AKI stage = the higher of the creatinine stage and the urine-output stage — KDIGO, with pRIFLE equivalents.`,
-    note: `KDIGO AKI staging as adapted for children, shown alongside the pRIFLE categories (Risk / Injury / Failure, based on estimated creatinine clearance change and urine output). Stage by whichever criterion — creatinine or urine output — gives the higher stage. A creatinine rise ≥ 0.3 mg/dL (26.5 µmol/L) within 48 h is Stage 1 even if the ratio to baseline is < 1.5×. DRAFT — pending clinical review.`,
+    note: `KDIGO AKI Work Group, Kidney Int Suppl 2012;2(1):1-138 (doi:10.1038/kisup.2012.1); pRIFLE: Akcan-Arikan et al., Kidney Int 2007;71(10):1028-1035 (doi:10.1038/sj.ki.5002231; PMID 17396113). KDIGO AKI staging as adapted for children, shown alongside the pRIFLE categories (Risk / Injury / Failure, based on estimated creatinine clearance change and urine output). Stage by whichever criterion — creatinine or urine output — gives the higher stage. A creatinine rise ≥ 0.3 mg/dL (26.5 µmol/L) within 48 h is Stage 1 even if the ratio to baseline is < 1.5×. DRAFT — pending clinical review.`,
     items: [
       { id: "creat_stage", label: "Serum creatinine criterion", type: "select",
         options: [[0, "No rise / < 1.5× baseline (Stage 0)"], [1, "Rise ≥ 0.3 mg/dL within 48 h (Stage 1)"], [1, "1.5–1.9× baseline (Stage 1)"], [2, "2.0–2.9× baseline (Stage 2)"], [3, "≥ 3× baseline, or ≥ 4.0 mg/dL, or dialysis started (Stage 3)"]] },
@@ -177,7 +177,7 @@ Object.assign(SCORE_DEFS, {
   },
   "isth-dic": {
     formula: `ISTH overt DIC score: platelets + fibrin-related marker + PT prolongation + fibrinogen. Score ≥ 5 = overt DIC.`,
-    note: `ISTH scoring system for overt DIC. Use only in a patient with an underlying disorder known to be associated with DIC. If the score is < 5, repeat the score in 1–2 days — non-overt DIC may evolve. The fibrin-related marker is D-dimer or fibrin degradation products, graded by the local assay ranges. DRAFT — pending clinical review.`,
+    note: `ISTH scoring system for overt DIC: Taylor et al., Thromb Haemost 2001;86(5):1327-1330 (PMID 11816725). Use only in a patient with an underlying disorder known to be associated with DIC. If the score is < 5, repeat the score in 1–2 days — non-overt DIC may evolve. The fibrin-related marker is D-dimer or fibrin degradation products, graded by the local assay ranges. DRAFT — pending clinical review.`,
     resultLabel: "ISTH DIC score",
     max: 8,
     items: [
@@ -205,7 +205,7 @@ Object.assign(SCORE_DEFS, {
   },
   "cairo-bishop": {
     formula: `Laboratory TLS: ≥ 2 metabolic abnormalities within 3 days before to 7 days after starting chemotherapy. Clinical TLS: laboratory TLS + ≥ 1 clinical feature — Cairo–Bishop.`,
-    note: `Cairo–Bishop definition of tumour lysis syndrome. Each laboratory abnormality counts either at the stated absolute threshold or as a 25% change from baseline. Clinical TLS is graded 1–5 by the most severe clinical feature (creatinine rise, arrhythmia, seizure). Phosphate threshold shown is the paediatric value (≥ 6.5 mg/dL / 2.1 mmol/L); the adult phosphate threshold is ≥ 4.5 mg/dL. DRAFT — pending clinical review.`,
+    note: `Cairo–Bishop definition of tumour lysis syndrome: Cairo & Bishop, Br J Haematol 2004;127(1):3-11 (doi:10.1111/j.1365-2141.2004.05094.x; PMID 15384972). Each laboratory abnormality counts either at the stated absolute threshold or as a 25% change from baseline. Clinical TLS is graded 1–5 by the most severe clinical feature (creatinine rise, arrhythmia, seizure). Phosphate threshold shown is the paediatric value (≥ 6.5 mg/dL / 2.1 mmol/L); the adult phosphate threshold is ≥ 4.5 mg/dL. DRAFT — pending clinical review.`,
     items: [
       { id: "uric_acid", label: "LAB: uric acid ≥ 8 mg/dL (476 µmol/L) or 25% increase from baseline", type: "check" },
       { id: "potassium", label: "LAB: potassium ≥ 6.0 mmol/L or 25% increase from baseline", type: "check" },
@@ -236,7 +236,7 @@ Object.assign(SCORE_DEFS, {
   },
   "brain-death-crit": {
     formula: `Prerequisites all met + complete brainstem examination + apnoea test + two examinations by different attending physicians — paediatric brain death (death by neurologic criteria).`,
-    note: `Based on the 2011 updated paediatric brain death guidelines, with the 2023 international consensus update on brain death / death by neurologic criteria. Observation periods between examinations (2011): 24 h for term neonates to 30 days of age, and 12 h for infants and children > 30 days to 18 years. The 2023 consensus standardises prerequisites, examination and apnoea testing across ages — follow your institution's current policy and local law. Ancillary testing is used only when parts of the examination or apnoea test cannot be completed safely. This checklist supports, and never replaces, the formal institutional declaration process. DRAFT — pending clinical review.`,
+    note: `Based on Nakagawa et al., Pediatrics 2011;128(3):e720-e740 (doi:10.1542/peds.2011-1511; PMID 21873704), updated by Greer et al., Neurology 2023;101(24):1112-1132 (doi:10.1212/WNL.0000000000207740; PMID 37821233) (AAN/AAP/CNS/SCCM consensus guideline on brain death / death by neurologic criteria). Observation periods between examinations (2011): 24 h for term neonates to 30 days of age, and 12 h for infants and children > 30 days to 18 years. The 2023 consensus standardises prerequisites, examination and apnoea testing across ages — follow your institution's current policy and local law. Ancillary testing is used only when parts of the examination or apnoea test cannot be completed safely. This checklist supports, and never replaces, the formal institutional declaration process. DRAFT — pending clinical review.`,
     items: [
       { id: "normothermia", label: "PREREQUISITE: normothermia — core temperature ≥ 36 °C", type: "check" },
       { id: "normotension", label: "PREREQUISITE: normotension — systolic / mean arterial pressure appropriate for age (no untreated hypotension)", type: "check" },

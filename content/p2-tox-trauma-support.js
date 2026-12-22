@@ -35,9 +35,8 @@ Observe mild grades for at least 6–12 h — severe features can evolve over th
 • Giving beta blockers for tachycardia / hypertension and precipitating pulmonary oedema
 • Large fluid boluses in a child whose problem is myocarditis, not hypovolaemia
 • Discharging a small child early before the autonomic storm window has passed`,
-    sources: `Bawaskar HS, Bawaskar PH. Scorpion sting: update. J Assoc Physicians India / Indian J Crit Care Med reviews on prazosin-based management.
-WHO and regional (Saudi / Gulf) scorpion sting management guidance; local poison centre protocol.
-Fuhrman & Zimmerman, Pediatric Critical Care — environmental / envenomation chapter.`
+    sources: `Bawaskar HS, Bawaskar PH. Scorpion sting: update. J Assoc Physicians India. 2012;60:46-55. PMID: 22715546.
+Isbister GK, Bawaskar HS. Scorpion envenomation. N Engl J Med. 2014;371(5):457-463.`
   },
   "snake-bite": {
     presentation: `Envenoming syndromes: neurotoxic (descending flaccid paralysis, ptosis, ophthalmoplegia, bulbar failure), haemotoxic (spontaneous bleeding, incoagulable blood, shock), cytotoxic (painful progressive swelling, blistering, necrosis) or mixed — vipers predominate in Saudi Arabia / the Gulf.
@@ -73,9 +72,8 @@ Repeat antivenom per protocol if coagulopathy persists at 6 h or neuro signs pro
 • Performing fasciotomy for a tense swollen limb before coagulopathy is corrected and true compartment syndrome is confirmed by pressure measurement — most swelling settles with antivenom and elevation
 • Giving FFP / platelets to correct numbers while venom remains unneutralised
 • Missing bulbar neurotoxicity — the child who cannot swallow or lift the head needs airway protection before respiratory arrest`,
-    sources: `WHO Guidelines for the Management of Snakebites, 2nd edition, 2016; WHO snakebite envenoming strategy and regional (Eastern Mediterranean) guidance.
-Regional poison centre / national antivenom protocol — product-specific dosing.
-Warrell DA. Snake bite. Lancet 2010 — syndromic management principles.`
+    sources: `World Health Organization. Guidelines for the management of snakebites. 2nd edition. WHO Regional Office for South-East Asia; 2016.
+Warrell DA. Snake bite. Lancet. 2010;375(9708):77-88.`
   },
   "heat-stroke": {
     presentation: `Core temperature >40 °C with CNS dysfunction (delirium, seizures, coma) after heat exposure or exertion — a time-critical emergency where outcome depends on minutes spent above 40 °C.
@@ -111,9 +109,8 @@ Continue core temperature monitoring for at least 24 h — rebound hyperthermia 
 • Giving paracetamol and waiting for it to work
 • Overcooling below 38 °C because cooling was not stopped at target
 • Missing rhabdomyolysis, DIC and liver injury in the 24–72 h after apparent recovery`,
-    sources: `Bouchama A et al. Heat stroke. NEJM / critical care reviews on rapid cooling targets and methods.
-Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of Heat Illness, 2024 update.
-Fuhrman & Zimmerman, Pediatric Critical Care — hyperthermia / environmental emergencies.`
+    sources: `Bouchama A, Knochel JP. Heat stroke. N Engl J Med. 2002;346(25):1978-1988. DOI: 10.1056/NEJMra011089. PMID: 12075060.
+Eifling KP, Gaudio FG, Dumke C, et al. Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of Heat Illness: 2024 Update. Wilderness Environ Med. 2024;35(1 Suppl):112S-127S. DOI: 10.1177/10806032241227924. PMID: 38425235.`
   },
   "electrical-injury": {
     presentation: `Injury depends on voltage, current type (AC vs DC), pathway and contact time — the skin wound badly underestimates deep damage.
@@ -148,9 +145,8 @@ Lightning arrest: prolonged resuscitation is worthwhile — outcomes after light
 • Discharging a high-voltage / transthoracic exposure without ECG monitoring
 • Missing compartment syndrome as swelling evolves over 24–48 h
 • Forgetting delayed oral commissure bleeding advice after a toddler cord-bite burn`,
-    sources: `American Burn Association / Advanced Burn Life Support guidance on electrical injuries.
-PALS 2020 (AHA) for arrhythmia and arrest management.
-Fuhrman & Zimmerman, Pediatric Critical Care — burns and electrical injury chapters.`
+    sources: `American Burn Association. Advanced Burn Life Support Provider Manual: 2018 Update. American Burn Association; 2018.
+Topjian AA, Raymond TT, Atkins D, et al. Part 4: Pediatric Basic and Advanced Life Support: 2020 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2020.`
   },
   "organophosphate-poisoning": {
     presentation: `Cholinergic toxidrome from acetylcholinesterase inhibition — agricultural / household insecticide exposure, accidental or deliberate.
@@ -184,9 +180,8 @@ Psychiatry and safeguarding assessment after medical clearance for deliberate in
 • Giving pralidoxime as a rapid bolus (laryngospasm / muscle rigidity) or withholding it for cholinesterase results
 • Missing the intermediate syndrome — weakness and ventilatory failure 1–4 days later in a child who seemed to recover
 • Secondary contamination of staff from clothing / skin`,
-    sources: `WHO / poison centre guidance on organophosphate insecticide poisoning; Eddleston M et al., Lancet reviews on OP poisoning management.
-AHA Guidelines on Poisoning-Related Cardiac Arrest and toxicology, 2023 update.
-Fuhrman & Zimmerman, Pediatric Critical Care — toxicology chapter (atropine doubling regimen, pralidoxime dosing).`
+    sources: `Eddleston M, Buckley NA, Eyer P, Dawson AH. Management of acute organophosphorus pesticide poisoning. Lancet. 2008;371(9612):597-607. DOI: 10.1016/S0140-6736(07)61202-1. PMID: 17706760.
+Lavonas EJ, Akpunonu PD, Arens AM, et al. 2023 American Heart Association Focused Update on the Management of Patients With Cardiac Arrest or Life-Threatening Toxicity Due to Poisoning. Circulation. 2023;148(16):e149-e184. DOI: 10.1161/CIR.0000000000001161. PMID: 37721023.`
   },
   "co-methemoglobinemia": {
     presentation: `Carbon monoxide: headache, dizziness, confusion, syncope, seizures, coma; whole households / co-sleeping families affected together (faulty heaters, generators, shisha). Cherry-red skin is rare and unreliable.
@@ -219,9 +214,8 @@ Haematology advice for G6PD-deficient or congenital cases.`,
 • Giving methylene blue in G6PD deficiency — haemolysis without benefit
 • Stopping O₂ in CO poisoning as soon as the child looks better, before carboxyhaemoglobin has cleared
 • Missing rebound methaemoglobinaemia from long-acting oxidants after a good initial response`,
-    sources: `AHA Guidelines on Poisoning-Related Cardiac Arrest and toxicology, 2023 update (carbon monoxide, methaemoglobinaemia).
-Poison centre / TOXBASE monographs on carbon monoxide and methaemoglobinaemia.
-Weaver LK. Carbon monoxide poisoning. NEJM 2009 — hyperbaric oxygen evidence and indications.`
+    sources: `Weaver LK. Carbon monoxide poisoning. N Engl J Med. 2009.
+Lavonas EJ, Akpunonu PD, Arens AM, et al. 2023 American Heart Association Focused Update on the Management of Patients With Cardiac Arrest or Life-Threatening Toxicity Due to Poisoning. Circulation. 2023;148(16):e149-e184. DOI: 10.1161/CIR.0000000000001161. PMID: 37721023. (methaemoglobinaemia section).`
   },
   "cyanide-poisoning": {
     presentation: `Suspect in smoke inhalation from enclosed fires (burning plastics / furnishings) with soot in the airway, altered consciousness and severe lactic acidosis out of proportion to burns.
@@ -255,9 +249,8 @@ ECMO discussion for refractory cardiogenic shock from combined smoke-inhalation 
 • Attributing a lactate of 10 mmol/L in a fire victim to burns / hypovolaemia alone
 • Delaying hydroxocobalamin because of its red discolouration or lab interference — warn the lab instead
 • Forgetting nitroprusside as a cyanide source in your own PICU patient`,
-    sources: `AHA Guidelines on Poisoning-Related Cardiac Arrest and toxicology, 2023 update (cyanide).
-Poison centre / TOXBASE monograph on cyanide and hydroxocobalamin (Cyanokit) product dosing.
-Baud FJ et al. — lactate as a marker of cyanide toxicity in smoke inhalation victims.`
+    sources: `Lavonas EJ, Akpunonu PD, Arens AM, et al. 2023 American Heart Association Focused Update on the Management of Patients With Cardiac Arrest or Life-Threatening Toxicity Due to Poisoning. Circulation. 2023;148(16):e149-e184. DOI: 10.1161/CIR.0000000000001161. PMID: 37721023. (cyanide section).
+Baud FJ, Barriot P, Toffis V, et al. Elevated blood cyanide concentrations in victims of smoke inhalation. N Engl J Med. 1991;325(25):1761-1766. PMID: 1944484.`
   },
   "serotonin-nms": {
     presentation: `Serotonin syndrome: rapid onset (hours) after starting / increasing a serotonergic drug or an interaction (SSRI + linezolid, tramadol, MAOI, ondansetron combinations) — triad of mental state change, autonomic hyperactivity and neuromuscular excitation.
@@ -293,9 +286,9 @@ Serotonin syndrome usually resolves within 24 h of stopping the agent (longer fo
 • Relying on paracetamol for fever that is generated by muscle activity, not a raised set point
 • Missing the culprit combination — a stable SSRI plus a new antibiotic (linezolid) or antiemetic
 • Stopping at one normal CK — rhabdomyolysis and renal failure evolve over 24–72 h`,
-    sources: `Boyer EW, Shannon M. The serotonin syndrome. NEJM 2005; Dunkley EJC et al. Hunter Serotonin Toxicity Criteria, QJM 2003.
-Berman BD. Neuroleptic malignant syndrome: a review. Neurohospitalist 2011; poison centre guidance on both syndromes.
-Fuhrman & Zimmerman, Pediatric Critical Care — hyperthermia and toxicology chapters.`
+    sources: `Boyer EW, Shannon M. The serotonin syndrome. N Engl J Med. 2005.
+Dunkley EJC, Isbister GK, Sibbritt D, Dawson AH, Whyte IM. The Hunter Serotonin Toxicity Criteria: simple and accurate diagnostic decision rules for serotonin toxicity. QJM. 2003.
+Berman BD. Neuroleptic malignant syndrome: a review for neurohospitalists. Neurohospitalist. 2011.`
   },
   "malignant-hyperthermia": {
     presentation: `Pharmacogenetic crisis triggered by volatile anaesthetic agents or succinylcholine in a susceptible child (RYR1 / CACNA1S variants) — usually intraoperative or early postoperative.
@@ -330,9 +323,8 @@ All susceptible families: registry registration, alert documentation, and trigge
 • Giving verapamil / diltiazem for arrhythmia alongside dantrolene
 • Re-exposing the child to triggers at the next anaesthetic because the event was not documented / alerted
 • Missing recrudescence in the first 24 h after apparent resolution`,
-    sources: `Malignant Hyperthermia Association of the United States (MHAUS) treatment protocol and hotline guidance.
-European Malignant Hyperthermia Group guidelines on recognition and management of MH crisis.
-Association of Anaesthetists (UK) malignant hyperthermia crisis management guideline; dantrolene product dosing.`
+    sources: `Malignant Hyperthermia Association of the United States (MHAUS). Emergency treatment of malignant hyperthermia: MHAUS treatment protocol and hotline guidance. MHAUS (mhaus.org).
+Glahn KPE, Ellis FR, Halsall PJ, et al. Recognizing and treating malignant hyperthermia. Br J Anaesth. 2010.`
   },
   "transfusion-reactions": {
     presentation: `Any new symptom during or within 24 h of transfusion is a reaction until proven otherwise — STOP the transfusion first, diagnose second.
@@ -366,8 +358,8 @@ Blood bank leads the laboratory investigation and any look-back to other recipie
 • Treating TRALI with furosemide, or TACO with escalating ventilation alone — opposite physiology, opposite treatment
 • Missing the second patient in a unit-swap clerical error
 • Attributing fever during transfusion to the underlying illness without a clerical check`,
-    sources: `British Society for Haematology guidelines on investigation and management of acute transfusion reactions.
-NICE Guideline NG24, Blood Transfusion; Serious Hazards of Transfusion (SHOT) annual reports — TRALI / TACO definitions.
-Association of Anaesthetists / AABB clinical transfusion guidance.`
+    sources: `Tinegate H, Birchall J, Stearn A, et al. Guideline on the investigation and management of acute transfusion reactions. Prepared by the BCSH Blood Transfusion Task Force. Br J Haematol. 2012.
+National Institute for Health and Care Excellence. Blood transfusion. NICE guideline NG24. 2015.
+Serious Hazards of Transfusion (SHOT). Annual SHOT Reports. SHOT, United Kingdom.`
   }
 });

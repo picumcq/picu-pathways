@@ -15,7 +15,8 @@ Cautions: uncorrected tachyarrhythmia, phaeochromocytoma, and extravasation risk
 Correct hypoxia, acidosis and hypovolaemia in parallel — response is blunted while these persist.`,
     sideEffects: `Tachycardia and tachyarrhythmias, hypertension, myocardial ischaemia at high doses.
 Hyperglycaemia, hyperlactataemia (beta-2 effect — do not misread as worsening shock alone), hypokalaemia.
-Extravasation causes tissue necrosis; splanchnic and digital ischaemia at high/prolonged doses.` },
+Extravasation causes tissue necrosis; splanchnic and digital ischaemia at high/prolonged doses.`,
+    source: `DailyMed: EPINEPHRINE injection — US FDA product label, Fresenius Kabi USA, LLC, label updated 2026.` },
   "norepinephrine": { dosePerKg: 0.1,
     infusion: `Start **0.1 mcg/kg/min**; usual range **0.05–1 mcg/kg/min**, occasionally up to **2 mcg/kg/min** per consultant, titrated to age-appropriate MAP and perfusion.
 Predominantly alpha-1 vasoconstriction with modest beta-1 inotropy — first-line vasopressor for fluid-refractory warm/distributive (e.g. septic) shock.
@@ -29,7 +30,8 @@ Cautions: uncorrected hypovolaemia (worsens tissue ischaemia), extravasation, an
 Avoid abrupt interruption — rebound hypotension.`,
     sideEffects: `Hypertension, reflex bradycardia, arrhythmias.
 Extravasation necrosis (treat with local phentolamine per local policy).
-Peripheral, splanchnic and renal ischaemia at high/prolonged doses; hyperglycaemia.` },
+Peripheral, splanchnic and renal ischaemia at high/prolonged doses; hyperglycaemia.`,
+    source: `DailyMed: NOREPINEPHRINE BITARTRATE injection — US FDA product label, Gland Pharma Limited, revised 2023.` },
   "dopamine": { dosePerKg: 10,
     infusion: `Usual range **5–20 mcg/kg/min**; **10 mcg/kg/min** is a typical starting rate, titrated to perfusion and blood pressure.
 Effects are dose-related but overlap in children: beta inotropy predominates at mid-range doses, alpha vasoconstriction at higher doses.
@@ -44,7 +46,8 @@ Cautions: hypovolaemia (correct in parallel), and extravasation risk.
 Use with care in cardiogenic shock with tachycardia — epinephrine or dobutamine/milrinone may be preferred per consultant.`,
     sideEffects: `Tachycardia and tachyarrhythmias (more arrhythmogenic than epinephrine/norepinephrine), hypertension.
 Extravasation necrosis, digital/gangrenous ischaemia at high doses.
-Suppresses pituitary hormones with prolonged use; hyperglycaemia.` },
+Suppresses pituitary hormones with prolonged use; hyperglycaemia.`,
+    source: `DailyMed: DOPAMINE HYDROCHLORIDE injection — US FDA product label, Hospira, Inc., label updated 2026.` },
   "dobutamine": { dosePerKg: 10,
     infusion: `Usual range **2.5–20 mcg/kg/min**; **10 mcg/kg/min** is a typical working rate, titrated to cardiac output, perfusion and filling pressures.
 Predominantly beta-1 inotrope with beta-2 vasodilation — suited to cardiogenic / low cardiac output shock with adequate or high blood pressure.
@@ -57,7 +60,8 @@ High-alert infusion; pink discoloration of solution does not indicate loss of po
 Cautions: hypovolaemia, tachyarrhythmias, hypotension.`,
     sideEffects: `Tachycardia and ectopy/arrhythmias, hypotension from vasodilation.
 Increased myocardial oxygen demand — ischaemia risk in compromised myocardium.
-Hypokalaemia, hyperglycaemia; tolerance (tachyphylaxis) with prolonged use.` },
+Hypokalaemia, hyperglycaemia; tolerance (tachyphylaxis) with prolonged use.`,
+    source: `DailyMed: DOBUTAMINE injection — US FDA product label, Hospira, Inc., label updated 2024.` },
   "milrinone": { dosePerKg: 0.5,
     infusion: `Usual infusion range **0.33–0.75 mcg/kg/min**; **0.5 mcg/kg/min** is a typical starting rate, titrated to cardiac output and blood pressure.
 Phosphodiesterase-3 inhibitor: inotropy, lusitropy and systemic/pulmonary vasodilation ("inodilator") — used in low cardiac output syndrome, post-cardiac surgery, and pulmonary hypertension with RV dysfunction.
@@ -72,7 +76,8 @@ In significant renal impairment use the low end of the range (e.g. start 0.25–
 Cautions: severe obstructive valvular disease, arrhythmias, thrombocytopenia, renal impairment.`,
     sideEffects: `Hypotension (vasodilation) — the commonest problem, especially with a loading dose or renal impairment.
 Tachyarrhythmias including ventricular ectopy, headache.
-Thrombocytopenia with prolonged use; hypokalaemia.` },
+Thrombocytopenia with prolonged use; hypokalaemia.`,
+    source: `DailyMed: MILRINONE LACTATE injection — US FDA product label, Hospira, Inc., label updated 2025.` },
   "vasopressin": { dosePerKg: 0.001,
     infusion: `Usual range **0.0005–0.002 units/kg/min**; **0.001 units/kg/min** is a typical starting rate.
 V1-receptor vasoconstrictor used as an adjunct in catecholamine-resistant vasodilatory (septic) shock, post-cardiotomy vasoplegia, and in pulmonary hypertension where systemic pressure must be raised without raising PVR as much.
@@ -87,7 +92,8 @@ Cautions: hyponatraemia / water retention, ischaemic heart or gut, digital ischa
 Use with care where cardiac output is dependent on afterload being low (severe myocardial dysfunction) — per consultant.`,
     sideEffects: `Hyponatraemia and water retention (V2 effect), decreased urine output.
 Splanchnic, digital and myocardial ischaemia at higher doses; skin necrosis with extravasation.
-Bradycardia, hypertension; rebound hypotension if stopped abruptly after prolonged use.` },
+Bradycardia, hypertension; rebound hypotension if stopped abruptly after prolonged use.`,
+    source: `DailyMed: VASOSTRICT (vasopressin injection) — US FDA product label, Par Health USA, LLC, label updated 2026.` },
   "epinephrine-bolus": { dosePerKg: 0.01,
     infusion: `In cardiac arrest: **0.01 mg/kg IV/IO (0.1 mL/kg of 0.1 mg/mL = 1:10,000 solution), max 1 mg**, repeated every **3–5 min** during CPR (AHA PALS).
 Give as early as possible in non-shockable rhythms; follow with a flush and continue high-quality CPR.
@@ -101,7 +107,8 @@ Draw up and label at the start of every resuscitation.`,
 Cautions outside arrest: tachyarrhythmias, severe hypertension, phaeochromocytoma — use titrated expert dosing, never a full arrest bolus, in a perfusing child.`,
     sideEffects: `Tachycardia, severe hypertension and arrhythmias after ROSC, myocardial ischaemia.
 Hyperglycaemia, hyperlactataemia, hypokalaemia.
-Extravasation necrosis; dosing/concentration errors are the main real-world harm.` },
+Extravasation necrosis; dosing/concentration errors are the main real-world harm.`,
+    source: `DailyMed: EPINEPHRINE injection, 1 mg/10 mL (0.1 mg/mL) prefilled syringe — US FDA product label, Henry Schein, Inc., label updated 2026. Arrest dosing as stated follows AHA PALS.` },
   "adenosine": { dosePerKg: 0.1,
     infusion: `For SVT: first dose **0.1 mg/kg rapid IV push, max 6 mg**; if ineffective, second dose **0.2 mg/kg rapid IV push, max 12 mg** (AHA PALS).
 Give as fast as possible into the vein closest to the heart, immediately followed by a rapid saline flush and limb elevation — the half-life is under 10 seconds.
@@ -115,7 +122,8 @@ Dose may need to be higher in children taking theophylline/caffeine, and lower i
 Cautions: asthma (can provoke bronchospasm — cardiology/consultant decision in SVT), wide-complex or irregular tachycardias where the diagnosis is uncertain (seek cardiology advice; adenosine can precipitate VF in pre-excited AF).`,
     sideEffects: `Transient flushing, chest tightness, dyspnoea, sense of doom — warn the conscious child/carer it feels unpleasant for a few seconds.
 Brief asystole/high-grade AV block, hypotension.
-Bronchospasm; may unmask pre-excitation. Effects usually resolve within seconds.` },
+Bronchospasm; may unmask pre-excitation. Effects usually resolve within seconds.`,
+    source: `DailyMed: ADENOSINE injection, USP (3 mg/mL) — US FDA product label, Sagent Pharmaceuticals.` },
   "amiodarone": { dosePerKg: 5,
     infusion: `**5 mg/kg per dose, max 300 mg/dose; max 15 mg/kg/day.**
 In VF / pulseless VT: give as an IV/IO push during CPR (after the third shock per PALS), may repeat once.
@@ -131,7 +139,8 @@ Cautions in perfusing rhythms: cardiogenic shock/hypotension, marked bradycardia
 Many interactions (raises digoxin, warfarin and phenytoin levels; additive QT prolongation and bradycardia with other agents).`,
     sideEffects: `Hypotension (rate-related, from the diluent) — slow the infusion in perfusing rhythms; bradycardia and AV block; QT prolongation.
 With longer use: thyroid dysfunction, hepatic injury, pulmonary toxicity, corneal deposits.
-Phlebitis peripherally; extravasation injury.` },
+Phlebitis peripherally; extravasation injury.`,
+    source: `DailyMed: AMIODARONE HYDROCHLORIDE injection — US FDA product label, Fresenius Kabi USA, LLC, label updated 2025. Paediatric arrest dosing as stated follows AHA PALS.` },
   "fentanyl": { dosePerKg: 1,
     infusion: `Bolus **1 mcg/kg** IV (range **0.5–2 mcg/kg**), given slowly; repeat/titrate to effect.
 Infusion **1–3 mcg/kg/h**, up to **5 mcg/kg/h** for deep analgesia/sedation in the ventilated child.
@@ -146,7 +155,8 @@ With prolonged infusions in renal failure, still titrate to effect and watch for
 Cautions: non-ventilated child without immediate airway support, raised ICP without ventilation, severe hepatic impairment, and concurrent sedatives (synergistic respiratory depression).`,
     sideEffects: `Respiratory depression and apnoea (dose/rate related); **chest wall rigidity** with rapid large boluses — treat by stopping, ventilating, and giving naloxone and/or a neuromuscular blocker per consultant.
 Bradycardia and mild hypotension, nausea/vomiting, ileus, urinary retention.
-Tolerance, dependence and withdrawal with prolonged infusion.` },
+Tolerance, dependence and withdrawal with prolonged infusion.`,
+    source: `DailyMed: FENTANYL CITRATE injection — US FDA product label, Hospira, Inc.` },
   "midazolam": { dosePerKg: 0.1,
     infusion: `Bolus **0.1 mg/kg** IV (range **0.05–0.1 mg/kg**, max commonly 5 mg/dose in PICU practice per local policy), repeated/titrated to effect.
 Infusion **0.05–0.2 mg/kg/h**, titrated to a validated sedation score; use the lowest effective rate.
@@ -161,7 +171,8 @@ Also accumulates in hepatic failure and with CYP3A4 inhibitors (e.g. macrolides,
 Cautions: non-ventilated child without airway support, acute narrow-angle glaucoma (product literature), severe hepatic impairment, and known benzodiazepine hypersensitivity.`,
     sideEffects: `Respiratory depression/apnoea and hypotension, especially with opioids or in hypovolaemia.
 Paradoxical agitation, tolerance, dependence and benzodiazepine withdrawal (agitation, tremor, seizures) after prolonged use — wean gradually.
-Prolonged sedation from metabolite accumulation in renal/hepatic failure.` },
+Prolonged sedation from metabolite accumulation in renal/hepatic failure.`,
+    source: `DailyMed: MIDAZOLAM injection — US FDA product label, Hospira, Inc., revised 2024.` },
   "morphine": { dosePerKg: 0.1,
     infusion: `Bolus **0.1 mg/kg** IV (range 0.05–0.1 mg/kg in the opioid-naive or unstable child), repeated/titrated to effect.
 Infusion **10–30 mcg/kg/h (0.01–0.03 mg/kg/h)** for analgesia/sedation in the ventilated child.
@@ -176,7 +187,8 @@ Use smaller boluses / lower infusion rates with longer intervals, or switch to f
 Cautions: respiratory depression without airway support, ileus/GI obstruction, raised ICP in the non-ventilated child, severe hepatic impairment, and haemodynamic instability (histamine release) — fentanyl may be preferred there.`,
     sideEffects: `Respiratory depression, sedation, nausea/vomiting, constipation/ileus, urinary retention, pruritus.
 Hypotension and bradycardia (histamine release, worse with rapid bolus).
-Tolerance, dependence and withdrawal with prolonged use; metabolite accumulation in renal failure.` },
+Tolerance, dependence and withdrawal with prolonged use; metabolite accumulation in renal failure.`,
+    source: `DailyMed: MORPHINE SULFATE injection — US FDA product label, Hospira, Inc., revised 2021.` },
   "ketamine": { dosePerKg: 1.5,
     infusion: `IV bolus **1.5 mg/kg** for RSI / procedural sedation (range **1–2 mg/kg IV**); IM dose 4–5 mg/kg when IV access is unavailable (per local procedural sedation protocol).
 Sedation/analgesia infusion: commonly **0.1–0.5 mg/kg/h** as an adjunct in the ventilated child (per consultant/local protocol).
@@ -192,7 +204,8 @@ Avoid where increased secretions/sympathetic surge would be harmful without cove
 Laryngospasm risk is higher in infants and with airway procedures/secretions.`,
     sideEffects: `Emergence phenomena (hallucinations, agitation) — less in children, reduced by benzodiazepines; hypersalivation.
 Laryngospasm and apnoea (uncommon but real), transient nystagmus, vomiting.
-Hypertension and tachycardia; may cause hypotension in the catecholamine-depleted critically ill child (direct myocardial depression unmasked).` },
+Hypertension and tachycardia; may cause hypotension in the catecholamine-depleted critically ill child (direct myocardial depression unmasked).`,
+    source: `DailyMed: KETALAR (ketamine hydrochloride) injection — US FDA product label, Henry Schein, Inc. (repackaged label), label updated 2026.` },
   "rocuronium": { dosePerKg: 1.2,
     infusion: `RSI dose **1.2 mg/kg** IV (onset ~60 s). Standard intubation dose **0.6 mg/kg** IV (onset 1–2 min). Duration 30–60 min, longer in infants and in hepatic/renal impairment.
 Infusion **0.3–0.6 mg/kg/h**, titrated to train-of-four (aim 1–2 twitches) and clinical need; use the lowest rate, with daily review — prolonged blockade needs adequate sedation/analgesia first (paralysis masks pain and seizures).
@@ -205,5 +218,6 @@ Store refrigerated per product literature; label clearly as a neuromuscular bloc
 Cautions: difficult airway where waking the child is the rescue plan (consider sugammadex availability), burns/denervation states, neuromuscular disease, hepatic or renal impairment (prolonged block).`,
     sideEffects: `Prolonged paralysis (especially with infusions, organ failure, steroids and aminoglycosides — critical illness myopathy risk).
 Anaphylaxis (rocuronium is among the commoner NMB causes), transient tachycardia/hypertension at RSI doses.
-Awareness if sedation is inadequate — never paralyse without sedation/analgesia in a child who can perceive.` }
+Awareness if sedation is inadequate — never paralyse without sedation/analgesia in a child who can perceive.`,
+    source: `DailyMed: ROCURONIUM BROMIDE injection — US FDA product label, Civica, Inc., label updated 2025.` }
 });

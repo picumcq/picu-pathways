@@ -35,8 +35,7 @@ Object.assign(PATHWAY_CONTENT, {
 • Mannitol in a hypotensive, hypovolaemic child can precipitate cardiovascular collapse.
 • Prophylactic hypothermia is not recommended to improve outcome.
 • Missing non-accidental injury, cervical spine injury or extracranial bleeding as the cause of hypotension.`,
-    sources: `Brain Trauma Foundation Guidelines for the Management of Pediatric Severe Traumatic Brain Injury, 3rd edition, 2019.
-Kochanek PM et al. Pediatr Crit Care Med / Neurosurgery, 2019.`
+    sources: `Kochanek PM et al. Guidelines for the Management of Pediatric Severe Traumatic Brain Injury, Third Edition. Pediatr Crit Care Med. 2019 (Brain Trauma Foundation).`
   },
   "status-epilepticus": {
     presentation: `Convulsive seizure lasting ≥ 5 minutes, or repeated seizures without regaining consciousness — a time-critical emergency.
@@ -70,8 +69,9 @@ Kochanek PM et al. Pediatr Crit Care Med / Neurosurgery, 2019.`
 • Valproate in undiagnosed metabolic / mitochondrial disease or liver failure can be harmful — check history and LFTs.
 • Phenytoin is ineffective in toxin-induced seizures and must not be given IV rapidly in instability; fosphenytoin is preferred.
 • Delaying treatment to obtain imaging or LP.`,
-    sources: `Neurocritical Care Society guideline for status epilepticus, 2012; ESETT trial, Kapur J et al. N Engl J Med, 2019.
-NICE NG217 / local APLS-aligned status epilepticus algorithms.`
+    sources: `Brophy GM et al. Guidelines for the evaluation and management of status epilepticus (Neurocritical Care Society). Neurocrit Care. 2012;17:3-23. DOI: 10.1007/s12028-012-9695-z. PMID: 22528274.
+Kapur J et al. Randomized Trial of Three Anticonvulsant Medications for Status Epilepticus (ESETT). N Engl J Med. 2019;381:2103-2113. DOI: 10.1056/NEJMoa1905795. PMID: 31774955.
+National Institute for Health and Care Excellence. Epilepsies in children, young people and adults. NICE Guideline NG217. 2022.`
   },
   "encephalopathy-coma": {
     presentation: `Acute encephalopathy: altered consciousness, behaviour or cognition developing over hours to days; coma is unrousable unresponsiveness.
@@ -106,8 +106,8 @@ NICE NG217 / local APLS-aligned status epilepticus algorithms.`
 • Performing LP in a child with focal neurology, coagulopathy or instability.
 • Attributing coma to a post-ictal state without EEG when non-convulsive status is possible.
 • Missing non-accidental injury or occult intoxication in infants and adolescents.`,
-    sources: `Standard PICU references: Rogers' Textbook of Pediatric Intensive Care; Fuhrman & Zimmerman Pediatric Critical Care.
-NICE and Association of British Neurologists / ABN encephalitis guidance principles.`
+    sources: `Fuhrman BP, Zimmerman JJ, eds. Fuhrman and Zimmerman's Pediatric Critical Care. Elsevier.
+Rogers MC, ed. Rogers' Textbook of Pediatric Intensive Care. Wolters Kluwer.`
   },
   "meningitis": {
     presentation: `Bacterial meningitis: fever, headache, neck stiffness, photophobia, altered consciousness; infants show irritability, poor feeding, bulging fontanelle and seizures.
@@ -142,8 +142,7 @@ NICE and Association of British Neurologists / ABN encephalitis guidance princip
 • Giving dexamethasone late (after antibiotics it loses benefit) or in meningococcal sepsis where it is not indicated.
 • Assuming a normal CT makes LP safe in a clinically unstable child.
 • Missing HSV encephalitis because fever or neck stiffness is absent — start aciclovir on suspicion.`,
-    sources: `NICE NG240 Meningitis (bacterial) and meningococcal disease, 2024; IDSA / ESCMID bacterial meningitis guidance principles.
-Local antimicrobial policy governs exact agent choice and duration.`
+    sources: `National Institute for Health and Care Excellence. Meningitis (bacterial) and meningococcal disease: recognition, diagnosis and management. NICE Guideline NG240. 2024.`
   },
   "peds-stroke": {
     presentation: `Paediatric stroke is uncommon but time-critical: acute focal deficit — hemiparesis, facial droop, speech disturbance, ataxia, visual loss — or seizures and encephalopathy in infants.
@@ -177,8 +176,8 @@ Local antimicrobial policy governs exact agent choice and duration.`
 • Missing sickle cell disease as the cause and delaying exchange transfusion.
 • Aspirin before haemorrhage has been excluded on imaging.
 • Forgetting cardiac sources: undiagnosed congenital heart disease and endocarditis.`,
-    sources: `American Heart Association Scientific Statement: Management of Stroke in Neonates and Children, 2019.
-Royal College of Paediatrics and Child Health stroke in childhood guideline, 2017 (updated principles).`
+    sources: `Ferriero DM et al. Management of Stroke in Neonates and Children: A Scientific Statement From the American Heart Association / American Stroke Association. Stroke. 2019.
+Royal College of Paediatrics and Child Health. Stroke in childhood: clinical guideline for diagnosis, management and rehabilitation. 2017.`
   },
   "gbs-weakness": {
     presentation: `Guillain–Barré syndrome: progressive, symmetric, ascending flaccid weakness with areflexia over days to 4 weeks, often 1–3 weeks after a respiratory or GI infection.
@@ -213,8 +212,8 @@ Royal College of Paediatrics and Child Health stroke in childhood guideline, 201
 • Repeating IVIG routinely or combining IVIG with plasma exchange (exchange removes the IVIG).
 • Missing spinal cord compression or transverse myelitis because GBS was assumed.
 • Under-treating pain and autonomic instability; sudden bradycardia can occur with suctioning — pre-oxygenate and monitor.`,
-    sources: `Association of British Neurologists / standard neurology references on Guillain–Barré syndrome; Cochrane review of IVIG and plasma exchange in GBS.
-Doets AY et al. and international GBS classification / outcome literature.`
+    sources: `Doets AY et al. Regional variation in clinical characteristics and outcome of Guillain-Barré syndrome / Guillain-Barré syndrome diagnosis and management reviews. Nat Rev Neurol. 2019.
+Hughes RAC et al. Intravenous immunoglobulin for Guillain-Barré syndrome. Cochrane Database Syst Rev. 2014.`
   },
   "brain-death-pathway": {
     presentation: `Brain death is the irreversible cessation of all brain function including the brainstem, determined clinically in a child with a known, irreversible cause of catastrophic brain injury.
@@ -248,8 +247,8 @@ Doets AY et al. and international GBS classification / outcome literature.`
 • Relying on a single examination, or examiners who are not independent attending physicians.
 • Conflating the determination with organ donation discussions or allowing donation timelines to drive testing.
 • Spinal reflex movements misread as brain-mediated responses — explain them to family and staff in advance.`,
-    sources: `Greer DM et al. Pediatric and Adult Brain Death / Death by Neurologic Criteria Consensus Practice Guideline. Neurology / Pediatr Crit Care Med, 2023 (AAN, CNS, SCCM, SRS).
-Nakagawa TA et al. Guidelines for the determination of brain death in infants and children, 2011 (basis updated by the 2023 consensus).`
+    sources: `Greer DM et al. Pediatric and Adult Brain Death / Death by Neurologic Criteria Consensus Practice Guideline. Neurology. 2023 (AAN, AAP, CNS, SCCM).
+Nakagawa TA et al. Guidelines for the determination of brain death in infants and children: an update of the 1987 Task Force recommendations. Crit Care Med / Pediatr Crit Care Med. 2011.`
   },
   "sedation-delirium": {
     presentation: `Most PICU patients need analgosedation for ventilation, procedures and comfort; the goals are a calm, comfortable, lightly sedated child who can be assessed daily.
@@ -283,7 +282,6 @@ Nakagawa TA et al. Guidelines for the determination of brain death in infants an
 • Stopping long infusions abruptly and precipitating withdrawal.
 • Missing hypoactive delirium because the child is quiet — screen with CAPD, do not rely on impression.
 • Neuromuscular blockade without confirmed adequate sedation and analgesia first.`,
-    sources: `PANDEM Guidelines for Prevention and Management of Pain, Agitation / Sedation, Delirium, Immobility and Sleep Disruption in Paediatric Critical Care (SCCM), 2022.
-Smith HAB et al. Crit Care Med, 2022; CAPD (Cornell Assessment of Pediatric Delirium) validation literature.`
+    sources: `Smith HAB et al. 2022 Society of Critical Care Medicine Clinical Practice Guidelines on Prevention and Management of Pain, Agitation, Neuromuscular Blockade, and Delirium in Critically Ill Pediatric Patients (PANDEM). Pediatr Crit Care Med. 2022;23(2):e74-e110. DOI: 10.1097/PCC.0000000000002873. PMID: 35119438.`
   }
 });

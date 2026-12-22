@@ -131,14 +131,16 @@ Sodium, potassium, urea, creatinine, glucose, calcium; corrected sodium in hyper
 TSH and morning cortisol if SIADH is unexplained — exclude hypothyroidism and adrenal insufficiency.
 Fluid balance, daily weights, and urine output rate (DI: >4 mL/kg/h of dilute urine).
 In DI: serum sodium and osmolality rising with urine osmolality <300 mOsm/kg supports the diagnosis; MRI pituitary for central DI.
-Recheck sodium every 2–4 h during active correction.`,
+Recheck sodium every 2–4 h during active correction.
+Cerebral salt wasting (CSW) vs SIADH — both give hyponatremia with high urine sodium and concentrated urine; they differ in volume: CSW follows CNS injury/surgery with polyuria, negative fluid balance, weight loss and hypovolaemia; SIADH is euvolaemic. Serum urate is low in both during the episode but stays low after correction only in SIADH; a rising fractional urate excretion after sodium normalises points to CSW. When in doubt, volume status and fluid balance decide.`,
     treatment: `1. Symptomatic hyponatremia (seizures, coma): **3% sodium chloride 2–3 mL/kg IV over 10–20 min**; repeat once or twice until symptoms settle — aim for an acute rise of 4–6 mmol/L, no more.
 2. Limit total correction to **≤8–10 mmol/L in 24 h** to avoid osmotic demyelination.
 3. SIADH: fluid restrict to **50–70% of maintenance**, treat the cause, stop offending drugs; oral salt ± loop diuretic only with specialist advice.
 4. Hypovolaemic hyponatremia: replace with **0.9% sodium chloride 10–20 mL/kg**, then isotonic maintenance — watch for over-rapid correction once ADH switches off.
 5. Central DI: replace the free-water deficit — deficit (L) = 0.6 × weight (kg) × (Na/140 − 1) — given as enteral water or D5W over 24–48 h.
 6. Central DI: **vasopressin infusion starting 0.5 milliunits/kg/h IV**, titrated to urine output 1–2 mL/kg/h, or desmopressin by the route and dose advised by endocrinology.
-7. Recheck sodium 2–4 hourly and adjust water/ADH therapy to keep the fall ≤0.5 mmol/L/h in hypernatraemia.`,
+7. Recheck sodium 2–4 hourly and adjust water/ADH therapy to keep the fall ≤0.5 mmol/L/h in hypernatraemia.
+8. Cerebral salt wasting: replace volume and salt — isotonic saline to restore euvolaemia plus ongoing urinary salt losses, with enteral salt supplements as advised by nephrology; mineralocorticoid therapy is specialist-guided. Do NOT fluid-restrict.`,
     escalation: `Escalate to PICU for symptomatic hyponatremia, sodium <125 mmol/L, seizures, DI with sodium >150 mmol/L, or any need for 3% saline or a vasopressin infusion.
 Nephrology and endocrinology involvement for SIADH refractory to restriction, cerebral salt wasting, and all new central DI.
 Neurosurgical/endocrine work-up for a pituitary or hypothalamic cause of DI.`,
@@ -147,7 +149,8 @@ Neurosurgical/endocrine work-up for a pituitary or hypothalamic cause of DI.`,
 • Treating the sodium number in an asymptomatic child with hypertonic saline
 • Missing adrenal insufficiency or hypothyroidism behind "SIADH"
 • In DI, replacing urine losses with isotonic fluid — sodium climbs further; losses are free water
-• Stopping desmopressin/vasopressin without a plan — rebound polyuria and hypernatraemia`,
+• Stopping desmopressin/vasopressin without a plan — rebound polyuria and hypernatraemia
+• Fluid-restricting cerebral salt wasting as if it were SIADH — CSW needs salt and volume replacement; restriction deepens hypovolaemia and cerebral risk`,
     sources: `European Society of Endocrinology / ESUR clinical practice guideline on hyponatraemia — correction limits and hypertonic saline for symptoms.
 Standard paediatric endocrine references for SIADH and central diabetes insipidus management.
 NICE guidance on intravenous fluids in children — isotonic maintenance and sodium monitoring.`

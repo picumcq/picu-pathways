@@ -49,6 +49,9 @@ const PATHWAYS = [
   { id: "pneumonia-empyema",   system: "respiratory", star: false, title: "Complicated Pneumonia & Empyema" },
   { id: "rsi-airway",          system: "respiratory", star: false, title: "Rapid Sequence Intubation & Airway Emergencies" },
   { id: "pertussis",           system: "respiratory", star: false, title: "Pertussis in Infants" },
+  { id: "tension-pneumothorax", system: "respiratory", star: false, title: "Tension Pneumothorax & Chest Drain Emergencies" },
+  { id: "bacterial-tracheitis", system: "respiratory", star: false, title: "Bacterial Tracheitis" },
+  { id: "aspiration-pneumonitis", system: "respiratory", star: false, title: "Aspiration Pneumonitis & Aspiration Pneumonia" },
   /* Cardiovascular */
   { id: "undifferentiated-shock", system: "cardiovascular", star: true,  title: "Undifferentiated Shock" },
   { id: "septic-shock",           system: "cardiovascular", star: true,  title: "Septic Shock" },
@@ -62,6 +65,10 @@ const PATHWAYS = [
   { id: "post-rosc",              system: "cardiovascular", star: false, title: "Post-ROSC Care" },
   { id: "ph-crisis",              system: "cardiovascular", star: false, title: "Pulmonary Hypertension Crisis" },
   { id: "duct-dependent",         system: "cardiovascular", star: false, title: "Duct-Dependent Lesions & Prostaglandin Emergencies" },
+  { id: "kawasaki",               system: "cardiovascular", star: false, title: "Kawasaki Disease" },
+  { id: "cardiac-tamponade",      system: "cardiovascular", star: false, title: "Cardiac Tamponade" },
+  { id: "pulmonary-embolism",     system: "cardiovascular", star: false, title: "Pulmonary Embolism" },
+  { id: "hypertensive-emergency", system: "cardiovascular", star: false, title: "Hypertensive Emergency" },
   /* Neurology */
   { id: "severe-tbi",          system: "neurology", star: true,  title: "Severe TBI & Raised ICP" },
   { id: "status-epilepticus",  system: "neurology", star: true,  title: "Status Epilepticus" },
@@ -71,6 +78,10 @@ const PATHWAYS = [
   { id: "gbs-weakness",        system: "neurology", star: false, title: "Guillain–Barré & Neuromuscular Weakness" },
   { id: "brain-death-pathway", system: "neurology", star: false, title: "Brain Death Determination" },
   { id: "sedation-delirium",   system: "neurology", star: true,  title: "Sedation, Analgesia, Withdrawal & Delirium" },
+  { id: "vp-shunt-emergencies", system: "neurology", star: false, title: "VP Shunt Emergencies" },
+  { id: "pres",                system: "neurology", star: false, title: "PRES (Posterior Reversible Encephalopathy Syndrome)" },
+  { id: "status-dystonicus",   system: "neurology", star: false, title: "Status Dystonicus" },
+  { id: "botulism",            system: "neurology", star: false, title: "Infant Botulism & Botulism" },
   /* Renal, fluids & electrolytes */
   { id: "aki-crrt",            system: "renal", star: true,  title: "AKI & CRRT" },
   { id: "severe-dehydration",  system: "renal", star: false, title: "Severe Dehydration & Hypovolemic Shock" },
@@ -82,32 +93,56 @@ const PATHWAYS = [
   { id: "hypoglycemia",        system: "endocrine", star: false, title: "Hypoglycemia" },
   { id: "adrenal-crisis",      system: "endocrine", star: false, title: "Adrenal Crisis" },
   { id: "hyperammonemia",      system: "endocrine", star: false, title: "Hyperammonemia & Inborn Errors of Metabolism" },
+  { id: "dka-cerebral-edema",  system: "endocrine", star: false, title: "Cerebral Edema in DKA" },
+  { id: "euglycemic-dka-hhs",  system: "endocrine", star: false, title: "Euglycemic DKA & HHS" },
+  { id: "thyroid-storm",       system: "endocrine", star: false, title: "Thyroid Storm" },
+  { id: "refeeding-syndrome",  system: "endocrine", star: false, title: "Refeeding Syndrome" },
   /* Infectious */
   { id: "febrile-infant",      system: "infectious", star: true,  title: "Febrile Young Infant & Occult Sepsis" },
   { id: "toxic-shock",         system: "infectious", star: false, title: "Toxic Shock Syndrome" },
   { id: "misc-pathway",        system: "infectious", star: false, title: "MIS-C" },
   { id: "dengue-malaria",      system: "infectious", star: false, title: "Severe Dengue & Malaria (Travel / Imported)" },
+  { id: "meningococcal",       system: "infectious", star: false, title: "Meningococcal Disease & Purpura Fulminans" },
+  { id: "invasive-fungal",     system: "infectious", star: false, title: "Invasive Fungal Infection in the Immunocompromised" },
+  { id: "tetanus",             system: "infectious", star: false, title: "Tetanus" },
   /* Trauma & environmental */
   { id: "trauma-survey",       system: "trauma", star: true,  title: "Trauma Primary Survey & Massive Transfusion" },
   { id: "burns",               system: "trauma", star: false, title: "Burns & Inhalation Injury" },
   { id: "drowning",            system: "trauma", star: false, title: "Drowning" },
   { id: "non-accidental-trauma", system: "trauma", star: false, title: "Non-Accidental Trauma — Recognition & Safeguarding" },
+  { id: "scorpion-envenomation", system: "trauma", star: false, title: "Scorpion Envenomation" },
+  { id: "snake-bite",          system: "trauma", star: false, title: "Snake Bite Envenoming" },
+  { id: "heat-stroke",         system: "trauma", star: false, title: "Heat Stroke" },
+  { id: "electrical-injury",   system: "trauma", star: false, title: "Electrical Injury" },
   /* GI & hepatic */
   { id: "acute-liver-failure", system: "gi", star: true,  title: "Acute Liver Failure" },
   { id: "upper-gi-bleed",      system: "gi", star: false, title: "Upper GI Bleeding" },
   { id: "severe-pancreatitis", system: "gi", star: false, title: "Severe Acute Pancreatitis" },
+  { id: "surgical-abdomen",    system: "gi", star: false, title: "Bowel Obstruction & Surgical Abdomen" },
+  { id: "necrotizing-enterocolitis", system: "gi", star: false, title: "Necrotizing Enterocolitis (Post-op & PICU Care)" },
   /* Hematology & oncology */
   { id: "sickle-cell",         system: "hemeonc", star: false, title: "Sickle Cell: Acute Chest Syndrome & Stroke" },
   { id: "tumor-lysis",         system: "hemeonc", star: false, title: "Tumor Lysis Syndrome" },
   { id: "leukostasis",         system: "hemeonc", star: false, title: "Leukostasis" },
   { id: "dic",                 system: "hemeonc", star: false, title: "DIC & Coagulopathy in Sepsis" },
+  { id: "febrile-neutropenia", system: "hemeonc", star: false, title: "Febrile Neutropenia" },
+  { id: "hlh-mas",             system: "hemeonc", star: false, title: "HLH & Macrophage Activation Syndrome" },
+  { id: "cart-crs-icans",      system: "hemeonc", star: false, title: "CAR-T Cell Therapy: CRS & ICANS" },
+  { id: "oncologic-emergencies", system: "hemeonc", star: false, title: "Oncologic Emergencies: SVC Syndrome & Spinal Cord Compression" },
+  { id: "splenic-sequestration", system: "hemeonc", star: false, title: "Splenic Sequestration (Sickle Cell)" },
   /* Toxicology */
   { id: "poisoned-child",      system: "toxicology", star: false, title: "Approach to the Poisoned Child" },
   { id: "high-risk-poisonings", system: "toxicology", star: false, title: "High-Risk Poisonings & Antidotes (Paracetamol, Salicylate, TCA, Iron, CO)" },
+  { id: "organophosphate-poisoning", system: "toxicology", star: false, title: "Organophosphate Poisoning" },
+  { id: "co-methemoglobinemia", system: "toxicology", star: false, title: "Carbon Monoxide & Methemoglobinemia" },
+  { id: "cyanide-poisoning",   system: "toxicology", star: false, title: "Cyanide Poisoning" },
+  { id: "serotonin-nms",       system: "toxicology", star: false, title: "Serotonin Syndrome & Neuroleptic Malignant Syndrome" },
+  { id: "malignant-hyperthermia", system: "toxicology", star: false, title: "Malignant Hyperthermia" },
   /* Support & transport */
   { id: "ecmo",                system: "support", star: true,  title: "ECMO — Indications, Cannulation & Referral" },
   { id: "transfusion",         system: "support", star: false, title: "Transfusion Thresholds & Blood Products" },
-  { id: "transport",           system: "support", star: false, title: "Transport of the Critically Ill Child" }
+  { id: "transport",           system: "support", star: false, title: "Transport of the Critically Ill Child" },
+  { id: "transfusion-reactions", system: "support", star: false, title: "Transfusion Reactions (incl. TRALI & TACO)" }
 ];
 
 /* ---------- Drug library (framework) ---------- */
@@ -148,13 +183,29 @@ const DRUGS = [
 ];
 
 /* ---------- Calculators (working) ---------- */
+/* The 6 original calculators have bespoke UIs (CALC_META in app.js).
+   The full formula library (LIB_CALCS, content/c-lib-*.js) is data-driven
+   and grouped by CALC_GROUPS below. */
+const CALC_GROUPS = [
+  { id: "respiratory",    name: "Respiratory",              icon: "lungs" },
+  { id: "cardiovascular", name: "Cardiovascular",           icon: "heart" },
+  { id: "infusions",      name: "Infusions & Drug Math",    icon: "syringe" },
+  { id: "fluids",         name: "Fluids & Electrolytes",    icon: "droplet" },
+  { id: "renal",          name: "Renal",                    icon: "kidney" },
+  { id: "acidbase",       name: "Acid–Base",                icon: "scale" },
+  { id: "neuro",          name: "Neuro & Sedation",         icon: "brain" },
+  { id: "nutrition",      name: "Nutrition",                icon: "nutrition" },
+  { id: "hematology",     name: "Hematology",               icon: "blood" },
+  { id: "resuscitation",  name: "Resuscitation",            icon: "bolt" }
+];
+
 const CALCULATORS = [
-  { id: "pgcs",    name: "Pediatric GCS",            blurb: "Eye + verbal (pediatric) + motor, with severity band" },
-  { id: "fluids",  name: "Maintenance Fluids (Holliday–Segar)", blurb: "mL/day and mL/h from weight (4-2-1)" },
-  { id: "abg",     name: "ABG Interpreter + Anion Gap", blurb: "Primary disorder, compensation check, corrected AG" },
-  { id: "energy",  name: "Defibrillation & Cardioversion Energy", blurb: "Joules by weight (PALS)" },
-  { id: "ett",     name: "ETT Size & Depth",         blurb: "Cuffed / uncuffed ID and oral depth by age & weight" },
-  { id: "calcium", name: "Corrected Calcium",        blurb: "Albumin-corrected total calcium (mmol/L or mg/dL)" }
+  { id: "pgcs",    group: "neuro",         name: "Pediatric GCS",            blurb: "Eye + verbal (pediatric) + motor, with severity band" },
+  { id: "fluids",  group: "fluids",        name: "Maintenance Fluids (Holliday–Segar)", blurb: "mL/day and mL/h from weight (4-2-1)" },
+  { id: "abg",     group: "acidbase",      name: "ABG Interpreter + Anion Gap", blurb: "Primary disorder, compensation check, corrected AG" },
+  { id: "energy",  group: "resuscitation", name: "Defibrillation & Cardioversion Energy", blurb: "Joules by weight (PALS)" },
+  { id: "ett",     group: "resuscitation", name: "ETT Size & Depth",         blurb: "Cuffed / uncuffed ID and oral depth by age & weight" },
+  { id: "calcium", group: "fluids",        name: "Corrected Calcium",        blurb: "Albumin-corrected total calcium (mmol/L or mg/dL)" }
 ];
 
 /* ---------- Scores & diagnostic criteria (catalogue) ---------- */

@@ -26,10 +26,13 @@ Transcranial Doppler velocities guide chronic stroke-prevention programme, not a
 5. Maintenance fluids only if unable to drink — avoid overload; correct dehydration cautiously.
 6. Simple transfusion **10 mL/kg packed red cells** if Hb has fallen >10–20 g/L, Hb <60 g/L, or worsening hypoxaemia — target Hb ~100 g/L, do not exceed 110 g/L.
 7. Exchange transfusion (urgent, haematology-led) for severe ACS: SpO₂ <90% despite O₂, multilobar disease, rapid progression, or any acute stroke — aim HbS <30%.
-8. Bronchodilator only if wheeze / known asthma; involve haematology and PICU early.`,
+8. Bronchodilator only if wheeze / known asthma; involve haematology and PICU early.
+9. Severity-stratify ACS: mild (SpO₂ ≥92% in air, single lobe) — ward/HDU care with the measures above; moderate–severe (SpO₂ <92%, multilobar, rising O₂ need) — PICU, high-flow nasal cannula or CPAP early rather than late, and discuss exchange transfusion before exhaustion.
+10. If ventilated: lung-protective settings, treat coexisting asthma physiology (bronchospasm prolongs ACS), and transfuse to keep Hb ~100 g/L while avoiding overload — involve haematology in all ventilated ACS.`,
     escalation: `Escalate to PICU / haematology centre for SpO₂ <90% on O₂, rising respiratory rate or PaCO₂, multilobar ACS, or need for exchange transfusion.
 Non-invasive ventilation for hypoxaemia despite O₂; intubation for exhaustion, apnoea or falling GCS.
 Acute stroke: immediate exchange transfusion and transfer to a centre with paediatric neurology / neurosurgery.
+Refractory hypoxaemia despite ventilation and exchange transfusion: discuss inhaled nitric oxide and ECMO referral with the haematology / ECMO centre early — outcomes fall once multi-organ failure is established.
 After stroke, enrol in chronic transfusion programme (regular transfusion to keep HbS <30%) and stroke surveillance.`,
     pitfalls: `• Treating ACS as simple pneumonia without incentive spirometry, transfusion thresholds or haematology input
 • Over-transfusing — Hb >110 g/L raises viscosity and can worsen vaso-occlusion
@@ -268,7 +271,8 @@ Surviving Sepsis Campaign International Guidelines for Children, 2020.`
     presentation: `Transfuse for physiology and bleeding, not numbers alone — assess perfusion, lactate, ongoing losses and cause of anaemia.
 Restrictive strategy is standard in stable PICU patients (TRIPICU): threshold Hb 70 g/L.
 Higher thresholds apply in cyanotic congenital heart disease, severe hypoxaemia, haemodynamic instability and active bleeding.
-Know the product, dose, compatibility check and transfusion reaction response before starting.`,
+Know the product, dose, compatibility check and transfusion reaction response before starting.
+Severe anaemia: Hb <40–50 g/L, or any anaemia with high-output cardiac failure — tachycardia, gallop rhythm, hepatomegaly, respiratory distress, lactic acidosis or altered consciousness. Chronic severe anaemia (malaria, nutritional, haemolysis) tolerates low Hb surprisingly well until compensation fails — transfuse for the physiology, slowly.`,
     differentials: `• Acute haemorrhage vs chronic anaemia vs haemolysis — cause changes urgency and product choice
 • Transfusion reaction: febrile, allergic, TRALI, TACO, acute haemolytic reaction
 • Fluid overload (TACO) vs new ARDS (TRALI) in post-transfusion respiratory deterioration
@@ -278,7 +282,8 @@ Know the product, dose, compatibility check and transfusion reaction response be
 Viscoelastic testing (TEG / ROTEM) during major haemorrhage where available.
 Two-sample group-and-save policy per local blood bank; confirm consent and special requirements (irradiated, CMV-negative) with haematology / blood bank.
 Monitor temperature, potassium and calcium during rapid / large-volume transfusion.
-Post-transfusion FBC / coagulation to reassess — do not stack products without rechecking.`,
+Post-transfusion FBC / coagulation to reassess — do not stack products without rechecking.
+For the cause of severe anaemia: reticulocyte count, LDH, bilirubin, direct antiglobulin test, blood film, ferritin / iron studies, B12 and folate, malaria film where relevant — transfusion treats the number, not the cause.`,
     treatment: `1. Stable PICU patient: transfuse red cells if **Hb <70 g/L** — **packed red cells 10–15 mL/kg** over 2–4 h, then recheck.
 2. Higher red cell thresholds (typically 80–100 g/L, individualised): cyanotic cardiac disease, severe hypoxaemia / PARDS, haemodynamic instability, active bleeding — decide with consultant / cardiology.
 3. Platelets: prophylaxis if **<10 × 10⁹/L** (<20 × 10⁹/L with fever / sepsis); **<50 × 10⁹/L** if bleeding or before most procedures; **<100 × 10⁹/L** for CNS / eye surgery or CNS bleeding. Dose **10–15 mL/kg (max 1 adult dose)**.
@@ -286,7 +291,8 @@ Post-transfusion FBC / coagulation to reassess — do not stack products without
 5. **Cryoprecipitate 5–10 mL/kg** for fibrinogen <1.5 g/L with bleeding (target >1.5–2.0 g/L in major haemorrhage).
 6. Massive transfusion: activate major haemorrhage protocol — balanced red cells : plasma : platelets in approximately **1:1:1 ratio** by volume packs, plus **tranexamic acid 15 mg/kg (max 1 g) IV** within 3 h of injury / bleeding onset.
 7. Special products: irradiated components for immunodeficiency / post-transplant / intrauterine transfusion history; CMV-negative for at-risk neonates / immunocompromised — confirm with blood bank.
-8. Stop transfusion and seek urgent help for suspected reaction; keep line open with saline, inform blood bank, return unit for investigation.`,
+8. Stop transfusion and seek urgent help for suspected reaction; keep line open with saline, inform blood bank, return unit for investigation.
+9. Chronic severe anaemia with cardiac compromise: transfuse in small aliquots — **packed red cells 5 mL/kg over 3–4 h**, reassess, then repeat; consider diuretic cover and continuous monitoring per consultant / haematology advice. Rapid large-volume transfusion precipitates pulmonary oedema in the high-output failing heart.`,
     escalation: `Major haemorrhage protocol and theatre / interventional radiology for surgical bleeding — transfusion buys time, it does not stop bleeding.
 Haematology advice for refractory coagulopathy, suspected TTP/HUS, or complex antibody / rare blood group patients.
 Cell salvage and antifibrinolytics per surgical / trauma protocol where appropriate.
@@ -295,7 +301,8 @@ Escalate to ECMO centre discussion if transfusion need reflects refractory cardi
 • Using FFP as volume expansion or to correct a mildly prolonged INR before a low-risk procedure
 • Forgetting irradiated / CMV requirements in immunocompromised children
 • Missing TACO in cardiac / renal patients — give slowly, consider furosemide cover per consultant
-• Not rechecking calcium, potassium and temperature during massive transfusion`,
+• Not rechecking calcium, potassium and temperature during massive transfusion
+• Rapid transfusion of the chronically severely anaemic child in high-output failure — small slow aliquots, reassess between units`,
     sources: `TRIPICU Study (Lacroix et al., NEJM 2007) — restrictive threshold 70 g/L in stable PICU patients.
 Association of Anaesthetists / British Society for Haematology transfusion guidelines for children.
 NICE Guideline NG24, Blood Transfusion; local major haemorrhage protocols.`

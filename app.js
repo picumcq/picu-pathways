@@ -62,6 +62,60 @@ function pendingLine(v) {
 }
 function systemOf(id) { return SYSTEMS.find(s => s.id === id) || { name: id, icon: "" }; }
 
+/* ---------------- Icon set (SF-Symbols-style line glyphs, single stroke weight) ---------------- */
+function svgWrap(inner) {
+  return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + inner + "</svg>";
+}
+const ICONS = {
+  home: svgWrap('<path d="M4 11.5 12 4l8 7.5"/><path d="M6 10v9h12v-9"/><path d="M10 19v-5h4v5"/>'),
+  compass: svgWrap('<circle cx="12" cy="12" r="8.5"/><path d="M15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5Z"/>'),
+  pill: svgWrap('<path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/>'),
+  calculator: svgWrap('<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8.5 7h7"/><path d="M8.5 12h0M12 12h0M15.5 12h0M8.5 15.5h0M12 15.5h0M15.5 15.5h0M8.5 19h0M12 19h0M15.5 19h0"/>'),
+  chart: svgWrap('<path d="M4 4v15.5h16"/><path d="M8.5 16v-5M12.5 16V8M16.5 16v-8"/>'),
+  codeblue: svgWrap('<path d="M12 20.7C6.4 17 3 13.9 3 10.3 3 7.4 5.2 5 8 5c1.7 0 3.2.9 4 2.2C12.8 5.9 14.3 5 16 5c2.8 0 5 2.4 5 5.3 0 3.6-3.4 6.7-9 10.4Z"/><path d="M4.5 12h3.6l1.8-2.6 3 5.2 1.8-2.6h4.8"/>'),
+  heart: svgWrap('<path d="M12 20.7C6.4 17 3 13.9 3 10.3 3 7.4 5.2 5 8 5c1.7 0 3.2.9 4 2.2C12.8 5.9 14.3 5 16 5c2.8 0 5 2.4 5 5.3 0 3.6-3.4 6.7-9 10.4Z"/>'),
+  lungs: svgWrap('<path d="M12 3.5v5"/><path d="M12 8.5c-.2 1.7-1.2 2.6-2.5 3.2C7.9 12.9 7.2 15.5 7 18c-.1 1.3.6 2 1.8 2 1.4 0 2.2-.8 2.2-2.3V10"/><path d="M12 8.5c.2 1.7 1.2 2.6 2.5 3.2 1.6 1.2 2.3 3.8 2.5 6.3.1 1.3-.6 2-1.8 2-1.4 0-2.2-.8-2.2-2.3V10"/>'),
+  brain: svgWrap('<path d="M9.5 4.6A2.5 2.5 0 0 0 7 7.1c-1.4.3-2.5 1.5-2.5 3 0 .6.2 1.1.5 1.6A3.5 3.5 0 0 0 6 19c.5 1 1.6 1.7 2.8 1.7.3 0 .7-.1.7-.1V4.6Z"/><path d="M14.5 4.6A2.5 2.5 0 0 1 17 7.1c1.4.3 2.5 1.5 2.5 3 0 .6-.2 1.1-.5 1.6A3.5 3.5 0 0 1 18 19c-.5 1-1.6 1.7-2.8 1.7-.3 0-.7-.1-.7-.1V4.6Z"/>'),
+  kidney: svgWrap('<path d="M14.8 3.8C11 4.3 8.8 7.6 8.8 12s2.2 7.7 6 8.2c2.1.3 3.7-1.1 3.7-3.2 0-1.2-.6-2.1-1.5-2.8-.9-.7-1.4-1.7-1.4-3.2s.5-2.5 1.4-3.2c.9-.7 1.5-1.6 1.5-2.8 0-2.1-1.6-3.5-3.7-3.2Z"/>'),
+  droplet: svgWrap('<path d="M12 3.5s6 6.6 6 11a6 6 0 0 1-12 0c0-4.4 6-11 6-11Z"/>'),
+  flask: svgWrap('<path d="M10 3h4"/><path d="M10.5 3v5.2L5.7 17a2.4 2.4 0 0 0 2.1 3.5h8.4a2.4 2.4 0 0 0 2.1-3.5L13.5 8.2V3"/><path d="M8.2 15h7.6"/>'),
+  virus: svgWrap('<circle cx="12" cy="12" r="4.2"/><path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3M6 6l2 2M16 16l2 2M18 6l-2 2M8 16l-2 2"/><path d="M10.4 10.4h0M13.8 13.8h0"/>'),
+  ambulance: svgWrap('<path d="M3 7h11v9H3z"/><path d="M14 10h3.8L21 13.2V16h-7"/><circle cx="7" cy="18.2" r="1.8"/><circle cx="17" cy="18.2" r="1.8"/><path d="M8.5 9.5v4M6.5 11.5h4"/>'),
+  stomach: svgWrap('<path d="M8.5 3h5"/><path d="M10.2 3v4.2c0 1.2-.4 2-1 2.9-1 1.5-1.6 2.9-1.6 4.6a5.2 5.2 0 0 0 10.4 0c0-2.5-1.5-3.8-3.2-4.2-1.5-.4-2.6-1.4-2.6-3.3V3"/>'),
+  blood: svgWrap('<path d="M12 3.5s6 6.6 6 11a6 6 0 0 1-12 0c0-4.4 6-11 6-11Z"/><path d="M8.8 14.8h1.8l1-1.9 1.5 3.2 1-1.3h1.3"/>'),
+  skull: svgWrap('<path d="M12 3a7.5 7.5 0 0 0-7.5 7.5c0 2.9 1.6 4.9 3.5 6.1V20h8v-3.4c1.9-1.2 3.5-3.2 3.5-6.1A7.5 7.5 0 0 0 12 3Z"/><circle cx="9.2" cy="11" r="1.2" fill="currentColor" stroke="none"/><circle cx="14.8" cy="11" r="1.2" fill="currentColor" stroke="none"/><path d="M12 13.8v1.8M10.2 20v-2M13.8 20v-2"/>'),
+  lifering: svgWrap('<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.8"/><path d="M6.2 6.2l3 3M17.8 6.2l-3 3M6.2 17.8l3-3M17.8 17.8l-3-3"/>'),
+  syringe: svgWrap('<path d="m18 2 4 4"/><path d="m17 7 3-3"/><path d="M19 9 8.7 19.3a2.41 2.41 0 0 1-3.4 0l-.6-.6a2.41 2.41 0 0 1 0-3.4L15 5"/><path d="m9 11 4 4"/><path d="m5 19-3 3"/>'),
+  scale: svgWrap('<path d="M12 4v13"/><path d="M9 21h6"/><path d="M12 4H5.5M12 4h6.5"/><path d="m5.5 4-2.2 5.2a3.6 3.6 0 0 0 4.4 0L5.5 4Z"/><path d="m18.5 4-2.2 5.2a3.6 3.6 0 0 0 4.4 0L18.5 4Z"/>'),
+  nutrition: svgWrap('<path d="M12 7.6c.9-2.1 2.9-3.2 5-3.1.1 2.1-.6 4.4-2.5 5.4-1.4 1.2-2.5-.3-2.5-2.3Z"/><path d="M12 8.2c-.8-1.3-2.2-2.1-3.9-2.1-2.9 0-4.7 2.7-4.7 6 0 4.3 2.9 8.4 4.9 8.4 1 0 1.5-.4 2.5-.4s1.5.4 2.5.4c1.4 0 3.2-2 4.2-4.6"/>'),
+  bolt: svgWrap('<path d="M13 2.5 4.5 13.5H11L9.5 21.5l8.5-11h-6.5L13 2.5Z"/>'),
+  search: svgWrap('<circle cx="11" cy="11" r="6.5"/><path d="m20.5 20.5-4-4"/>'),
+  chevR: svgWrap('<path d="m9.5 5.5 6.5 6.5-6.5 6.5"/>'),
+  chevL: svgWrap('<path d="m14.5 5.5-6.5 6.5 6.5 6.5"/>'),
+  star: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 3.6 2.5 5.1 5.6.8-4 4 1 5.5-5.1-2.7-5.1 2.7 1-5.5-4-4 5.6-.8L12 3.6Z"/></svg>',
+  weight: svgWrap('<circle cx="12" cy="15" r="5.4"/><path d="M8.6 10.6a4.2 4.2 0 0 1 6.8 0"/>'),
+  person: svgWrap('<circle cx="12" cy="8" r="3.6"/><path d="M5 20c.8-3.4 3.6-5 7-5s6.2 1.6 7 5"/>'),
+  alert: svgWrap('<path d="M12 3.8 21.5 20h-19L12 3.8Z"/><path d="M12 10v4.4M12 17.2h0"/>'),
+  activity: svgWrap('<path d="M3 12h4l2.5-6.5 4 13 2.5-6.5h5"/>'),
+  wind: svgWrap('<path d="M3 8h9.5a2.8 2.8 0 1 0-2.8-2.8"/><path d="M3 12.5h14a2.8 2.8 0 1 1-2.8 2.8"/><path d="M3 17h6"/>'),
+  checkCircle: svgWrap('<circle cx="12" cy="12" r="8.5"/><path d="m8.4 12.3 2.4 2.4 4.8-5.2"/>'),
+  clock: svgWrap('<circle cx="12" cy="12" r="8.5"/><path d="M12 7v5.2l3.4 2"/>'),
+  play: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.4v13.2L18.6 12 8 5.4Z"/></svg>',
+  pause: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.8" y="5" width="3.4" height="14" rx="1.1" fill="currentColor"/><rect x="13.8" y="5" width="3.4" height="14" rx="1.1" fill="currentColor"/></svg>',
+  thermometer: svgWrap('<path d="M10 4.2a2 2 0 0 1 4 0v9a4.5 4.5 0 1 1-4 0V4.2Z"/><path d="M12 9v5.5"/><circle cx="12" cy="17.3" r="1.3" fill="currentColor" stroke="none"/>')
+};
+function ic(name, cls) {
+  return '<span class="ico ' + (cls || "") + '" aria-hidden="true">' + (ICONS[name] || "") + "</span>";
+}
+const SYS_ICON = {
+  respiratory: "lungs", cardiovascular: "heart", neurology: "brain", renal: "kidney",
+  endocrine: "flask", infectious: "virus", trauma: "ambulance", gi: "stomach",
+  hemeonc: "blood", toxicology: "skull", support: "lifering"
+};
+function sysTile(sysId, light) {
+  return '<span class="sys-tile' + (light ? " light" : "") + '">' + ic(SYS_ICON[sysId] || "compass") + "</span>";
+}
+
 /* Pathway section text → HTML. Lines: "• " = bullet, "1. " = numbered step,
    anything else = paragraph. **text** = bold. Input is escaped first. */
 function fmtSection(text) {
@@ -121,26 +175,47 @@ function setActive(name) {
 }
 
 /* ---------------- Home ---------------- */
+function libCalcs() { return (typeof window !== "undefined" && window.LIB_CALCS) || []; }
+
 function viewHome() {
-  const groups = SYSTEMS.map(s => {
+  const quick = [
+    { href: "#/codeblue", icon: "codeblue", title: "Code Blue", sub: "Timer · epinephrine countdown · event log", danger: true },
+    { href: "#/drugs", icon: "pill", title: "Drug Dosing by Weight", sub: "Weight-based doses, calculated live" },
+    { href: "#/pathway/septic-shock", icon: "thermometer", title: "Septic Shock", sub: "SSC Children pathway" },
+    { href: "#/pathway/cardiac-arrest", icon: "activity", title: "PALS — Cardiac Arrest", sub: "Algorithms & post-ROSC care" }
+  ];
+  const quickHtml = quick.map(q =>
+    '<a class="quick-card" href="' + q.href + '"><span class="sys-tile' + (q.danger ? " danger" : "") + '">' + ic(q.icon) +
+    '</span><span class="q-title">' + esc(q.title) + '</span><span class="q-sub">' + esc(q.sub) + "</span></a>"
+  ).join("");
+  const sysRows = SYSTEMS.map(s => {
     const n = PATHWAYS.filter(p => p.system === s.id).length;
-    return '<a class="card" href="#/pathways"><div class="card-ico">' + s.icon + '</div>' +
-      '<div class="card-title">' + esc(s.name) + '</div><div class="card-sub">' + n + ' pathways</div></a>';
+    return '<a class="row-card" href="#/pathways">' + sysTile(s.id) +
+      '<span class="grow"><span class="row-title">' + esc(s.name) + '</span>' +
+      '<div class="row-sub">' + n + ' pathways</div></span><span class="chev">' + ic("chevR") + "</span></a>";
   }).join("");
+  const libRows = [
+    { href: "#/pathways", icon: "compass", title: "Pathways", sub: PATHWAYS.length + " bedside pathways" },
+    { href: "#/drugs", icon: "pill", title: "Drugs", sub: DRUGS.length + " drugs · weight-based dosing" },
+    { href: "#/calculators", icon: "calculator", title: "Calculators", sub: (CALCULATORS.length + libCalcs().length) + " formulas & calculators" },
+    { href: "#/scores", icon: "chart", title: "Scores & Criteria", sub: "Phoenix · pSOFA · PELOD-2 · PIM3 · PEWS · checklists" },
+    { href: "#/codeblue", icon: "codeblue", title: "Code Blue", sub: "Resuscitation timer & event log" }
+  ].map(r =>
+    '<a class="row-card" href="' + r.href + '"><span class="sys-tile light">' + ic(r.icon) + '</span>' +
+    '<span class="grow"><span class="row-title">' + esc(r.title) + '</span>' +
+    '<div class="row-sub">' + esc(r.sub) + '</div></span><span class="chev">' + ic("chevR") + "</span></a>"
+  ).join("");
   return `
-  <h1>Find it fast</h1>
+  <h1 class="home-title">Find it fast</h1>
   <p class="lede">${esc(DISCLAIMER)}</p>
-  <div class="search-box">🔎<input id="homeSearch" type="search" placeholder="Search pathways, drugs, calculators, scores…" autocomplete="off"></div>
+  <div class="search-box">${ic("search")}<input id="homeSearch" type="search" placeholder="Search pathways, drugs, calculators, scores…" autocomplete="off"></div>
   <div class="search-results" id="homeResults"></div>
-  <h2>Pathways by system</h2>
-  <div class="grid">${groups}</div>
   <h2>Quick access</h2>
-  <div class="list">
-    <a class="row-card" href="#/codeblue"><span>🆘</span><span class="grow"><span class="row-title">Code Blue</span><div class="row-sub">Resuscitation timer, cycle & epinephrine alerts, event log</div></span><span class="chev">›</span></a>
-    <a class="row-card" href="#/calculators"><span>🧮</span><span class="grow"><span class="row-title">Calculators</span><div class="row-sub">GCS · fluids · ABG · shock energy · ETT · calcium</div></span><span class="chev">›</span></a>
-    <a class="row-card" href="#/scores"><span>📊</span><span class="grow"><span class="row-title">Scores & Criteria</span><div class="row-sub">Phoenix · pSOFA · PELOD-2 · PIM3 · PEWS · criteria checklists</div></span><span class="chev">›</span></a>
-    <a class="row-card" href="#/drugs"><span>💊</span><span class="grow"><span class="row-title">Drug Library</span><div class="row-sub">Weight-based doses, calculated live</div></span><span class="chev">›</span></a>
-  </div>`;
+  <div class="quick-grid">${quickHtml}</div>
+  <h2>Pathways by system</h2>
+  <div class="group">${sysRows}</div>
+  <h2>Library</h2>
+  <div class="group">${libRows}</div>`;
 }
 
 function searchAll(q) {
@@ -153,15 +228,17 @@ function searchAll(q) {
     rows.push(row("#/drug/" + d.id, "Drug", d.name, d.category)));
   CALCULATORS.filter(c => c.name.toLowerCase().includes(q)).slice(0, 5).forEach(c =>
     rows.push(row("#/calc/" + c.id, "Calculator", c.name, c.blurb)));
+  libCalcs().filter(c => c.name.toLowerCase().includes(q)).slice(0, 6).forEach(c =>
+    rows.push(row("#/calc/" + c.id, "Calculator", c.name, c.blurb)));
   SCORES.filter(s => s.name.toLowerCase().includes(q)).slice(0, 6).forEach(s =>
     rows.push(row("#/score/" + s.id, s.kind === "score" ? "Score" : "Criteria", s.name, "")));
-  if (!rows.length) return '<p class="lede" style="margin-top:10px">No matches. Content is added in phases — check the full lists below.</p>';
+  if (!rows.length) return '<p class="lede" style="margin-top:10px">No matches — try a different term, or browse the full lists below.</p>';
   return '<div class="list" style="margin-top:10px">' + rows.join("") + "</div>";
 }
 function row(href, tag, title, sub) {
   return '<a class="row-card" href="' + href + '"><span class="grow"><span class="search-tag">' + esc(tag) + '</span>' +
     '<div class="row-title">' + esc(title) + '</div>' + (sub ? '<div class="row-sub">' + esc(sub) + "</div>" : "") +
-    '</span><span class="chev">›</span></a>';
+    '</span><span class="chev">' + ic("chevR") + "</span></a>";
 }
 
 /* ---------------- Pathways ---------------- */
@@ -170,10 +247,10 @@ function viewPathways() {
   SYSTEMS.forEach(s => {
     const items = PATHWAYS.filter(p => p.system === s.id);
     if (!items.length) return;
-    h += '<div class="system-head">' + s.icon + " " + esc(s.name) + ' <span class="count">' + items.length + "</span></div>";
-    h += '<div class="list">' + items.map(p =>
+    h += '<div class="system-head">' + sysTile(s.id) + "<span>" + esc(s.name) + '</span> <span class="count">' + items.length + "</span></div>";
+    h += '<div class="group">' + items.map(p =>
       '<a class="row-card" href="#/pathway/' + p.id + '"><span class="grow"><span class="row-title">' +
-      (p.star ? '<span class="star">★</span> ' : "") + esc(p.title) + '</span></span><span class="badge blue">Draft</span><span class="chev">›</span></a>'
+      (p.star ? '<span class="star">' + ic("star") + "</span> " : "") + esc(p.title) + '</span></span><span class="badge blue">Draft</span><span class="chev">' + ic("chevR") + "</span></a>"
     ).join("") + "</div>";
   });
   return h;
@@ -183,9 +260,9 @@ function viewPathway(id) {
   const p = PATHWAYS.find(x => x.id === id);
   if (!p) return "<h1>Not found</h1><p class='lede'>This pathway does not exist yet.</p>";
   const s = systemOf(p.system);
-  let h = '<a class="back-link" href="#/pathways">‹ All pathways</a>';
-  h += "<h1>" + (p.star ? '<span class="star">★</span> ' : "") + esc(p.title) + "</h1>";
-  h += '<p class="lede">' + s.icon + " " + esc(s.name) + ' · <span class="badge">Draft — pending clinical review</span></p>';
+  let h = '<a class="back-link" href="#/pathways">' + ic("chevL") + ' All pathways</a>';
+  h += "<h1>" + (p.star ? '<span class="star">' + ic("star") + "</span> " : "") + esc(p.title) + "</h1>";
+  h += '<p class="lede lede-icon">' + ic(SYS_ICON[p.system] || "compass") + " " + esc(s.name) + ' · <span class="badge">Draft — pending clinical review</span></p>';
   PATHWAY_SECTIONS.forEach(sec => {
     const body = (p.sections && p.sections[sec.key]) ? fmtSection(p.sections[sec.key])
       : '<div class="placeholder">' + esc(PLACEHOLDER_TEXT) + "</div>";
@@ -198,7 +275,7 @@ function viewPathway(id) {
 /* ---------------- Drugs ---------------- */
 function viewDrugs() {
   let h = "<h1>Drug Library</h1><p class='lede'>Searchable cards with standard weight-based dosing — calculated live from the header weight. Draft — verify against your local formulary before prescribing. " + weightNote() + "</p>";
-  h += '<div class="search-box">🔎<input id="drugSearch" type="search" placeholder="Search drugs…" autocomplete="off"></div>';
+  h += '<div class="search-box">' + ic("search") + '<input id="drugSearch" type="search" placeholder="Search drugs…" autocomplete="off"></div>';
   h += '<div id="drugList" style="margin-top:12px">' + drugRows("") + "</div>";
   return h;
 }
@@ -255,26 +332,95 @@ const CALC_META = {
              source: "Payne et al., BMJ 1973." }
 };
 
+function calcGroupName(gid) {
+  const g = CALC_GROUPS.find(x => x.id === gid);
+  return g ? g.name : gid;
+}
+
 function viewCalculators() {
-  return "<h1>Calculators</h1><p class='lede'>Every calculator shows its formula and source. " + weightNote() + "</p>" +
-    '<div class="list">' + CALCULATORS.map(c =>
-      '<a class="row-card" href="#/calc/' + c.id + '"><span class="grow"><span class="row-title">' + esc(c.name) +
-      '</span><div class="row-sub">' + esc(c.blurb) + '</div></span><span class="chev">›</span></a>').join("") + "</div>";
+  let h = "<h1>Calculators</h1><p class='lede'>Every calculator shows its formula and source. " + weightNote() + "</p>";
+  CALC_GROUPS.forEach(g => {
+    const legacy = CALCULATORS.filter(c => c.group === g.id);
+    const lib = libCalcs().filter(c => c.group === g.id);
+    if (!legacy.length && !lib.length) return;
+    h += '<div class="system-head"><span class="sys-tile light">' + ic(g.icon) + "</span><span>" + esc(g.name) +
+      '</span> <span class="count">' + (legacy.length + lib.length) + "</span></div>";
+    h += '<div class="group">';
+    legacy.forEach(c => {
+      h += '<a class="row-card" href="#/calc/' + c.id + '"><span class="grow"><span class="row-title">' + esc(c.name) +
+        '</span><div class="row-sub">' + esc(c.blurb) + '</div></span><span class="badge ok">Interactive</span><span class="chev">' + ic("chevR") + "</span></a>";
+    });
+    lib.forEach(c => {
+      h += '<a class="row-card" href="#/calc/' + c.id + '"><span class="grow"><span class="row-title">' + esc(c.name) +
+        '</span><div class="row-sub">' + esc(c.blurb) + '</div></span><span class="chev">' + ic("chevR") + "</span></a>";
+    });
+    h += "</div>";
+  });
+  return h;
 }
 
 function viewCalc(id) {
   const meta = CALC_META[id];
   const calc = CALCULATORS.find(c => c.id === id);
-  if (!calc || !meta) return "<h1>Not found</h1>";
-  let body = "";
-  if (id === "pgcs") body = calcGCS();
-  else if (id === "fluids") body = calcFluids();
-  else if (id === "abg") body = calcABG();
-  else if (id === "energy") body = calcEnergy();
-  else if (id === "ett") body = calcETT();
-  else if (id === "calcium") body = calcCalcium();
-  return '<a class="back-link" href="#/calculators">‹ All calculators</a><h1>' + esc(calc.name) + "</h1>" +
-    body + formulaBox(meta.formula, meta.source);
+  if (calc && meta) {
+    let body = "";
+    if (id === "pgcs") body = calcGCS();
+    else if (id === "fluids") body = calcFluids();
+    else if (id === "abg") body = calcABG();
+    else if (id === "energy") body = calcEnergy();
+    else if (id === "ett") body = calcETT();
+    else if (id === "calcium") body = calcCalcium();
+    return '<a class="back-link" href="#/calculators">' + ic("chevL") + " All calculators</a><h1>" + esc(calc.name) + "</h1>" +
+      body + formulaBox(meta.formula, meta.source);
+  }
+  const lib = libCalcs().find(c => c.id === id);
+  if (lib) return viewLibCalc(lib);
+  return "<h1>Not found</h1>";
+}
+
+/* Data-driven library calculator: fields -> live compute() -> result lines */
+function libFieldValue(f) {
+  if (f.type === "select") return f.def !== undefined ? f.def : (f.options && f.options.length ? f.options[0][0] : "");
+  if (f.prefill === "weight" && Settings.weight) return Settings.weight;
+  if (f.prefill === "age" && Settings.age) return Settings.age;
+  return f.def !== undefined ? f.def : "";
+}
+function viewLibCalc(lib) {
+  let h = '<a class="back-link" href="#/calculators">' + ic("chevL") + " All calculators</a>";
+  h += "<h1>" + esc(lib.name) + "</h1>";
+  h += '<p class="lede">' + esc(calcGroupName(lib.group)) + " · " + esc(lib.blurb) + "</p>";
+  h += '<div class="calc-form">';
+  lib.fields.forEach(f => {
+    const fid = "lf_" + lib.id + "_" + f.id;
+    const val = libFieldValue(f);
+    if (f.type === "select") {
+      h += selField(fid, f.label, f.options || [], val);
+      if (f.hint) h += '<div class="hint" style="margin:-6px 0 10px">' + esc(f.hint) + "</div>";
+    } else {
+      h += numField(fid, f.label, val, f.step || "any", f.hint);
+    }
+  });
+  h += '<div id="libOut"></div></div>';
+  h += formulaBox(lib.formula, lib.source);
+  return h;
+}
+function runLibCalc(lib) {
+  const out = document.getElementById("libOut");
+  if (!out) return;
+  const v = {};
+  lib.fields.forEach(f => {
+    const el = document.getElementById("lf_" + lib.id + "_" + f.id);
+    if (!el) { v[f.id] = null; return; }
+    if (f.type === "select") v[f.id] = el.value;
+    else { const n = parseFloat(el.value); v[f.id] = isNaN(n) ? null : n; }
+  });
+  let res = null;
+  try { res = lib.compute(v, { weight: Settings.weight, age: Settings.age }); } catch (e) { res = null; }
+  if (!res) { out.innerHTML = ""; return; }
+  let h = "";
+  if (res.headline) h += '<div class="r-label">' + esc(res.headline[0]) + '</div><div class="r-value">' + esc(res.headline[1]) + "</div>";
+  (res.lines || []).forEach(l => { h += '<div class="r-line">' + esc(l) + "</div>"; });
+  out.innerHTML = resultBox(h);
 }
 
 function numField(id, label, val, step, hint) {
@@ -492,23 +638,23 @@ function cbFmt(sec) {
   return String(Math.floor(sec / 60)).padStart(2, "0") + ":" + String(sec % 60).padStart(2, "0");
 }
 function viewCodeBlue() {
-  return "<h1>🆘 Code Blue</h1>" +
+  return '<h1 class="h-icon">' + ic("codeblue") + " Code Blue</h1>" +
     "<p class='lede'>Resuscitation timer with 2-minute cycle alerts and an epinephrine countdown. Tap to log events — everything is timestamped and stays on this device. " + weightNote() + "</p>" +
     '<div class="cb-stage">' +
     '<div class="cb-elapsed" id="cbElapsed">00:00</div>' +
     '<div class="cb-cycle">Cycle: <b id="cbCycle">2:00</b> remaining</div>' +
     '<div class="cb-epi" id="cbEpi">Epinephrine countdown starts with the timer</div>' +
-    '<div class="cb-alert" id="cbAlert">⏰ 2-MINUTE CYCLE COMPLETE — rhythm & pulse check, swap compressor</div>' +
+    '<div class="cb-alert" id="cbAlert">' + ic("alert") + ' 2-MINUTE CYCLE COMPLETE — rhythm & pulse check, swap compressor</div>' +
     '<div class="cb-controls">' +
-    '<button class="btn gold" id="cbStartBtn">▶ Start</button>' +
+    '<button class="btn gold" id="cbStartBtn"></button>' +
     '<button class="btn ghost" id="cbResetBtn">Reset</button>' +
     '<button class="btn danger" id="cbEndBtn" disabled>End code & summary</button>' +
     "</div></div>" +
     '<h2>Log event</h2><div class="cb-log-grid">' +
-    [["epi", "💉 Epinephrine", ""], ["shock", "⚡ Shock delivered", "red"], ["rhythm", "🫀 Rhythm / pulse check", ""],
-     ["airway", "🫁 Airway / intubation", ""], ["med", "💊 Medication (other)", ""], ["access", "🩸 Access / bloods", ""],
-     ["rosc", "✅ ROSC", ""]].map(b =>
-      '<button class="cb-log-btn ' + b[2] + '" data-cb="' + b[0] + '" disabled>' + b[1] + "</button>").join("") +
+    [["epi", "syringe", "Epinephrine", ""], ["shock", "bolt", "Shock delivered", "red"], ["rhythm", "activity", "Rhythm / pulse check", ""],
+     ["airway", "wind", "Airway / intubation", ""], ["med", "pill", "Medication (other)", ""], ["access", "blood", "Access / bloods", ""],
+     ["rosc", "checkCircle", "ROSC", ""]].map(b =>
+      '<button class="cb-log-btn ' + b[3] + '" data-cb="' + b[0] + '" disabled>' + ic(b[1]) + "<span>" + b[2] + "</span></button>").join("") +
     "</div>" +
     '<h2>Event log</h2><div id="cbLogWrap"><p class="lede">No events yet.</p></div>' +
     '<div id="cbSummary"></div>';
@@ -547,7 +693,7 @@ function cbTick() {
     epiEl.textContent = "Next epinephrine due in " + cbFmt(epiRem) + " (every 3–5 min)";
     epiEl.classList.remove("due");
   } else {
-    epiEl.textContent = "💉 EPINEPHRINE DUE — give now, then every 3–5 min";
+    epiEl.textContent = "EPINEPHRINE DUE — give now, then every 3–5 min";
     epiEl.classList.add("due");
   }
 }
@@ -568,7 +714,7 @@ function bindCodeBlue() {
   const endBtn = document.getElementById("cbEndBtn");
   const logBtns = document.querySelectorAll("[data-cb]");
   function setRunningUI() {
-    startBtn.textContent = CB.running ? "⏸ Pause" : (CB.elapsedBase > 0 ? "▶ Resume" : "▶ Start");
+    startBtn.innerHTML = CB.running ? ic("pause") + " Pause" : (CB.elapsedBase > 0 ? ic("play") + " Resume" : ic("play") + " Start");
     endBtn.disabled = !(CB.elapsedBase > 0 || CB.running);
     logBtns.forEach(b => { b.disabled = !(CB.running || CB.elapsedBase > 0); });
   }
@@ -635,6 +781,11 @@ function bindView(parts) {
     if (id === "energy") { on("enW", runEnergy); runEnergy(); }
     if (id === "ett") { on("ettAge", runETT); on("ettW", runETT); runETT(); }
     if (id === "calcium") { on("caUnit", runCalcium); on("caVal", runCalcium); on("caAlb", runCalcium); }
+    const lib = libCalcs().find(c => c.id === id);
+    if (lib) {
+      lib.fields.forEach(f => on("lf_" + id + "_" + f.id, () => runLibCalc(lib)));
+      runLibCalc(lib);
+    }
   }
   if (parts[0] === "score") {
     const sid = parts[1];

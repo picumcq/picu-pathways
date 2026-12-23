@@ -1,77 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>PICU Pathways</title>
-<meta name="description" content="Pediatric intensive care pathways, drug library, calculators and scores. Educational decision support only.">
-<meta name="theme-color" content="#0b3d91">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
-<link rel="apple-touch-icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PICU Pathways is now Sanad PICU</title>
+<link rel="canonical" href="https://picumcq.github.io/sanad-picu/">
+<script>location.replace("../sanad-picu/" + location.hash);</script>
+<noscript><meta http-equiv="refresh" content="0; url=../sanad-picu/"></noscript>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; min-height: 100vh; min-height: 100svh; display: grid; place-content: center; padding: 24px; font: 1.0625rem/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: Canvas; color: CanvasText; }
+  h1 { font-size: 1.5rem; line-height: 1.2; margin: 0 0 8px; } p { margin: 0 0 20px; max-width: 40ch; }
+  a { justify-self: start; padding: 13px 20px; border-radius: 10px; background: #0f6b4f; color: #fff; font-weight: 600; text-decoration: none; }
+</style>
 </head>
 <body>
-
-<header class="app-header">
-  <div class="header-top">
-    <div class="brand">
-      <img src="icons/icon-192.png" alt="" class="brand-icon">
-      <div>
-        <div class="brand-name">PICU Pathways</div>
-        <div class="brand-sub">Bedside algorithms · drugs · scores</div>
-      </div>
-    </div>
-  </div>
-  <div class="patient-bar" role="group" aria-label="Patient parameters">
-    <label class="patient-field">
-      <span class="pf-label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="15" r="5.4"/><path d="M8.6 10.6a4.2 4.2 0 0 1 6.8 0"/></svg>Weight</span>
-      <input id="weightInput" type="number" inputmode="decimal" min="0" step="0.1" placeholder="kg" aria-label="Weight in kilograms">
-      <span class="unit">kg</span>
-    </label>
-    <label class="patient-field">
-      <span class="pf-label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c.8-3.4 3.6-5 7-5s6.2 1.6 7 5"/></svg>Age</span>
-      <input id="ageInput" type="number" inputmode="decimal" min="0" step="0.1" placeholder="yrs" aria-label="Age in years">
-      <span class="unit">yrs</span>
-    </label>
-    <div class="patient-note">Set once — used by every dose, fluid and energy calculation. Stored on this device only.</div>
-  </div>
-  <div class="draft-banner" id="draftBanner"></div>
-</header>
-
-<main id="view" class="view" tabindex="-1"></main>
-
-<footer class="disclaimer" id="disclaimerBar"></footer>
-
-<nav class="tabbar" aria-label="Main">
-  <a href="#/" data-nav="home"><span class="tab-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5"/><path d="M6 10v9h12v-9"/><path d="M10 19v-5h4v5"/></svg></span><span>Home</span></a>
-  <a href="#/pathways" data-nav="pathways"><span class="tab-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5Z"/></svg></span><span>Pathways</span></a>
-  <a href="#/drugs" data-nav="drugs"><span class="tab-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/></svg></span><span>Drugs</span></a>
-  <a href="#/calculators" data-nav="calculators"><span class="tab-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8.5 7h7"/><path d="M8.5 12h0M12 12h0M15.5 12h0M8.5 15.5h0M12 15.5h0M15.5 15.5h0M8.5 19h0M12 19h0M15.5 19h0"/></svg></span><span>Calc</span></a>
-  <a href="#/scores" data-nav="scores"><span class="tab-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v15.5h16"/><path d="M8.5 16v-5M12.5 16V8M16.5 16v-8"/></svg></span><span>Scores</span></a>
-  <a href="#/codeblue" data-nav="codeblue"><span class="tab-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.7C6.4 17 3 13.9 3 10.3 3 7.4 5.2 5 8 5c1.7 0 3.2.9 4 2.2C12.8 5.9 14.3 5 16 5c2.8 0 5 2.4 5 5.3 0 3.6-3.4 6.7-9 10.4Z"/><path d="M4.5 12h3.6l1.8-2.6 3 5.2 1.8-2.6h4.8"/></svg></span><span>Code Blue</span></a>
-</nav>
-
-<script src="data.js"></script>
-<script src="calc.js"></script>
-<script src="content/p-respiratory.js"></script>
-<script src="content/p-cardiovascular.js"></script>
-<script src="content/p-neurology.js"></script>
-<script src="content/p-renal-endocrine.js"></script>
-<script src="content/p-infect-trauma-gi.js"></script>
-<script src="content/p-heme-tox-support.js"></script>
-<script src="content/d-vaso-sedation.js"></script>
-<script src="content/d-misc.js"></script>
-<script src="content/s-clinical.js"></script>
-<script src="content/s-criteria.js"></script>
-<script src="content/s-severity.js"></script>
-<script src="content/c-lib-a.js"></script>
-<script src="content/c-lib-b.js"></script>
-<script src="content/c-lib-c.js"></script>
-<script src="content/p2-cardio-resp.js"></script>
-<script src="content/p2-neuro-endo.js"></script>
-<script src="content/p2-infect-heme-gi.js"></script>
-<script src="content/p2-tox-trauma-support.js"></script>
-<script src="app.js"></script>
+<h1>PICU Pathways is now Sanad PICU</h1>
+<p>The new app has corrected doses. If it does not open by itself, connect to the internet and use the button. Then add the new app to your home screen.</p>
+<a href="../sanad-picu/">Open Sanad PICU</a>
 </body>
 </html>

@@ -402,7 +402,7 @@ const CALC_META = {
   abg:     { formula: "AG = Na⁺ − (Cl⁻ + HCO₃⁻); albumin-corrected AG = AG + 0.25 × (40 − albumin in g/L). Winter's formula: expected PaCO₂ = 1.5 × HCO₃⁻ + 8 ± 2 mmHg.",
              source: "Method note: anion gap and Winter's formula are definitional acid-base arithmetic; Winter's formula source: Albert MS, Dell RB, Winters RW. Ann Intern Med. 1967;66(2):312-322." },
   energy:  { formula: "Defibrillation: 2 J/kg → 4 J/kg → subsequent up to 10 J/kg (not exceeding the adult dose). Synchronised cardioversion: 0.5–1 J/kg → 2 J/kg.",
-             source: "Topjian AA et al. Pediatric Basic and Advanced Life Support: 2020 American Heart Association Guidelines. Circulation. 2020;142(16 Suppl 2):S469-S523." },
+             source: "Lasa JJ, Dhillon GS, Duff JP, et al. Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025;152(16 Suppl 2):S479-S537. DOI: 10.1161/CIR.0000000000001368. PMID: 41122885.." },
   ett:     { formula: "Uncuffed ID (mm) = 4 + age/4 · Cuffed ID (mm) = 3.5 + age/4 · Oral depth (cm) ≈ 12 + age/2 (≈ 3 × ID). Neonates sized by weight.",
              source: "Cole F. Pediatric formulas for the anesthesiologist. AMA J Dis Child. 1957;94(6):672-673; Khine HH et al. Comparison of cuffed and uncuffed endotracheal tubes in young children during general anesthesia. Anesthesiology. 1997;86(3):627-631. Note: this app's cuffed formula (age/4 + 3.5) is the later Duracher variant, not Khine's original age/4 + 3." },
   calcium: { formula: "Corrected Ca (mmol/L) = measured + 0.02 × (40 − albumin g/L). In mg/dL: corrected = measured + 0.8 × (4.0 − albumin g/dL).",

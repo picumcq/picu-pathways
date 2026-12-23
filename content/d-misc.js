@@ -146,13 +146,13 @@ Object.assign(DRUG_CONTENT, {
     sideEffects: `• Hypoglycaemia — the most common harm; hourly glucose monitoring is mandatory.
 • Hypokalaemia (insulin drives potassium intracellularly) — monitor and replace.
 • In DKA, overly rapid falls in glucose / osmolality are associated with cerebral oedema — follow ISPAD fluid and monitoring guidance.`,
-    source: `ISPAD Clinical Practice Consensus Guidelines 2022: Diabetic ketoacidosis and hyperglycemic hyperosmolar state (Pediatr Diabetes 2022;23:835-856; DOI 10.1111/pedi.13406): soluble insulin infusion 0.05-0.1 units/kg/h started after initial fluid resuscitation, with no insulin bolus.`
+    source: `ISPAD Clinical Practice Consensus Guidelines 2026: Diabetic Ketoacidosis and Hyperglycemic Hyperosmolar State (Horm Res Paediatr. 2026; DOI 10.1159/hrp/adaag078; PMID 43131056): soluble insulin infusion 0.05-0.1 units/kg/h started after initial fluid resuscitation, with no insulin bolus.`
   },
   "hydrocortisone": {
     dosePerKg: 2,
     infusion: `• Stress / adrenal crisis bolus: **2 mg/kg IV**, max **100 mg**.
 • Then **1 mg/kg q6h** IV, or **50–75 mg/m²/day** divided q6h, weaned as the child recovers.
-• Indications: adrenal crisis / known adrenal insufficiency under stress, and catecholamine-resistant septic shock (Surviving Sepsis Campaign Children 2020 suggests hydrocortisone when fluids and vasoactives fail to restore stability).`,
+• Indications: adrenal crisis / known adrenal insufficiency under stress, and catecholamine-resistant septic shock (the Surviving Sepsis Campaign Children 2026 update found insufficient evidence to recommend for or against hydrocortisone in catecholamine-resistant shock; it remains widely used in this setting).`,
     preparation: `• Reconstitute the powder vial with the supplied diluent or water for injection; may be given IV push over a few minutes or as a short infusion diluted in 0.9% saline or D5W.
 • Do not delay the bolus in suspected adrenal crisis to wait for a cortisol level — draw blood first only if it causes no delay.
 • Compatible with most PICU infusions; give via a separate syringe/lumen where possible.`,

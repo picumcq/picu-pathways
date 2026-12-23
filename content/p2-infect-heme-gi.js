@@ -36,7 +36,7 @@ Object.assign(PATHWAY_CONTENT, {
 • Tight dressings, cold exposure or arterial lines worsening an ischaemic limb.`,
     sources: `National Institute for Health and Care Excellence. Sepsis: recognition, diagnosis and early management. NICE guideline NG51. 2016.
 National Institute for Health and Care Excellence. Meningitis (bacterial) and meningococcal disease: recognition, diagnosis and management. NICE guideline NG240. 2024.
-Weiss SL, Peters MJ, Alhazzani W, et al. Surviving Sepsis Campaign International Guidelines for the Management of Septic Shock and Sepsis-Associated Organ Dysfunction in Children. Pediatr Crit Care Med. 2020;21(2):e52-e106. DOI: 10.1097/PCC.0000000000002198. PMID: 32032273.`
+Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children 2026. Pediatr Crit Care Med. 2026;27(4):379-434. DOI: 10.1097/PCC.0000000000003927. PMID: 41869844.`
   },
   "invasive-fungal": {
     presentation: `Invasive fungal infection in the immunocompromised child: prolonged neutropenia, haematopoietic stem cell transplant, high-dose steroids, central venous catheter, TPN, broad-spectrum antibiotics, mucositis or prior ICU stay.
@@ -324,7 +324,7 @@ Davis BA, Allard S, Qureshi A, et al. Guidelines on red cell transfusion in sick
 • Under-resuscitating third-space and NG losses, then blaming the kidneys.
 • Missing an incarcerated hernia — examine the groins and hernia orifices in every obstructed child.`,
     sources: `Svetanoff WJ, Srivatsa S, Diefenbach K, Nwomeh BC. Diagnosis and management of intestinal rotational abnormalities with or without volvulus in the pediatric population. Semin Pediatr Surg. 2022;31(1):151141. DOI: 10.1016/j.sempedsurg.2022.151141. PMID: 35305800.
-Weiss SL, Peters MJ, Alhazzani W, et al. Surviving Sepsis Campaign International Guidelines for the Management of Septic Shock and Sepsis-Associated Organ Dysfunction in Children. Pediatr Crit Care Med. 2020;21(2):e52-e106. DOI: 10.1097/PCC.0000000000002198. PMID: 32032273.`
+Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children 2026. Pediatr Crit Care Med. 2026;27(4):379-434. DOI: 10.1097/PCC.0000000000003927. PMID: 41869844.`
   },
   "necrotizing-enterocolitis": {
     presentation: `Necrotizing enterocolitis: predominantly the preterm neonate — feeding intolerance, bilious / blood-stained aspirates, abdominal distension and tenderness, bloody stools, apnoea and temperature instability progressing to sepsis, shock and perforation.

@@ -35,7 +35,7 @@ Peripheral, splanchnic and renal ischaemia at high/prolonged doses; hyperglycaem
   "dopamine": { dosePerKg: 10,
     infusion: `Usual range **5–20 mcg/kg/min**; **10 mcg/kg/min** is a typical starting rate, titrated to perfusion and blood pressure.
 Effects are dose-related but overlap in children: beta inotropy predominates at mid-range doses, alpha vasoconstriction at higher doses.
-Note: Surviving Sepsis Campaign (Children, 2020) prefers epinephrine or norepinephrine over dopamine where available; dopamine remains an option when those are not available or for bradycardic shock.`,
+Note: Surviving Sepsis Campaign (Children, 2026) prefers epinephrine or norepinephrine over dopamine where available; dopamine remains an option when those are not available or for bradycardic shock.`,
     preparation: `Standardised concentration commonly **1.6 mg/mL** (e.g. 160 mg in 100 mL, or per local standardised chart) in 0.9% sodium chloride or 5% dextrose.
 Central access preferred; short-term peripheral use via a large vein with close site monitoring.
 High-alert infusion; incompatible with alkaline solutions in the same line.`,

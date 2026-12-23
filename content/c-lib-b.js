@@ -160,7 +160,7 @@
       } },
     { id: "bolus-volume", group: "fluids", name: "Fluid Bolus Volume", blurb: "Bolus volume in mL for a chosen mL/kg dose.",
       formula: "Bolus volume (mL) = weight (kg) x dose (mL/kg)",
-      source: "Topjian AA et al. Pediatric Basic and Advanced Life Support: 2020 American Heart Association Guidelines. Circulation. 2020;142(16 Suppl 2):S469-S523 (bolus 10-20 mL/kg, reassess after each).",
+      source: "Lasa JJ, Dhillon GS, Duff JP, et al. Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025;152(16 Suppl 2):S479-S537. DOI: 10.1161/CIR.0000000000001368. PMID: 41122885. (bolus 10-20 mL/kg, reassess after each).",
       fields: [
         { id: "weight", label: "Weight (kg)", step: "0.1", prefill: "weight" },
         { id: "dose", label: "Bolus dose", type: "select", options: [["5", "5 mL/kg"], ["10", "10 mL/kg"], ["20", "20 mL/kg"]], def: "10" }
@@ -592,7 +592,7 @@
       } },
     { id: "na-trend-dka", group: "neuro", name: "Corrected Na+ in DKA (Trend)", blurb: "Katz-corrected Na+ in DKA - track its trend as glucose falls.",
       formula: "Corrected Na = measured Na + 1.6 x (glucose mg/dL - 100) / 100 (Katz)",
-      source: "Wolfsdorf JI et al. ISPAD Clinical Practice Consensus Guidelines 2022: Diabetic ketoacidosis and hyperglycemic hyperosmolar state. Pediatr Diabetes. 2022;23(7):857-871; corrected sodium: Katz MA. Am J Med. 1973;54(2):289-290.",
+      source: "Glaser N et al. ISPAD Clinical Practice Consensus Guidelines 2026: Diabetic Ketoacidosis and Hyperglycemic Hyperosmolar State. Horm Res Paediatr. 2026. DOI: 10.1159/hrp/adaag078. PMID: 43131056; corrected sodium: Katz MA. Am J Med. 1973;54(2):289-290.",
       fields: [
         { id: "na", label: "Measured Na+ (mmol/L)", step: "1" },
         { id: "glucose", label: "Glucose", step: "1" },

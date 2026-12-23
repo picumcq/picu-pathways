@@ -167,7 +167,7 @@ Arnon SS, Schechter R, Maslanka SE, Jewell NP, Hatheway CL. Human botulism immun
 • Do NOT delay treatment for CT: imaging is often normal early and is done after stabilisation to exclude thrombosis, haemorrhage or infarction.
 • Reassess fluid balance, insulin timing and sodium trajectory with the diabetes / PICU team when deterioration occurs.`,
     treatment: `1. Stop and treat immediately on suspicion: call PICU and the diabetes team; raise the head of the bed to 30 degrees and keep the head midline.
-2. Reduce the IV fluid rate (typically to about two-thirds of the current rate) while cerebral oedema therapy is given, per ISPAD 2022.
+2. Reduce the IV fluid rate (typically to about two-thirds of the current rate) while cerebral oedema therapy is given, per ISPAD 2026.
 3. Give hyperosmolar therapy at once: **mannitol 0.5–1 g/kg IV** over 10–15 min, or **3% hypertonic saline 2.5–5 mL/kg IV** over 10–15 min — choose per local protocol and availability; a second dose may be given if there is no response within 30 min, as advised.
 4. Intubate if airway, breathing or neurology demands it, with senior anaesthetic help: avoid hyperventilation — target PaCO₂ in the normal range for the child's compensated state and avoid abrupt rises or falls, as both aggressive hypercapnia and hypocapnia are harmful.
 5. Continue insulin infusion for DKA per ISPAD protocol, adjusting fluids and dextrose to keep glucose falling in a controlled way; do not stop insulin because of cerebral oedema.
@@ -182,13 +182,13 @@ Arnon SS, Schechter R, Maslanka SE, Jewell NP, Hatheway CL. Human botulism immun
 • Aggressive hyperventilation after intubation worsening cerebral ischaemia.
 • A falling or flat measured sodium during treatment (failure of sodium to rise as glucose falls) is a warning sign, not a reassurance.
 • Giving bicarbonate for acidosis in DKA, which increases cerebral oedema risk.`,
-    sources: `Glaser N, Fritsch M, Priyambada L, et al. ISPAD Clinical Practice Consensus Guidelines 2022: Diabetic ketoacidosis and hyperglycemic hyperosmolar state. Pediatr Diabetes. 2022.
+    sources: `Glaser N, Novoa-Medina Y, Alonso GT, et al. ISPAD Clinical Practice Consensus Guidelines 2026: Diabetic Ketoacidosis and Hyperglycemic Hyperosmolar State. Horm Res Paediatr. 2026. DOI: 10.1159/hrp/adaag078. PMID: 43131056.
 Muir AB, Quisling RG, Rosenbloom AL. Cerebral edema in childhood diabetic ketoacidosis: natural history, radiographic findings, and early identification. Diabetes Care. 2004.`
   },
   "euglycemic-dka-hhs": {
     presentation: `Two hyperglycaemic emergencies that are missed because the glucose misleads.
 • Euglycemic DKA: ketoacidosis with glucose under 11 mmol/L — seen with SGLT2 inhibitor use, starvation, pregnancy, vomiting with reduced intake, or partially treated DKA. Ketones and the anion gap tell the truth.
-• Hyperosmolar hyperglycemic state (HHS): severe hyperglycaemia, effective osmolality over **320 mOsm/kg**, severe dehydration, minimal ketosis and acidosis (pH over 7.25, bicarbonate over 15 mmol/L), often with altered consciousness.
+• Hyperosmolar hyperglycemic state (HHS): severe hyperglycaemia, effective osmolality over **320 mOsm/kg**, severe dehydration, minimal ketosis and acidosis (venous pH over 7.30 — ISPAD 2026 aligned the HHS pH cut-off with adult criteria; the 2022 chapter used 7.25 — and bicarbonate over 15 mmol/L), often with altered consciousness.
 • Mixed DKA / HHS features occur, especially in adolescents with type 2 diabetes and obesity.
 • Both carry high thrombosis risk; HHS dehydration is deeper and evolves over days.`,
     differentials: `• Standard hyperglycaemic DKA
@@ -205,7 +205,7 @@ Muir AB, Quisling RG, Rosenbloom AL. Cerebral edema in childhood diabetic ketoac
     treatment: `1. ABCDE and PICU / HDU referral for both conditions; treat shock with **0.9% saline 10 mL/kg IV** boluses with reassessment (HHS may need repeated boluses — dehydration is often 12–15% of body weight).
 2. Euglycemic DKA: follow the standard DKA pathway (ISPAD) but add dextrose early — start **10% dextrose-containing fluids** alongside insulin so insulin can continue until ketones clear, rather than stopping insulin because glucose is normal.
 3. Euglycemic DKA insulin: **insulin infusion 0.05–0.1 units/kg/h IV** per DKA protocol, continued until ketonaemia and acidosis resolve, with glucose maintained using dextrose.
-4. HHS is fluid-first: restore perfusion and dilute glucose with isotonic fluids over 24–48 h; aim for a gradual fall in osmolality and sodium — rapid shifts risk cerebral oedema.
+4. HHS is fluid-first: restore perfusion and dilute glucose with fluids over 24–48 h (ISPAD 2026 allows 0.45–0.9% sodium chloride for HHS rehydration); aim for a gradual fall in osmolality and sodium — rapid shifts risk cerebral oedema.
 5. HHS insulin comes LATER and LOWER: start only after initial fluid resuscitation and when glucose stops falling with fluids alone, at **insulin infusion 0.025–0.05 units/kg/h IV** per ISPAD.
 6. Replace potassium early and generously once urine output is established in HHS (losses are large); monitor phosphate, calcium and magnesium.
 7. Hold SGLT2 inhibitors and other culprit drugs; give thromboprophylaxis by age and risk in HDU / PICU, especially in HHS with a central line.
@@ -219,7 +219,7 @@ Muir AB, Quisling RG, Rosenbloom AL. Cerebral edema in childhood diabetic ketoac
 • Giving HHS insulin early and fast, before fluids — precipitous osmolality falls risk cerebral oedema.
 • Underestimating HHS dehydration and potassium losses because blood pressure is initially maintained.
 • Missing mixed DKA / HHS physiology and applying only one protocol.`,
-    sources: `Glaser N, Fritsch M, Priyambada L, et al. ISPAD Clinical Practice Consensus Guidelines 2022: Diabetic ketoacidosis and hyperglycemic hyperosmolar state. Pediatr Diabetes. 2022.
+    sources: `Glaser N, Novoa-Medina Y, Alonso GT, et al. ISPAD Clinical Practice Consensus Guidelines 2026: Diabetic Ketoacidosis and Hyperglycemic Hyperosmolar State. Horm Res Paediatr. 2026. DOI: 10.1159/hrp/adaag078. PMID: 43131056.
 U.S. Food and Drug Administration. FDA Drug Safety Communication: FDA warns that SGLT2 inhibitors for diabetes may result in a serious condition of too much acid in the blood. 2015.`
   },
   "thyroid-storm": {

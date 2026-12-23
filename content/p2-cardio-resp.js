@@ -20,11 +20,11 @@ Bloods: FBC, U&E, LFT, CRP, ESR, ferritin, troponin and BNP if shock or myocardi
 Coronary Z-score bands: **< 2** normal, **2 to < 2.5** dilatation only, **2.5 to < 5** small aneurysm, **5 to < 10** medium aneurysm, **≥ 10** (or absolute diameter **≥ 8 mm**) large / giant aneurysm.
 Repeat echo at **1–2 weeks** and **4–6 weeks** if normal; more often and cardiology-led if coronaries are abnormal.`,
     treatment: `1. Admit, monitor, ABCDE; treat shock as septic / cardiogenic shock in parallel while the diagnosis is confirmed (see Shock pathways).
-2. **Immunoglobulin (IVIG) 2 g/kg** as a single infusion over **10–12 hours**, ideally within **10 days** of fever onset — give later if there is ongoing inflammation or evolving aneurysms.
-3. **Aspirin 80–100 mg/kg/day** orally in 4 divided doses (moderate- to high-dose regimen per AHA 2017) until afebrile for **48–72 hours**.
+2. **Immunoglobulin (IVIG) 2 g/kg** as a single infusion over **10–12 hours**, ideally within **10 days** of fever onset — give later if there is ongoing inflammation or evolving aneurysms. High-risk children — age ≤ 6 months, or a coronary artery z-score ≥ 2.5 at presentation — should receive dual therapy (IVIG plus intensified adjunctive anti-inflammatory treatment, e.g. corticosteroids or infliximab) per cardiology (AHA 2024 update).
+3. **Aspirin 80–100 mg/kg/day** orally in 4 divided doses (moderate- to high-dose regimen) until afebrile for **48–72 hours**.
 4. Then **aspirin 3–5 mg/kg/day** orally once daily (antiplatelet dose) for **6–8 weeks** if coronaries remain normal; continue indefinitely if coronary abnormalities persist, per cardiology.
 5. Avoid NSAIDs for fever once on high-dose aspirin where possible, and avoid live vaccines for **11 months** after IVIG.
-6. IVIG resistance (fever persisting or recurring **≥ 36 hours** after the infusion ends): discuss second-line therapy with cardiology / rheumatology — options in Escalation.
+6. IVIG resistance (fever persisting or recurring **≥ 36 hours** after the infusion ends): discuss second-line therapy with cardiology / rheumatology — options in Escalation. Echocardiography: at diagnosis, repeated at 2–3 days even if the first study is normal, and again at about 1 week (AHA 2024).
 7. Large or giant aneurysms: add anticoagulation (heparin / warfarin or LMWH) plus antiplatelet therapy, directed by cardiology — do not start this without their plan.`,
     escalation: `All suspected cases → paediatrics with urgent cardiology review; shock, myocardial dysfunction or aneurysms → PICU / cardiac centre.
 Refractory disease (persistent fever after IVIG): **second dose IVIG 2 g/kg**, or **infliximab 5 mg/kg IV** as a single dose, or corticosteroids — choice and sequencing are specialist-led.
@@ -36,7 +36,7 @@ Consider macrophage activation syndrome if ferritin climbs with falling counts a
 • Giving IVIG but no echo, or an echo with no Z-scores recorded
 • Stopping aspirin early, or continuing high-dose aspirin beyond the afebrile switch point
 • Missing Kawasaki shock syndrome — it is IVIG-resistant more often and needs PICU, not just ward fluids`,
-    sources: `McCrindle BW, Rowley AH, Newburger JW, et al. Diagnosis, Treatment, and Long-Term Management of Kawasaki Disease: A Scientific Statement for Health Professionals From the American Heart Association. Circulation. 2017;135(17):e927-e999. DOI: 10.1161/CIR.0000000000000484. PMID: 28356445.`
+    sources: `Jone PN, Tremoulet A, Choueiter N, et al. Update on Diagnosis and Management of Kawasaki Disease: A Scientific Statement From the American Heart Association. Circulation. 2024;150(23):e481-e500. DOI: 10.1161/CIR.0000000000001295. PMID: 39534969. (Updating McCrindle BW et al. Circulation. 2017.)`
   },
   "cardiac-tamponade": {
     presentation: `Pericardial fluid under pressure compressing the heart: filling fails, output falls, and deterioration can be abrupt.
@@ -72,8 +72,8 @@ Refractory shock before drainage can be achieved → discuss ECMO as a bridge on
 • Repeated fluid boluses instead of draining — a temporary bridge, not treatment
 • Missing late tamponade after chest drains are removed post-operatively
 • Assuming a small effusion cannot tamponade — acute, rapidly accumulating fluid tamponades at small volumes`,
-    sources: `Adler Y, Charron P, Imazio M, et al. 2015 ESC Guidelines for the diagnosis and management of pericardial diseases. Eur Heart J. 2015.
-Topjian AA, Raymond TT, Atkins D, et al. Part 4: Pediatric Basic and Advanced Life Support: 2020 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2020.`
+    sources: `Schulz-Menger J et al. 2025 ESC Guidelines for the management of myocarditis and pericarditis. Eur Heart J. 2025;46(40):3952-4041. DOI: 10.1093/eurheartj/ehaf192. (Successor to the 2015 ESC pericardial diseases guideline; adult guideline — tamponade management unchanged.)
+Lasa JJ, Dhillon GS, Duff JP, et al. Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025;152(16 Suppl 2):S479-S537. DOI: 10.1161/CIR.0000000000001368. PMID: 41122885..`
   },
   "pulmonary-embolism": {
     presentation: `Venous thromboembolism obstructing the pulmonary circulation — uncommon in children but under-recognised, and usually provoked.
@@ -186,7 +186,7 @@ A deteriorating child with a drain in situ is re-assessed as a fresh emergency e
 • Assuming an in-situ drain excludes tension pneumothorax — blocked and displaced drains are a classic PICU trap
 • Clamping a bubbling drain — never clamp a drain with an air leak; it recreates tension
 • Inserting the drain too low or medially — use the triangle of safety and image guidance for non-emergency drains`,
-    sources: `American College of Surgeons Committee on Trauma. Advanced Trauma Life Support: Student Course Manual. 10th edition. American College of Surgeons; 2018.
+    sources: `American College of Surgeons Committee on Trauma. Advanced Trauma Life Support: Student Course Manual. 11th edition. American College of Surgeons; 2025.
 Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax. 2023.`
   },
   "bacterial-tracheitis": {

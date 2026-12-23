@@ -36,7 +36,7 @@ Object.assign(PATHWAY_CONTENT, {
 • High-flow O₂ masking a rising CO₂ — saturation can look fine while pH falls; get a gas.
 • Fluid overload from repeated boluses worsening pulmonary oedema and oxygenation.
 • Missing pneumothorax after starting positive pressure — sudden deterioration needs immediate exclusion.`,
-    sources: `Topjian AA et al. Part 4: Pediatric Basic and Advanced Life Support — 2020 American Heart Association Guidelines for CPR and ECC. Circulation. 2020. (AHA PALS 2020).
+    sources: `Lasa JJ, Dhillon GS, Duff JP, et al. Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025;152(16 Suppl 2):S479-S537. DOI: 10.1161/CIR.0000000000001368. PMID: 41122885..
 Emeriaud G et al. Executive Summary of the Second International Guidelines for the Diagnosis and Management of Pediatric Acute Respiratory Distress Syndrome (PALICC-2). Pediatr Crit Care Med. 2023.`
   },
   "bronchiolitis": {
@@ -110,8 +110,8 @@ National Institute for Health and Care Excellence. Bronchiolitis in children: di
 • Ventilating too fast after intubation: breath-stacking → hypotension and pneumothorax. Allow full exhalation.
 • Forgetting potassium: salbutamol and aminophylline drive K⁺ down — check and replace.
 • Aminophylline loading in a child already on theophylline → toxicity (arrhythmia, seizures); omit the load and check a level.`,
-    sources: `Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention. GINA Report, 2024.
-British Thoracic Society / Scottish Intercollegiate Guidelines Network. British guideline on the management of asthma. 2019.`
+    sources: `Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention. GINA Report, 2025.
+British Thoracic Society, NICE and Scottish Intercollegiate Guidelines Network. Asthma: diagnosis, monitoring and chronic asthma management. NICE Guideline NG245. 2024. (Acute asthma attack care remains in the BTS/SIGN acute asthma guidance carried in the NG244 pathway.)`
   },
   "pards": {
     presentation: `pARDS (PALICC-2, 2023): acute hypoxaemic respiratory failure within 7 days of a clinical insult, with new infiltrate(s) on imaging, not fully explained by cardiac failure or fluid overload.
@@ -187,7 +187,7 @@ Extracorporeal Life Support Organization. ELSO Red Book: The ELSO Guide to Extra
 • Assuming all post-Hib-era epiglottitis is gone; also consider it in older / vaccinated children with the classic picture.
 • Undersized-team intubation attempts on the ward instead of a controlled theatre intubation.`,
     sources: `Westley CR et al. Nebulized racemic epinephrine by IPPB for the treatment of croup: a double-blind study. Am J Dis Child. 1978;132:484-487. PMID: 347921.
-Topjian AA et al. Part 4: Pediatric Basic and Advanced Life Support — 2020 AHA Guidelines for CPR and ECC. Circulation. 2020.`
+Lasa JJ, Dhillon GS, Duff JP, et al. Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025;152(16 Suppl 2):S479-S537. DOI: 10.1161/CIR.0000000000001368. PMID: 41122885..`
   },
   "foreign-body": {
     presentation: `Inhaled foreign body, typically 1–3 years old, often a nut, food bolus, coin-sized toy part or grape fragment.
@@ -207,7 +207,7 @@ Topjian AA et al. Part 4: Pediatric Basic and Advanced Life Support — 2020 AHA
 • Flexible bronchoscopy can be diagnostic where expertise exists; rigid bronchoscopy is diagnostic AND therapeutic and is the gold standard.
 • Bloods only as pre-anaesthetic work-up; keep the child nil by mouth once suspicion is firm.
 • Decision threshold: witnessed choking + any persistent sign or focal film finding → bronchoscopy.`,
-    treatment: `1. Complete obstruction with ineffective cough, conscious: **5 back blows then 5 chest thrusts (infant) / abdominal thrusts (child > 1 y)**, repeat; call for help. Unconscious: start CPR.
+    treatment: `1. Complete obstruction with ineffective cough, conscious (2025 AHA/AAP sequence): infant — repeated cycles of **5 back blows alternating with 5 chest thrusts** (never abdominal thrusts); child — repeated cycles of **5 back blows alternating with 5 abdominal thrusts**; call for help. Unconscious: start CPR.
 2. NEVER blind finger sweep — it pushes the body deeper.
 3. Partial obstruction with effective cough: do not intervene physically; keep calm and upright, continuous monitoring, straight to definitive care.
 4. Nil by mouth, minimal distress, parent present; avoid sedation or airway instrumentation outside theatre.
@@ -223,7 +223,7 @@ Topjian AA et al. Part 4: Pediatric Basic and Advanced Life Support — 2020 AHA
 • Blind finger sweeps and premature intubation attempts that convert partial to complete obstruction.
 • Peanuts are the worst offenders: oils cause intense chemical inflammation; expect a difficult, oedematous airway.
 • Forgetting the oesophageal body: drooling with respiratory signs may need endoscopy, not bronchoscopy — imaging/localisation first if stable.`,
-    sources: `Topjian AA et al. Part 4: Pediatric Basic and Advanced Life Support — 2020 AHA Guidelines for CPR and ECC. Circulation. 2020 — foreign-body airway obstruction algorithm.
+    sources: `Joyner BL Jr, Dewan M, Bavare A, et al. Part 6: Pediatric Basic Life Support: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025;152(16 Suppl 2):S424-S447. DOI: 10.1161/CIR.0000000000001370. PMID: 41122891. — foreign-body airway obstruction algorithm.
 European Resuscitation Council Guidelines 2021: Paediatric Life Support. Resuscitation. 2021.`
   },
   "pneumonia-empyema": {
@@ -299,7 +299,7 @@ Bradley JS et al. The management of community-acquired pneumonia in infants and 
 • No capnography or disbelieving it: "no trace = wrong place" until proven otherwise.
 • Rocuronium without a reversal / ongoing sedation plan; paralysed but awake is a real harm — sedate first, always.
 • Ventilating a severe metabolic acidosis at "normal" rates after intubation — match their pre-intubation minute ventilation.`,
-    sources: `Topjian AA et al. Part 4: Pediatric Basic and Advanced Life Support — 2020 AHA Guidelines for CPR and ECC. Circulation. 2020.`
+    sources: `Lasa JJ, Dhillon GS, Duff JP, et al. Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025;152(16 Suppl 2):S479-S537. DOI: 10.1161/CIR.0000000000001368. PMID: 41122885..`
   },
   "pertussis": {
     presentation: `Bordetella pertussis infection in young infants — most dangerous < 3 months, especially if unimmunised or born to unimmunised mothers.

@@ -197,7 +197,7 @@ Royal College of Paediatrics and Child Health. Stroke in childhood: clinical gui
 • Nerve conduction studies / EMG support the diagnosis but are not needed before treatment in a classic presentation.
 • Baseline ECG, and immunoglobulin A level before IVIG (IgA deficiency risk).`,
     treatment: `1. Admit for monitoring: continuous ECG and BP, serial FVC; intubate electively for falling FVC (roughly **< 20 mL/kg**), weak cough, bulbar failure or hypoxia — do not wait for exhaustion.
-2. Give **IVIG total 2 g/kg IV** divided over 2–5 days as first-line disease-modifying therapy.
+2. Give **IVIG total 2 g/kg IV** divided over 2–5 days as first-line disease-modifying therapy — start within 2 weeks of onset where possible (EAN/PNS 2023).
 3. Plasma exchange is an equally effective alternative in larger children — choose with neurology; do NOT combine or routinely repeat IVIG after exchange.
 4. Corticosteroids are NOT effective in GBS and are not recommended.
 5. Supportive care: VTE prophylaxis by age, physiotherapy, splinting, eye care, bowel and bladder care, early enteral nutrition.
@@ -209,11 +209,12 @@ Royal College of Paediatrics and Child Health. Stroke in childhood: clinical gui
 • Treatment-related fluctuation (deterioration after initial improvement within 8 weeks): discuss repeat immunotherapy with neurology — evidence is limited.`,
     pitfalls: `• Waiting for respiratory failure instead of elective intubation on falling FVC and bulbar signs.
 • Giving corticosteroids as disease-modifying therapy — they do not help.
-• Repeating IVIG routinely or combining IVIG with plasma exchange (exchange removes the IVIG).
+• Repeating IVIG routinely or combining IVIG with plasma exchange (exchange removes the IVIG). A second IVIG course given for poor prognosis is specifically not recommended (EAN/PNS 2023).
 • Missing spinal cord compression or transverse myelitis because GBS was assumed.
 • Under-treating pain and autonomic instability; sudden bradycardia can occur with suctioning — pre-oxygenate and monitor.`,
     sources: `Doets AY et al. Regional variation in clinical characteristics and outcome of Guillain-Barré syndrome / Guillain-Barré syndrome diagnosis and management reviews. Nat Rev Neurol. 2019.
-Hughes RAC et al. Intravenous immunoglobulin for Guillain-Barré syndrome. Cochrane Database Syst Rev. 2014.`
+Hughes RAC et al. Intravenous immunoglobulin for Guillain-Barré syndrome. Cochrane Database Syst Rev. 2014.
+van Doorn PA et al. European Academy of Neurology/Peripheral Nerve Society Guideline on diagnosis and treatment of Guillain–Barré syndrome. Eur J Neurol. 2023;30(12):3646-3674. DOI: 10.1111/ene.16073.`
   },
   "brain-death-pathway": {
     presentation: `Brain death is the irreversible cessation of all brain function including the brainstem, determined clinically in a child with a known, irreversible cause of catastrophic brain injury.

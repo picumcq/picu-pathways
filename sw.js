@@ -1,5 +1,5 @@
 /* PICU Pathways service worker — offline app shell (Phase 1 + Phase 2 content) */
-const CACHE = "picu-pathways-v6";
+const CACHE = "picu-pathways-v7";
 const ASSETS = [
   "./",
   "./index.html",

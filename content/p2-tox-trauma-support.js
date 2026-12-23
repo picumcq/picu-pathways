@@ -146,7 +146,7 @@ Lightning arrest: prolonged resuscitation is worthwhile — outcomes after light
 • Missing compartment syndrome as swelling evolves over 24–48 h
 • Forgetting delayed oral commissure bleeding advice after a toddler cord-bite burn`,
     sources: `American Burn Association. Advanced Burn Life Support Provider Manual: 2018 Update. American Burn Association; 2018.
-Topjian AA, Raymond TT, Atkins D, et al. Part 4: Pediatric Basic and Advanced Life Support: 2020 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2020.`
+Lasa JJ, Dhillon GS, Duff JP, et al. Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025;152(16 Suppl 2):S479-S537. DOI: 10.1161/CIR.0000000000001368. PMID: 41122885..`
   },
   "organophosphate-poisoning": {
     presentation: `Cholinergic toxidrome from acetylcholinesterase inhibition — agricultural / household insecticide exposure, accidental or deliberate.

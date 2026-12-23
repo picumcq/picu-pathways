@@ -38,7 +38,7 @@ Transfer to a centre with paediatric nephrology/CRRT if not available on site.`,
 • Creatinine lagging behind real GFR loss; a "normal" creatinine in a low-muscle-mass child can still be AKI
 • Contrast or imaging delayed unnecessarily — treat the child, protect the kidney in parallel`,
     sources: `Kidney Disease: Improving Global Outcomes (KDIGO) Acute Kidney Injury Work Group. KDIGO Clinical Practice Guideline for Acute Kidney Injury. Kidney Int Suppl. 2012.
-Weiss SL et al. Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children. Pediatr Crit Care Med. 2020.`
+Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children 2026. Pediatr Crit Care Med. 2026;27(4):379-434. DOI: 10.1097/PCC.0000000000003927. PMID: 41869844..`
   },
   "severe-dehydration": {
     presentation: `Severe dehydration, usually from gastroenteritis: ≥10% fluid loss with lethargy, sunken eyes and fontanelle, absent tears, dry mucous membranes, prolonged capillary refill, weak pulse, hypotension and oliguria.
@@ -109,7 +109,7 @@ Cardiac arrest with suspected hyperkalemia: prolonged CPR, repeated calcium, and
 • Rapid IV calcium push, or calcium and bicarbonate through the same line (precipitation)
 • Forgetting hidden potassium in fluids, feeds and drugs
 • Rebound hyperkalemia once shifting agents wear off — schedule the recheck`,
-    sources: `Topjian AA et al. Part 4: Pediatric Basic and Advanced Life Support — 2020 AHA Guidelines for CPR and ECC. Circulation. 2020.
+    sources: `Lasa JJ, Dhillon GS, Duff JP, et al. Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025;152(16 Suppl 2):S479-S537. DOI: 10.1161/CIR.0000000000001368. PMID: 41122885..
 Kidney Disease: Improving Global Outcomes (KDIGO). KDIGO Clinical Practice Guideline for Acute Kidney Injury. Kidney Int Suppl. 2012.`
   },
   "hyponatremia-siadh": {
@@ -210,7 +210,8 @@ HbA1c and diabetes autoantibodies in new diagnoses, before insulin if possible.`
 4. Potassium by level (serum K in mmol/L): if **<3.5**, hold insulin and add **potassium chloride 40 mmol/L** to fluids; if **3.5–5.5**, add **40 mmol/L** once urine passes; if **>5.5** or anuric, withhold potassium and recheck in 2 h.
 5. Add dextrose (5%, up to 10–12.5%) when glucose falls to **14–17 mmol/L** or falls faster than 5 mmol/L/h — keep insulin running to clear ketones.
 6. Cerebral oedema: raise head, cut fluid rate by one third, give **mannitol 20% 0.5–1 g/kg IV (max 100 g)** or **3% sodium chloride 2.5–5 mL/kg**, and call PICU/neurosurgery.
-7. No bicarbonate — even in severe acidosis — unless life-threatening hyperkalemia or compromised cardiac contractility, and only with PICU/endocrine agreement.`,
+7. No bicarbonate — even in severe acidosis — unless life-threatening hyperkalemia or compromised cardiac contractility, and only with PICU/endocrine agreement.
+8. ISPAD 2026 additions: continuous glucose monitoring (CGM) may complement blood glucose checks during treatment; once DKA is resolving, give early basal (long-acting) insulin alongside the infusion to smooth the transition to subcutaneous insulin. The 2026 chapter also expands treatment options by biochemical presentation — including mild DKA and hyperosmolar DKA — see the chapter for the stratified pathways.`,
     escalation: `Escalate to PICU/HDU for severe DKA (pH <7.1), GCS <12 or falling, age <2 years, potassium <3.5 or >5.5 mmol/L, oxygen saturation low, or failure to improve.
 Any sign of cerebral oedema: immediate treatment on the spot, PICU, urgent CT head after stabilisation, neurosurgical awareness.
 Endocrinology involved from diagnosis in every case; follow the local ISPAD-based protocol.`,
@@ -220,7 +221,7 @@ Endocrinology involved from diagnosis in every case; follow the local ISPAD-base
 • Missing cerebral oedema because headache and drowsiness are attributed to "just DKA"
 • Potassium omitted once urine flows — total body potassium is depleted however normal the level looks
 • Treating abdominal pain surgically before correcting DKA — and missing true appendicitis once DKA resolves`,
-    sources: `Glaser N et al. ISPAD Clinical Practice Consensus Guidelines 2022: Diabetic ketoacidosis and hyperglycemic hyperosmolar state. Pediatr Diabetes. 2022;23:835-856. DOI: 10.1111/pedi.13406.
+    sources: `Glaser N, Novoa-Medina Y, Alonso GT, et al. ISPAD Clinical Practice Consensus Guidelines 2026: Diabetic Ketoacidosis and Hyperglycemic Hyperosmolar State. Horm Res Paediatr. 2026. DOI: 10.1159/hrp/adaag078. PMID: 43131056.
 National Institute for Health and Care Excellence. Diabetes (type 1 and type 2) in children and young people. NICE Guideline NG18. 2015 (updated).`
   },
   "hypoglycemia": {
@@ -256,7 +257,7 @@ Any hypoglycaemic seizure: neuroprotective care, EEG/neuroimaging per course, an
 • A single bolus with no follow-on infusion — recurrence within the hour
 • Missing adrenal crisis or sepsis behind recurrent hypoglycaemia
 • Attributing every low glucose in a diabetic child to insulin and missing a second cause`,
-    sources: `Abraham MB et al. ISPAD Clinical Practice Consensus Guidelines 2022: Assessment and management of hypoglycemia in children and adolescents with diabetes. Pediatr Diabetes. 2022.`
+    sources: `Karges B et al. ISPAD Clinical Practice Consensus Guidelines 2026: Assessment and management of hypoglycemia in children and adolescents with diabetes. Horm Res Paediatr. 2026. DOI: 10.1159/hrp/adaag077. PMID: 43094204.`
   },
   "adrenal-crisis": {
     presentation: `Adrenal crisis: acute cortisol deficiency causing refractory hypotensive shock, hypoglycaemia, hyponatraemia, hyperkalemia and acidosis — the shock does not respond to fluids and catecholamines until steroid is given.
@@ -292,7 +293,7 @@ If meningococcaemia is possible, follow the sepsis pathway in full, including pu
 • Steroids stopped abruptly after the crisis — taper and give the family a sick-day/emergency plan
 • Missing the infant with salt-wasting CAH labelled as gastroenteritis or sepsis`,
     sources: `Bornstein SR et al. Diagnosis and Treatment of Primary Adrenal Insufficiency: An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab. 2016;101:364-389. DOI: 10.1210/jc.2015-1710. PMID: 26760044.
-Weiss SL et al. Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children. Pediatr Crit Care Med. 2020 — hydrocortisone in catecholamine-refractory shock.`
+Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children 2026. Pediatr Crit Care Med. 2026;27(4):379-434. DOI: 10.1097/PCC.0000000000003927. PMID: 41869844. — hydrocortisone in catecholamine-refractory shock.`
   },
   "hyperammonemia": {
     presentation: `Hyperammonaemia is a neurotoxic emergency: ammonia >100 micromol/L in a sick neonate or >150 micromol/L in an older child needs same-hour action; level plus encephalopathy grade the urgency.

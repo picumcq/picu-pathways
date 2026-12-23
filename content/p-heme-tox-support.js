@@ -149,7 +149,7 @@ Protein C concentrate may be considered in meningococcal purpura fulminans only 
 • Forgetting ionised calcium, temperature and acidosis, which worsen coagulopathy
 • Assuming DIC when the picture is TTP/HUS or liver failure — management differs`,
     sources: `Taylor FB Jr et al. Towards definition, clinical and laboratory criteria, and a scoring system for disseminated intravascular coagulation (ISTH). Thromb Haemost. 2001;86:1327-1330. PMID: 11816725.
-Weiss SL et al. Surviving Sepsis Campaign International Guidelines for Children. Pediatr Crit Care Med. 2020.`
+Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children 2026. Pediatr Crit Care Med. 2026;27(4):379-434. DOI: 10.1097/PCC.0000000000003927. PMID: 41869844..`
   },
   "poisoned-child": {
     presentation: `Any child with unexplained reduced consciousness, seizures, arrhythmia, metabolic acidosis, or unusual behaviour — consider poisoning.
@@ -259,7 +259,7 @@ Family discussion with the ECMO centre about prognosis, complications and possib
 • Presenting ECMO to families as a cure rather than a bridge to recovery, decision or transplant assessment`,
     sources: `Extracorporeal Life Support Organization. ELSO Red Book: The ELSO Guide to Extracorporeal Life Support. 6th ed.; ELSO Guidelines for Cardiopulmonary Extracorporeal Life Support.
 Emeriaud G et al. PALICC-2. Pediatr Crit Care Med. 2023 — ECMO considerations.
-Weiss SL et al. Surviving Sepsis Campaign International Guidelines for Children. Pediatr Crit Care Med. 2020.`
+Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children 2026. Pediatr Crit Care Med. 2026;27(4):379-434. DOI: 10.1097/PCC.0000000000003927. PMID: 41869844..`
   },
   "transfusion": {
     presentation: `Transfuse for physiology and bleeding, not numbers alone — assess perfusion, lactate, ongoing losses and cause of anaemia.
@@ -298,7 +298,9 @@ Escalate to ECMO centre discussion if transfusion need reflects refractory cardi
 • Not rechecking calcium, potassium and temperature during massive transfusion
 • Rapid transfusion of the chronically severely anaemic child in high-output failure — small slow aliquots, reassess between units`,
     sources: `Lacroix J et al. Transfusion strategies for patients in pediatric intensive care units (TRIPICU). N Engl J Med. 2007;356:1609-1619. DOI: 10.1056/NEJMoa066240. PMID: 17442904.
-National Institute for Health and Care Excellence. Blood transfusion. NICE Guideline NG24. 2015.`
+National Institute for Health and Care Excellence. Blood transfusion. NICE Guideline NG24. 2015.
+Pediatric Critical Care Transfusion and Anemia Expertise Initiative (TAXI). Consensus Recommendations for RBC Transfusion Practice in Critically Ill Children — Executive Summary. Pediatr Crit Care Med. 2018. PMID: 30180125.
+Pediatric Critical Care Transfusion and Anemia Expertise Initiative (TAXI-CAB). Plasma and platelet transfusion recommendations — Executive Summary. Pediatr Crit Care Med. 2022. DOI: 10.1097/PCC.0000000000002851.`
   },
   "transport": {
     presentation: `Transport is a high-risk intervention — the child must be stabilised before transfer; an unstable departure rarely improves in transit.

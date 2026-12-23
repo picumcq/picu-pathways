@@ -153,7 +153,7 @@ function render() {
 
   let html = "";
   if (parts.length === 0) { setActive("home"); html = viewHome(); }
-  else if (parts[0] === "pathways") { setActive("pathways"); html = viewPathways(); }
+  else if (parts[0] === "pathways") { setActive("pathways"); html = parts[1] ? viewPathwaySystem(parts[1]) : viewPathways(); }
   else if (parts[0] === "pathway") { setActive("pathways"); html = viewPathway(parts[1]); }
   else if (parts[0] === "drugs") { setActive("drugs"); html = viewDrugs(); }
   else if (parts[0] === "drug") { setActive("drugs"); html = viewDrug(parts[1]); }
@@ -190,7 +190,7 @@ function viewHome() {
   ).join("");
   const sysRows = SYSTEMS.map(s => {
     const n = PATHWAYS.filter(p => p.system === s.id).length;
-    return '<a class="row-card" href="#/pathways">' + sysTile(s.id) +
+    return '<a class="row-card" href="#/pathways/' + s.id + '">' + sysTile(s.id) +
       '<span class="grow"><span class="row-title">' + esc(s.name) + '</span>' +
       '<div class="row-sub">' + n + ' pathways</div></span><span class="chev">' + ic("chevR") + "</span></a>";
   }).join("");
@@ -218,22 +218,84 @@ function viewHome() {
   <div class="group">${libRows}</div>`;
 }
 
+/* ---------------- Global search ----------------
+   One index over ALL content (pathways, drugs, legacy + library calculators,
+   scores & criteria). Matching is token-based over title + blurb + category /
+   system + id words, expanded with clinical synonyms (adrenaline ↔
+   epinephrine, sepsis ↔ septic …). Short tokens (≤3 chars, e.g. "OI", "GIR")
+   must match a whole word, so abbreviations surface their calculator instead
+   of substring noise like "Thyroid". Results are grouped by type and ranked
+   with title matches first. */
+const SEARCH_SYNONYMS = {
+  adrenaline: ["epinephrine"], epinephrine: ["adrenaline"],
+  noradrenaline: ["norepinephrine"], norepinephrine: ["noradrenaline"],
+  sepsis: ["septic"], septic: ["sepsis"],
+  salbutamol: ["albuterol"], albuterol: ["salbutamol"],
+  paracetamol: ["acetaminophen"], acetaminophen: ["paracetamol"],
+  frusemide: ["furosemide"], furosemide: ["frusemide"],
+  lignocaine: ["lidocaine"], lidocaine: ["lignocaine"],
+  levothyroxine: ["thyroxine"], thyroxine: ["levothyroxine"]
+};
+let _searchIndex = null;
+function searchIndex() {
+  if (_searchIndex) return _searchIndex;
+  const idx = [];
+  const wordsOf = s => String(s || "").toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+  const mk = (type, href, title, sub, extra) => {
+    const hay = (title + " " + (sub || "") + " " + (extra || "")).toLowerCase();
+    idx.push({ type: type, href: href, title: title, sub: sub || "", hay: hay, tokens: new Set(wordsOf(hay)) });
+  };
+  PATHWAYS.forEach(p => mk("Pathway", "#/pathway/" + p.id, p.title, systemOf(p.system).name, p.id.replace(/-/g, " ")));
+  DRUGS.forEach(d => mk("Drug", "#/drug/" + d.id, d.name, d.category, d.id.replace(/-/g, " ")));
+  CALCULATORS.forEach(c => mk("Calculator", "#/calc/" + c.id, c.name, c.blurb, c.id));
+  libCalcs().forEach(c => mk("Calculator", "#/calc/" + c.id, c.name, c.blurb, (c.formula || "") + " " + c.id));
+  SCORES.forEach(s => mk(s.kind === "score" ? "Score" : "Criteria", "#/score/" + s.id, s.name,
+    s.kind === "score" ? "Score" : "Diagnostic criteria", s.id.replace(/-/g, " ")));
+  _searchIndex = idx;
+  return idx;
+}
+function searchQuery(raw) {
+  const q = String(raw || "").trim().toLowerCase();
+  if (q.length < 2) return null;
+  const tokens = q.split(/[^a-z0-9]+/).filter(Boolean);
+  if (!tokens.length) return null;
+  const groups = { Pathway: [], Drug: [], Calculator: [], Score: [], Criteria: [] };
+  searchIndex().forEach(it => {
+    const titleL = it.title.toLowerCase();
+    let score = 0, ok = true;
+    for (const t of tokens) {
+      const variants = [t].concat(SEARCH_SYNONYMS[t] || []);
+      let hit = 0;
+      for (const v of variants) {
+        if (titleL === v) hit = Math.max(hit, 5);
+        else if (titleL.startsWith(v)) hit = Math.max(hit, 4);
+        else if (v.length <= 3) { if (it.tokens.has(v)) hit = Math.max(hit, 3); }
+        else if (titleL.includes(v)) hit = Math.max(hit, 3);
+        else if (it.hay.includes(v)) hit = Math.max(hit, 1);
+      }
+      if (!hit) { ok = false; break; }
+      score += hit;
+    }
+    if (ok) groups[it.type].push({ it: it, score: score });
+  });
+  Object.keys(groups).forEach(k => groups[k].sort((a, b) => b.score - a.score));
+  return groups;
+}
 function searchAll(q) {
-  q = q.trim().toLowerCase();
-  if (q.length < 2) return "";
-  const rows = [];
-  PATHWAYS.filter(p => p.title.toLowerCase().includes(q)).slice(0, 8).forEach(p =>
-    rows.push(row("#/pathway/" + p.id, "Pathway", p.title, systemOf(p.system).name)));
-  DRUGS.filter(d => d.name.toLowerCase().includes(q)).slice(0, 6).forEach(d =>
-    rows.push(row("#/drug/" + d.id, "Drug", d.name, d.category)));
-  CALCULATORS.filter(c => c.name.toLowerCase().includes(q)).slice(0, 5).forEach(c =>
-    rows.push(row("#/calc/" + c.id, "Calculator", c.name, c.blurb)));
-  libCalcs().filter(c => c.name.toLowerCase().includes(q)).slice(0, 6).forEach(c =>
-    rows.push(row("#/calc/" + c.id, "Calculator", c.name, c.blurb)));
-  SCORES.filter(s => s.name.toLowerCase().includes(q)).slice(0, 6).forEach(s =>
-    rows.push(row("#/score/" + s.id, s.kind === "score" ? "Score" : "Criteria", s.name, "")));
-  if (!rows.length) return '<p class="lede" style="margin-top:10px">No matches — try a different term, or browse the full lists below.</p>';
-  return '<div class="list" style="margin-top:10px">' + rows.join("") + "</div>";
+  const groups = searchQuery(q);
+  if (!groups) return "";
+  const order = [["Pathway", "Pathways"], ["Drug", "Drugs"], ["Calculator", "Calculators"], ["Score", "Scores"], ["Criteria", "Criteria"]];
+  const caps = { Pathway: 10, Drug: 8, Calculator: 10, Score: 8, Criteria: 8 };
+  let total = 0, h = "";
+  order.forEach(pair => {
+    const arr = groups[pair[0]];
+    if (!arr.length) return;
+    total += arr.length;
+    h += '<div class="search-group-head">' + pair[1] + ' <span class="count">' + arr.length + "</span></div>";
+    h += '<div class="list">' + arr.slice(0, caps[pair[0]]).map(r => row(r.it.href, r.it.type, r.it.title, r.it.sub)).join("") + "</div>";
+  });
+  if (!total) return '<p class="lede" style="margin-top:10px">No matches for &ldquo;' + esc(String(q).trim()) + '&rdquo; — try a synonym (e.g. adrenaline / epinephrine) or browse the full lists below.</p>';
+  return h;
 }
 function row(href, tag, title, sub) {
   return '<a class="row-card" href="' + href + '"><span class="grow"><span class="search-tag">' + esc(tag) + '</span>' +
@@ -242,17 +304,31 @@ function row(href, tag, title, sub) {
 }
 
 /* ---------------- Pathways ---------------- */
+function pathwayRow(p) {
+  return '<a class="row-card" href="#/pathway/' + p.id + '"><span class="grow"><span class="row-title">' +
+    (p.star ? '<span class="star">' + ic("star") + "</span> " : "") + esc(p.title) + '</span></span><span class="badge blue">Draft</span><span class="chev">' + ic("chevR") + "</span></a>";
+}
 function viewPathways() {
   let h = "<h1>Pathways</h1><p class='lede'>Fixed structure for every pathway: Presentation → Differentials → Investigations → Immediate Treatment → Escalation → ⚠ Pitfalls → Sources. <span class='star'>★</span> = first-release group. Section content is drafted from source texts and published after clinical review.</p>";
+  h += '<div class="search-box">' + ic("search") + '<input id="pathSearch" type="search" placeholder="Search everything — pathways, drugs, calculators, scores…" autocomplete="off"></div>';
+  h += '<div class="search-results" id="pathResults"></div>';
   SYSTEMS.forEach(s => {
     const items = PATHWAYS.filter(p => p.system === s.id);
     if (!items.length) return;
     h += '<div class="system-head">' + sysTile(s.id) + "<span>" + esc(s.name) + '</span> <span class="count">' + items.length + "</span></div>";
-    h += '<div class="group">' + items.map(p =>
-      '<a class="row-card" href="#/pathway/' + p.id + '"><span class="grow"><span class="row-title">' +
-      (p.star ? '<span class="star">' + ic("star") + "</span> " : "") + esc(p.title) + '</span></span><span class="badge blue">Draft</span><span class="chev">' + ic("chevR") + "</span></a>"
-    ).join("") + "</div>";
+    h += '<div class="group">' + items.map(pathwayRow).join("") + "</div>";
   });
+  return h;
+}
+
+/* Deep-link target for the Home system tiles: exactly one system's pathways. */
+function viewPathwaySystem(sysId) {
+  const s = SYSTEMS.find(x => x.id === sysId);
+  if (!s) return viewPathways();
+  const items = PATHWAYS.filter(p => p.system === s.id);
+  let h = '<a class="back-link" href="#/pathways">' + ic("chevL") + " All pathways</a>";
+  h += '<div class="system-head">' + sysTile(s.id) + "<span>" + esc(s.name) + '</span> <span class="count">' + items.length + " pathways</span></div>";
+  h += '<div class="group">' + items.map(pathwayRow).join("") + "</div>";
   return h;
 }
 
@@ -260,7 +336,7 @@ function viewPathway(id) {
   const p = PATHWAYS.find(x => x.id === id);
   if (!p) return "<h1>Not found</h1><p class='lede'>This pathway does not exist yet.</p>";
   const s = systemOf(p.system);
-  let h = '<a class="back-link" href="#/pathways">' + ic("chevL") + ' All pathways</a>';
+  let h = '<a class="back-link" href="#/pathways/' + p.system + '">' + ic("chevL") + " " + esc(s.name) + "</a>";
   h += "<h1>" + (p.star ? '<span class="star">' + ic("star") + "</span> " : "") + esc(p.title) + "</h1>";
   h += '<p class="lede lede-icon">' + ic(SYS_ICON[p.system] || "compass") + " " + esc(s.name) + ' · <span class="badge">Draft — pending clinical review</span></p>';
   PATHWAY_SECTIONS.forEach(sec => {
@@ -760,13 +836,15 @@ function bindCodeBlue() {
 }
 
 /* ---------------- View bindings ---------------- */
+function bindSearch(inputId, resultsId) {
+  const inp = document.getElementById(inputId);
+  const out = document.getElementById(resultsId);
+  if (!inp || !out) return;
+  inp.addEventListener("input", () => { out.innerHTML = searchAll(inp.value); });
+}
 function bindView(parts) {
-  if (parts.length === 0) {
-    const inp = document.getElementById("homeSearch");
-    if (inp) inp.addEventListener("input", () => {
-      document.getElementById("homeResults").innerHTML = searchAll(inp.value);
-    });
-  }
+  if (parts.length === 0) bindSearch("homeSearch", "homeResults");
+  if (parts[0] === "pathways" && parts.length === 1) bindSearch("pathSearch", "pathResults");
   if (parts[0] === "drugs") {
     const inp = document.getElementById("drugSearch");
     if (inp) inp.addEventListener("input", () => {
